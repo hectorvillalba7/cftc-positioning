@@ -8,7 +8,8 @@ Las fechas se calculan con la regla de cada mercado, sin descargar nada:
     day_15           día hábil anterior al 15 del mes del contrato. Granos y
                      oleaginosas del CBOT.
     month_end        N días hábiles antes del último día hábil del mes del
-                     contrato (`offset`). Café: 8; cacao: 11; algodón: 16.
+                     contrato (`offset`). Café: 8; cacao: 11; algodón: 16;
+                     oro, plata, platino y paladio: 2.
     prior_month_end  último día hábil del mes anterior al del contrato.
                      Azúcar nº 11 y Heating Oil (NY Harbor ULSD).
     before_month_start
