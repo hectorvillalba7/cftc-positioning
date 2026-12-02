@@ -144,4 +144,13 @@ no encontradas" con las que hay que corregir ahí.
     docs/index.html              la web
     docs/data/                   datos generados (un JSON por activo)
     tools/compare_excel.py       comparación con el Excel manual
+    fundamentals/                esquema del registro de fundamentales FX
     .github/workflows/update.yml automatización
+
+## Fundamentales FX (en construcción)
+
+La carpeta `fundamentals/` es la base del sistema de agentes de
+fundamentales: fichas por divisa, veredictos para los pares con max out y
+un registro histórico que no se reescribe, para poder medir después si el
+análisis acertaba. De momento contiene el esquema de ese registro y sus
+ejemplos; ver `fundamentals/README.md`.

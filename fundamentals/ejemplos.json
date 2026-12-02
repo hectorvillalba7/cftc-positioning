@@ -1,0 +1,376 @@
+{
+  "currency_sheet": {
+    "schema_version": "0.1",
+    "record_id": "currency_sheet:AUD:20261202T0700Z",
+    "as_of": "2026-12-02T07:00:00Z",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "0.1",
+    "sources": [
+      {
+        "id": "s1",
+        "kind": "calendar",
+        "title": "Calendario económico (ejemplo)",
+        "url": null,
+        "published_at": null,
+        "snapshot": null
+      },
+      {
+        "id": "s2",
+        "kind": "speech",
+        "title": "Discurso de un miembro del RBA (ejemplo)",
+        "url": null,
+        "published_at": null,
+        "snapshot": null
+      },
+      {
+        "id": "s3",
+        "kind": "minutes",
+        "title": "Actas del RBA (ejemplo)",
+        "url": null,
+        "published_at": null,
+        "snapshot": null
+      }
+    ],
+    "record_type": "currency_sheet",
+    "currency": "AUD",
+    "previous_record_id": "currency_sheet:AUD:20261201T0700Z",
+    "changes": "El consumo vuelve a sorprender a la baja. El RBA no aporta nada nuevo en dos discursos: el recorte del 8 de diciembre sigue siendo el escenario base.",
+    "scores": {
+      "economy": 0,
+      "surprises": -1,
+      "central_bank": -1,
+      "narrative": -1
+    },
+    "economy": [
+      {
+        "area": "employment",
+        "score": 1,
+        "trend": "stable",
+        "note": "Paro bajo; empleo en línea con lo esperado"
+      },
+      {
+        "area": "inflation",
+        "score": 0,
+        "trend": "worsening",
+        "note": "Subyacente dentro del objetivo"
+      },
+      {
+        "area": "growth",
+        "score": 0,
+        "trend": "stable",
+        "note": "Cerca del potencial"
+      },
+      {
+        "area": "consumption",
+        "score": -1,
+        "trend": "worsening",
+        "note": "Ventas minoristas bajo el consenso dos meses"
+      },
+      {
+        "area": "industry",
+        "score": -1,
+        "trend": "stable",
+        "note": "PMI manufacturero en contracción"
+      },
+      {
+        "area": "housing",
+        "score": 0,
+        "trend": "improving",
+        "note": "Precios estabilizándose"
+      },
+      {
+        "area": "external",
+        "score": -1,
+        "trend": "worsening",
+        "note": "Menos exportaciones a China"
+      }
+    ],
+    "inflation_target": {
+      "position": "within",
+      "measure": "trimmed_mean",
+      "note": "El RBA mira la media recortada"
+    },
+    "surprises": [
+      {
+        "area": "employment",
+        "direction": "neutral",
+        "count": 3,
+        "surprise_index": -0.05
+      },
+      {
+        "area": "consumption",
+        "direction": "negative",
+        "count": 2,
+        "surprise_index": -1.35
+      },
+      {
+        "area": "inflation",
+        "direction": "neutral",
+        "count": 1,
+        "surprise_index": 0.0
+      }
+    ],
+    "central_bank": {
+      "bank": "RBA",
+      "stance": -1,
+      "stance_change": "unchanged",
+      "guidance": "Prepara un recorte si la subyacente sigue en objetivo; no compromete más bajadas.",
+      "next_meeting": {
+        "date": "2026-12-08",
+        "options": [
+          {
+            "option": "cut_25",
+            "p_agent": 0.7,
+            "p_market": 0.8
+          },
+          {
+            "option": "hold",
+            "p_agent": 0.3,
+            "p_market": 0.2
+          }
+        ]
+      },
+      "members": [
+        {
+          "member": "Miembro A",
+          "bias": "dove",
+          "last_comment": "Ve margen para relajar si la inflación sigue en objetivo",
+          "comment_date": "2026-11-28",
+          "is_new": false,
+          "source_id": "s2"
+        },
+        {
+          "member": "Miembro C",
+          "bias": "hawk",
+          "last_comment": "Advierte de presión salarial persistente",
+          "comment_date": "2026-11-19",
+          "is_new": true,
+          "source_id": "s3"
+        }
+      ]
+    },
+    "narrative": {
+      "theme": "La debilidad de China lastra las materias primas y al AUD",
+      "effect": "hurts",
+      "wear": "mature",
+      "risks": [
+        "Apetito por el riesgo global",
+        "Precio del mineral de hierro"
+      ]
+    },
+    "outlook": [
+      {
+        "date": "2026-12-08",
+        "kind": "meeting",
+        "name": "Decisión del RBA",
+        "event_id": "2026-12-08_AUD_rba-decision",
+        "expectation": "Recorte de 25 pb, 80 % descontado"
+      },
+      {
+        "date": "2026-12-15",
+        "kind": "minutes",
+        "name": "Actas del RBA",
+        "event_id": null,
+        "expectation": "Pistas sobre la siguiente bajada"
+      }
+    ]
+  },
+  "pair_verdict": {
+    "schema_version": "0.1",
+    "record_id": "pair_verdict:AUDUSD:20261202T0700Z",
+    "as_of": "2026-12-02T07:00:00Z",
+    "model": "claude-sonnet-5-5",
+    "prompt_version": "0.1",
+    "sources": [
+      {
+        "id": "s1",
+        "kind": "calendar",
+        "title": "Calendario económico (ejemplo)",
+        "url": null,
+        "published_at": null,
+        "snapshot": null
+      },
+      {
+        "id": "s2",
+        "kind": "speech",
+        "title": "Discurso de un miembro del RBA (ejemplo)",
+        "url": null,
+        "published_at": null,
+        "snapshot": null
+      },
+      {
+        "id": "s4",
+        "kind": "news",
+        "title": "Noticia sobre China (ejemplo)",
+        "url": null,
+        "published_at": null,
+        "snapshot": null
+      }
+    ],
+    "record_type": "pair_verdict",
+    "pair": "AUDUSD",
+    "max_outs": [
+      {
+        "report": "tff",
+        "group": "dealer",
+        "column": "pl",
+        "cot_date": "2026-11-24",
+        "value": 174892,
+        "prev_max": 172185,
+        "prev_max_date": "2026-11-17"
+      },
+      {
+        "report": "legacy",
+        "group": "comm",
+        "column": "pl",
+        "cot_date": "2026-11-24",
+        "value": 382821,
+        "prev_max": 271564,
+        "prev_max_date": "2026-09-08"
+      }
+    ],
+    "crowded_side": "short",
+    "motive": "Recorte del RBA esperado y China débil",
+    "motive_state": "stalling",
+    "evidence": [
+      {
+        "block": "data",
+        "text": "Sorpresas de empleo neutras tres meses seguidos",
+        "source_ids": [
+          "s1"
+        ]
+      },
+      {
+        "block": "central_bank",
+        "text": "El RBA repite la guidance del mes pasado",
+        "source_ids": [
+          "s2"
+        ]
+      },
+      {
+        "block": "narrative",
+        "text": "«China débil» lleva meses; desgaste maduro",
+        "source_ids": [
+          "s4"
+        ]
+      }
+    ],
+    "priced_in": {
+      "level": "fully",
+      "rates": [
+        {
+          "bank": "RBA",
+          "meeting_date": "2026-12-08",
+          "option": "cut_25",
+          "p_agent": 0.7,
+          "p_market": 0.8
+        }
+      ],
+      "price_already_moved": true,
+      "price_note": "Lleva semanas cayendo y ya no reacciona a datos flojos de Australia"
+    },
+    "catalyst": {
+      "event_id": "2026-12-08_AUD_rba-decision",
+      "date": "2026-12-08",
+      "currency": "AUD",
+      "name": "Decisión del RBA",
+      "outcomes": [
+        {
+          "case": "Recorta 25 pb, como se espera",
+          "reading": "Compra el rumor, vende el hecho",
+          "action": "enter_after_event"
+        },
+        {
+          "case": "Mantiene tipos",
+          "reading": "Sorpresa contra los cortos",
+          "action": "join_reversal"
+        },
+        {
+          "case": "Recorta 50 pb o anuncia más",
+          "reading": "El motivo se refuerza",
+          "action": "wait"
+        }
+      ]
+    },
+    "scenario": 2,
+    "scenario_reason": "Motivo estancado, mercado 80 % frente a agente 70 % y el precio ya no reacciona a malas noticias",
+    "sheet_ids": [
+      "currency_sheet:AUD:20261202T0700Z",
+      "currency_sheet:USD:20261202T0700Z"
+    ]
+  },
+  "event_pre": {
+    "schema_version": "0.1",
+    "record_id": "event_pre:2026-12-08_AUD_rba-decision:20261202T0700Z",
+    "as_of": "2026-12-02T07:00:00Z",
+    "model": null,
+    "prompt_version": null,
+    "sources": [],
+    "record_type": "event_pre",
+    "event_id": "2026-12-08_AUD_rba-decision",
+    "currency": "AUD",
+    "kind": "meeting",
+    "name": "Decisión del RBA",
+    "scheduled_at": "2026-12-08T03:30:00Z",
+    "unit": "pb",
+    "consensus": -25.0,
+    "previous": 0.0,
+    "higher_is_good": true,
+    "surprise_std": 10.0,
+    "pairs_with_max_out": [
+      "AUDUSD"
+    ]
+  },
+  "event_post": {
+    "schema_version": "0.1",
+    "record_id": "event_post:2026-11-25_NZD_retail-sales:20261126T1400Z",
+    "as_of": "2026-11-26T14:00:00Z",
+    "model": null,
+    "prompt_version": null,
+    "sources": [],
+    "record_type": "event_post",
+    "event_id": "2026-11-25_NZD_retail-sales",
+    "actual": -0.4,
+    "revised_previous": 0.2,
+    "surprise_sigma": -1.2,
+    "reactions": [
+      {
+        "pair": "NZDUSD",
+        "crowded_side": "short",
+        "newspivot": 0.5725,
+        "surprise_vs_crowded": "favours",
+        "h4_closes": [
+          0.5729,
+          0.5736,
+          0.5744
+        ],
+        "moved_with_surprise": false,
+        "recrossed_pivot": false,
+        "signal": "reversal_signal"
+      }
+    ]
+  },
+  "trade": {
+    "schema_version": "0.1",
+    "record_id": "trade:T0001:20261201T1600Z",
+    "as_of": "2026-12-01T16:00:00Z",
+    "model": null,
+    "prompt_version": null,
+    "sources": [],
+    "record_type": "trade",
+    "trade_id": "T0001",
+    "pair": "NZDUSD",
+    "direction": "long",
+    "opened_at": "2026-11-26T12:00:00Z",
+    "closed_at": "2026-12-01T16:00:00Z",
+    "entry": 0.574,
+    "stop": 0.571,
+    "exit": 0.58,
+    "r_multiple": 2.0,
+    "verdict_id": "pair_verdict:NZDUSD:20261126T0700Z",
+    "scenario_at_entry": 3,
+    "event_id": "2026-11-25_NZD_retail-sales",
+    "post_event_signal": "reversal_signal",
+    "notes": "Ejemplo inventado"
+  }
+}
