@@ -88,9 +88,15 @@ def inspect_rss(body):
                     return el.text.strip()[:120]
         return None
     tags = sorted({el.tag.split("}")[-1] for el in first.iter() if el is not first})[:20]
-    desc = text(["description", "summary"])
+    # En cuántos elementos la descripción trae cada campo de un calendario.
+    descs = []
+    for it in items:
+        for el in it.iter():
+            if el.tag.split("}")[-1] in ("description", "summary") and el.text:
+                descs.append(re.sub(r"<[^>]+>", " ", el.text))
+    fields = {w: sum(1 for d in descs if re.search(rf"\b{w}\b", d, re.I)) for w in ("actual", "consensus", "forecast", "previous")}
     return {"elementos": len(items), "primer_titulo": text(["title"]), "primera_fecha": text(["pubDate", "updated", "date", "published"]),
-            "etiquetas": tags, "menciona_actual": bool(desc and re.search(r"actual", desc, re.I))}
+            "etiquetas": tags, "descripciones_con": {k: v for k, v in fields.items() if v}}
 
 
 def inspect_html(body):
