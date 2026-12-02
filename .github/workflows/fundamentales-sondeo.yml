@@ -1,0 +1,32 @@
+name: Sondeo de fuentes de fundamentales
+
+# Comprueba que las fuentes candidatas de los agentes responden y qué traen.
+# Se lanza a mano (Actions → Run workflow) o al cambiar el script en su rama.
+on:
+  workflow_dispatch:
+  push:
+    branches: [fundamentales/fuentes]
+    paths:
+      - fundamentals/sondeo/sondeo.py
+      - .github/workflows/fundamentales-sondeo.yml
+
+permissions:
+  contents: write
+
+jobs:
+  sondeo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance
+      - run: python fundamentals/sondeo/sondeo.py
+      - name: Guardar el resultado
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fundamentals/sondeo/resultado.md fundamentals/sondeo/resultado.json
+          git diff --cached --quiet || git commit -m "Resultado del sondeo de fuentes"
+          git push
