@@ -1,0 +1,325 @@
+{
+  "fecha": "2026-12-02 20:09 UTC",
+  "fuentes": [
+    {
+      "bloque": "calendario",
+      "fuente": "Forex Factory, feed semanal JSON",
+      "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+      "tipo": "json",
+      "estado": 200,
+      "content_type": "application/json",
+      "detalle": {
+        "elementos": 107,
+        "campos": [
+          "country",
+          "date",
+          "forecast",
+          "impact",
+          "previous",
+          "title"
+        ],
+        "rellenos": {
+          "forecast": 80,
+          "previous": 91
+        }
+      },
+      "ok": true
+    },
+    {
+      "bloque": "calendario",
+      "fuente": "Forex Factory, página del calendario",
+      "url": "https://www.forexfactory.com/calendar?week=this",
+      "tipo": "html",
+      "ok": false,
+      "estado": 403,
+      "error": "Forbidden"
+    },
+    {
+      "bloque": "calendario",
+      "fuente": "Trading Economics, acceso guest",
+      "url": "https://api.tradingeconomics.com/calendar?c=guest:guest&f=json",
+      "tipo": "json",
+      "ok": false,
+      "estado": 410,
+      "error": "Gone"
+    },
+    {
+      "bloque": "calendario",
+      "fuente": "Fed, calendario JSON",
+      "url": "https://www.federalreserve.gov/json/calendar.json",
+      "tipo": "json",
+      "estado": 200,
+      "content_type": "application/json",
+      "detalle": {
+        "elementos": 2620,
+        "campos": [
+          "days",
+          "description",
+          "live",
+          "location",
+          "month",
+          "time",
+          "title",
+          "type"
+        ],
+        "rellenos": {}
+      },
+      "ok": true
+    },
+    {
+      "bloque": "tipos",
+      "fuente": "RateProbability",
+      "url": "https://rateprobability.com/",
+      "tipo": "html",
+      "ok": false,
+      "estado": 403,
+      "error": "Forbidden"
+    },
+    {
+      "bloque": "tipos",
+      "fuente": "Atlanta Fed, Market Probability Tracker",
+      "url": "https://www.atlantafed.org/cenfis/market-probability-tracker",
+      "tipo": "html",
+      "estado": 200,
+      "content_type": "text/html",
+      "detalle": {
+        "titulo": "Market Probability Tracker - Federal Reserve Bank of Atlanta",
+        "bytes": 3102172,
+        "cloudflare": false,
+        "celdas_actual_ff": 0
+      },
+      "ok": true
+    },
+    {
+      "bloque": "tipos",
+      "fuente": "FRED, bono EE. UU. a 2 años (CSV)",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2",
+      "tipo": "csv",
+      "estado": 200,
+      "content_type": "application/csv",
+      "detalle": {
+        "filas": 13176,
+        "cabecera": "observation_date,DGS2",
+        "ultima": "2026-11-30,4.74"
+      },
+      "ok": true
+    },
+    {
+      "bloque": "bancos",
+      "fuente": "BIS, discursos de banqueros centrales",
+      "url": "https://www.bis.org/doclist/cbspeeches.rss",
+      "tipo": "rss",
+      "estado": 200,
+      "content_type": "application/rss+xml",
+      "detalle": {
+        "elementos": 50,
+        "primer_titulo": "Advancing the future of finance - from foundation to scale",
+        "primera_fecha": "2026-11-26T00:00:00Z"
+      },
+      "ok": true
+    },
+    {
+      "bloque": "bancos",
+      "fuente": "Fed, política monetaria",
+      "url": "https://www.federalreserve.gov/feeds/press_monetary.xml",
+      "tipo": "rss",
+      "estado": 200,
+      "content_type": "text/xml",
+      "detalle": {
+        "elementos": 15,
+        "primer_titulo": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+        "primera_fecha": "Tue, 24 Nov 2026 19:00:00 GMT"
+      },
+      "ok": true
+    },
+    {
+      "bloque": "bancos",
+      "fuente": "Fed, discursos",
+      "url": "https://www.federalreserve.gov/feeds/speeches.xml",
+      "tipo": "rss",
+      "estado": 200,
+      "content_type": "text/xml",
+      "detalle": {
+        "elementos": 15,
+        "primer_titulo": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
+        "primera_fecha": "Wed, 25 Nov 2026 12:25:00 GMT"
+      },
+      "ok": true
+    },
+    {
+      "bloque": "bancos",
+      "fuente": "BCE, prensa",
+      "url": "https://www.ecb.europa.eu/rss/press.html",
+      "tipo": "rss",
+      "estado": 200,
+      "content_type": "application/rss+xml",
+      "detalle": {
+        "elementos": 15,
+        "primer_titulo": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+        "primera_fecha": "Wed, 02 Dec 2026 18:30:00 +0100"
+      },
+      "ok": true
+    },
+    {
+      "bloque": "bancos",
+      "fuente": "BoE, noticias",
+      "url": "https://www.bankofengland.co.uk/rss/news",
+      "tipo": "rss",
+      "estado": 200,
+      "content_type": "text/xml",
+      "detalle": {
+        "elementos": 50,
+        "primer_titulo": "Statistical Notice 2026/10 - Confidentiality Permission Review 2027",
+        "primera_fecha": "Tue, 01 Dec 2026 13:17:16 Z"
+      },
+      "ok": true
+    },
+    {
+      "bloque": "bancos",
+      "fuente": "BoJ, novedades",
+      "url": "https://www.boj.or.jp/en/rss/whatsnew.xml",
+      "tipo": "rss",
+      "estado": 200,
+      "content_type": "application/xml",
+      "detalle": {
+        "elementos": 47,
+        "primer_titulo": "Japanese Government Bonds Held by the Bank of Japan",
+        "primera_fecha": "Wed, 02 Dec 2026 17:00:00 +0900"
+      },
+      "ok": true
+    },
+    {
+      "bloque": "bancos",
+      "fuente": "SNB, noticias",
+      "url": "https://www.snb.ch/public/en/rss/news",
+      "tipo": "rss",
+      "estado": 200,
+      "content_type": "application/xml",
+      "detalle": {
+        "elementos": 20,
+        "primer_titulo": "2026-12-01 - Data portal - Interest rates and exchange rates, December 2026",
+        "primera_fecha": "2026-12-01T13:30:00Z"
+      },
+      "ok": true
+    },
+    {
+      "bloque": "bancos",
+      "fuente": "BoC, comunicados",
+      "url": "https://www.bankofcanada.ca/content_type/press-releases/feed/",
+      "tipo": "rss",
+      "estado": 200,
+      "content_type": "application/rss+xml",
+      "detalle": {
+        "elementos": 10,
+        "primer_titulo": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
+        "primera_fecha": "2026-12-01T10:00:54+00:00"
+      },
+      "ok": true
+    },
+    {
+      "bloque": "bancos",
+      "fuente": "RBA, comunicados",
+      "url": "https://www.rba.gov.au/rss/rss-cb-media-releases.xml",
+      "tipo": "rss",
+      "estado": 200,
+      "content_type": "text/xml",
+      "detalle": {
+        "elementos": 1,
+        "primer_titulo": "Designation of Prosegur Australia Pty Ltd under the Cash Distribution Framework Act 2026",
+        "primera_fecha": "2026-11-06T10:45+11:00"
+      },
+      "ok": true
+    },
+    {
+      "bloque": "bancos",
+      "fuente": "RBA, discursos",
+      "url": "https://www.rba.gov.au/rss/rss-cb-speeches.xml",
+      "tipo": "rss",
+      "estado": 200,
+      "content_type": "text/xml",
+      "detalle": {
+        "elementos": 1,
+        "primer_titulo": "Speech: Operational Risk and Financial Stability",
+        "primera_fecha": "2026-11-30T13:20:00+11:00"
+      },
+      "ok": true
+    },
+    {
+      "bloque": "bancos",
+      "fuente": "RBNZ, noticias",
+      "url": "https://www.rbnz.govt.nz/feeds/news",
+      "tipo": "rss",
+      "estado": 200,
+      "content_type": "text/xml",
+      "detalle": {
+        "elementos": 200,
+        "primer_titulo": "Payments system modernisation crucial for global connection",
+        "primera_fecha": "Wed, 25 Nov 2026 00:00:00 +1300"
+      },
+      "ok": true
+    },
+    {
+      "bloque": "bancos",
+      "fuente": "Banxico, comunicados",
+      "url": "https://www.banxico.org.mx/rss/press-releases.xml",
+      "tipo": "rss",
+      "ok": false,
+      "estado": 404,
+      "error": "Not Found"
+    },
+    {
+      "bloque": "noticias",
+      "fuente": "investingLive, bancos centrales",
+      "url": "https://investinglive.com/feed/centralbank",
+      "tipo": "rss",
+      "estado": 200,
+      "content_type": "application/rss+xml",
+      "detalle": {
+        "elementos": 25,
+        "primer_titulo": "ECB’s incoming president de Cos sees no need for a forceful response at this stage",
+        "primera_fecha": "Wed, 02 Dec 2026 17:50:28 GMT"
+      },
+      "ok": true
+    },
+    {
+      "bloque": "noticias",
+      "fuente": "investingLive, noticias",
+      "url": "https://investinglive.com/feed/news",
+      "tipo": "rss",
+      "estado": 200,
+      "content_type": "application/rss+xml",
+      "detalle": {
+        "elementos": 25,
+        "primer_titulo": "US November ADP employment +76K vs +80K expected",
+        "primera_fecha": "Wed, 02 Dec 2026 13:15:06 GMT"
+      },
+      "ok": true
+    },
+    {
+      "bloque": "noticias",
+      "fuente": "FXStreet, noticias",
+      "url": "https://www.fxstreet.com/rss/news",
+      "tipo": "rss",
+      "ok": false,
+      "estado": 403,
+      "error": "Forbidden"
+    }
+  ],
+  "precios": {
+    "AUDUSD 1h, 5 días": {
+      "filas": 117,
+      "desde": "2026-11-26 00:00:00+00:00",
+      "hasta": "2026-12-02 20:00:00+00:00"
+    },
+    "AUDUSD 1h, 730 días": {
+      "filas": 17266,
+      "desde": "2024-02-15 00:00:00+00:00",
+      "hasta": "2026-12-02 20:00:00+00:00"
+    },
+    "Fed funds futuro continuo, 1d": {
+      "filas": 22,
+      "desde": "2026-11-02 00:00:00",
+      "hasta": "2026-12-02 00:00:00"
+    }
+  }
+}
