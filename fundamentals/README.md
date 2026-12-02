@@ -22,8 +22,8 @@ Desde la raíz del repo:
 | --- | --- | --- | --- |
 | `currency_sheet` (ficha) | divisa y lectura | agente + código | Puntuaciones por bloque, áreas de la economía, rachas de sorpresas, postura del banco central, probabilidades de la próxima reunión, narrativa |
 | `pair_verdict` (veredicto) | par con max out y lectura | agente + código | Lado saturado, estado del motivo, nivel de descuento, mercado frente a agente, catalizador, escenario |
-| `event_pre` | dato, reunión o discurso, antes | código | Consenso tal como estaba, anterior, σ histórica de las sorpresas, pares con max out |
-| `event_post` | el mismo evento, después | código | Dato real, sorpresa en σ, reacción en H4 frente al NewsPivot, señal |
+| `event_pre` | dato, reunión o discurso, antes (si la fuente lo da antes) | código | Consenso tal como estaba, anterior, pares con max out |
+| `event_post` | dato publicado; puede repetirse con la reacción ya calculada (vale el último) | código | Consenso y dato real de la misma fuente, sorpresa bruta y en σ, reacción en H4 frente al NewsPivot, señal |
 | `trade` | operación cerrada | tú | Escenario al entrar, señal tras el evento, resultado en R |
 
 Todos llevan `record_id` (`<tipo>:<clave>:<AAAAMMDDTHHMMZ>`), `as_of` en UTC, `model`, `prompt_version` y `sources`.
@@ -40,12 +40,13 @@ Todos llevan `record_id` (`<tipo>:<clave>:<AAAAMMDDTHHMMZ>`), `as_of` en UTC, `m
 | Escenario | 1 esperar · 2 rumor y hecho · 3 sumarse al giro |
 | Brecha del bono (`gap_bp`) | Bono a 2 años menos tipo oficial, en puntos básicos: positiva = subidas descontadas, negativa = recortes |
 | Señal tras el evento | reversal_signal · join_reversal · wait · watch_profit_taking |
-| Sorpresa | (real − consenso) / σ histórica, con signo para la divisa. En línea si es menor de 1σ en valor absoluto (`IN_LINE_SIGMA`, a calibrar) |
+| Sorpresa | (real − consenso) / σ de las sorpresas anteriores del mismo dato, con signo para la divisa. La σ se calcula con lo registrado (mínimo 6 publicaciones); hasta entonces solo hay sorpresa bruta. En línea si es menor de 1σ en valor absoluto (`IN_LINE_SIGMA`, a calibrar) |
 
 ## Reglas que el validador rechaza
 
 - Ficha: falta o se repite un área; la brecha del bono no cuadra con sus dos tipos; el banco central no es el de la divisa; la puntuación del bloque banco central no coincide con la postura; la puntuación de narrativa contradice su efecto; las probabilidades de la reunión no suman 1.
 - Veredicto: motivo que se gira sin escenario 3, o escenario 3 sin motivo que se gira; escenario 2 sin estar totalmente descontado; escenarios 2 y 3 sin catalizador; catalizador de una divisa ajena al par.
+- Evento publicado: la sorpresa bruta no es real − consenso; el signo de la sorpresa en σ no cuadra con el dato.
 - Todos: campos que no existen, fechas sin zona horaria, fuentes citadas que no están en `sources`, un `record_id` que ya existe.
 
 ## Regla del NewsPivot (la aplica el código)

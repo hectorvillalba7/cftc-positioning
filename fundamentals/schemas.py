@@ -346,13 +346,19 @@ class PairVerdict(Record):
 # Eventos (los rellena el código)
 # ---------------------------------------------------------------------------
 
+EVENT_ID = r"^\d{4}-\d{2}-\d{2}_[A-Z]{3}_[a-z0-9-]+$"
+EventKind = Literal["data", "meeting", "speech", "minutes"]
+Impact = Literal["high", "medium", "low"]
+
+
 class EventPre(Record):
     record_type: Literal["event_pre"] = "event_pre"
-    event_id: str = Field(pattern=r"^\d{4}-\d{2}-\d{2}_[A-Z]{3}_[a-z0-9-]+$", description="AAAA-MM-DD_DIV_nombre")
+    event_id: str = Field(pattern=EVENT_ID, description="AAAA-MM-DD_DIV_nombre")
     currency: Currency
-    kind: Literal["data", "meeting", "speech", "minutes"]
+    kind: EventKind
     name: str
     scheduled_at: AwareDatetime
+    impact: Impact | None = None
     unit: str | None = None
     consensus: float | None = None
     previous: float | None = None
@@ -412,12 +418,45 @@ def surprise_side(surprise_sigma: float, crowded_side: str, currency: str, pair:
 
 
 class EventPost(Record):
+    """Un dato ya publicado. Es autosuficiente: lleva el consenso de la misma
+    fuente que el dato real, así que no depende de un `event_pre`.
+
+    Puede haber varios `event_post` del mismo evento (por ejemplo, uno al
+    publicarse y otro cuando ya hay velas para la reacción): vale el último.
+    """
     record_type: Literal["event_post"] = "event_post"
-    event_id: str = Field(pattern=r"^\d{4}-\d{2}-\d{2}_[A-Z]{3}_[a-z0-9-]+$")
+    event_id: str = Field(pattern=EVENT_ID)
+    currency: Currency
+    kind: EventKind
+    name: str
+    released_at: AwareDatetime
+    impact: Impact | None = None
+    unit: str | None = None
+    consensus: float | None = None
+    previous: float | None = None
     actual: float | None = None
     revised_previous: float | None = None
-    surprise_sigma: float | None = Field(default=None, description="(real − consenso) / σ, con signo para la divisa")
+    higher_is_good: bool | None = None
+    surprise_raw: float | None = Field(default=None, description="real − consenso")
+    surprise_sigma: float | None = Field(default=None, description="Sorpresa en σ, con signo para la divisa")
+    sigma_n: int | None = Field(default=None, ge=0, description="Publicaciones anteriores usadas para la σ")
     reactions: list[Reaction] = Field(default_factory=list)
+
+    @model_validator(mode="after")
+    def _surprise_coherent(self):
+        if self.actual is not None and self.consensus is not None:
+            expected = self.actual - self.consensus
+            if self.surprise_raw is None or abs(self.surprise_raw - expected) > 1e-6 * max(1.0, abs(expected)):
+                raise ValueError("surprise_raw debe ser actual − consensus")
+        elif self.surprise_raw is not None:
+            raise ValueError("surprise_raw sin dato real o sin consenso")
+        if self.surprise_sigma is not None:
+            if self.surprise_raw is None or self.higher_is_good is None:
+                raise ValueError("surprise_sigma necesita surprise_raw y higher_is_good")
+            direction = 1 if self.higher_is_good else -1
+            if self.surprise_raw != 0 and (self.surprise_sigma > 0) != (self.surprise_raw * direction > 0):
+                raise ValueError("el signo de surprise_sigma no cuadra con el dato y con higher_is_good")
+        return self
 
 
 # ---------------------------------------------------------------------------

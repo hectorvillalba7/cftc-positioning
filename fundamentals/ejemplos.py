@@ -131,7 +131,10 @@ side = S.surprise_side(sigma, "short", "NZD", "NZDUSD")
 post_time = dt.datetime(2026, 11, 26, 14, 0, tzinfo=UTC)
 post = S.EventPost(
     record_id=S.make_record_id("event_post", "2026-11-25_NZD_retail-sales", post_time), as_of=post_time,
-    event_id="2026-11-25_NZD_retail-sales", actual=-0.4, revised_previous=0.2, surprise_sigma=sigma,
+    event_id="2026-11-25_NZD_retail-sales", currency="NZD", kind="data", name="Ventas minoristas t/t",
+    released_at=dt.datetime(2026, 11, 25, 21, 45, tzinfo=UTC), impact="high", unit="%",
+    consensus=0.5, previous=0.2, actual=-0.4, higher_is_good=True, surprise_raw=-0.4 - 0.5,
+    surprise_sigma=sigma, sigma_n=12,
     reactions=[dict(pair="NZDUSD", crowded_side="short", newspivot=0.5725, surprise_vs_crowded=side,
                     h4_closes=[0.5729, 0.5736, 0.5744], moved_with_surprise=False, recrossed_pivot=False,
                     signal=S.classify_reaction(side, False, False))],
@@ -181,6 +184,8 @@ must_fail("probabilidades que no suman 1", lambda: S.parse_record({**c, "central
 p = examples["event_post"]
 must_fail("brecha del bono que no cuadra con sus tipos",
           lambda: S.parse_record({**c, "central_bank": {**c["central_bank"], "market_gauge": {**c["central_bank"]["market_gauge"], "gap_bp": 40.0}}}))
+must_fail("sorpresa que no es real − consenso", lambda: S.parse_record({**p, "surprise_raw": 0.3}))
+must_fail("signo de la sorpresa al revés", lambda: S.parse_record({**p, "surprise_sigma": 1.2}))
 must_fail("señal que no sigue la regla del NewsPivot", lambda: S.parse_record({**p, "reactions": [{**p["reactions"][0], "signal": "wait"}]}))
 must_fail("campo que no existe", lambda: S.parse_record({**v, "opinion": "x"}))
 must_fail("fecha sin zona horaria", lambda: S.parse_record({**v, "as_of": "2026-12-02T07:00:00"}))
