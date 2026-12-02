@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-02 20:12 UTC",
+  "fecha": "2026-12-02 20:14 UTC",
   "fuentes": [
     {
       "bloque": "calendario",
@@ -575,6 +575,79 @@
         "descripciones_con": {}
       },
       "ok": true
+    },
+    {
+      "bloque": "tipos",
+      "fuente": "BoC Valet, bono canadiense a 2 años",
+      "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.2YR.DQ.YLD/json?recent=5",
+      "tipo": "json",
+      "estado": 200,
+      "content_type": "application/json",
+      "detalle": {
+        "elementos": 5,
+        "campos": [
+          "BD.CDN.2YR.DQ.YLD",
+          "d"
+        ],
+        "rellenos": {}
+      },
+      "ok": true
+    },
+    {
+      "bloque": "tipos",
+      "fuente": "BCE, curva euro a 2 años",
+      "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y?lastNObservations=5&format=csvdata",
+      "tipo": "csv",
+      "estado": 200,
+      "content_type": "text/csv",
+      "detalle": {
+        "filas": 6,
+        "cabecera": "KEY,FREQ,REF_AREA,CURRENCY,PROVIDER_FM,INSTRUMENT_FM,PROVIDER_FM_ID,DATA_TYPE_FM",
+        "ultima": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y,B,U2,EUR,4F,G_N_A,SV_C_YM,SR_2Y,2026-12-01,3."
+      },
+      "ok": true
+    },
+    {
+      "bloque": "tipos",
+      "fuente": "RBA, tabla F2 de rentabilidades",
+      "url": "https://www.rba.gov.au/statistics/tables/csv/f2-data.csv",
+      "tipo": "csv",
+      "estado": 200,
+      "content_type": "application/octet-stream",
+      "detalle": {
+        "filas": 3435,
+        "cabecera": "﻿F2 CAPITAL MARKET YIELDS – GOVERNMENT BONDS",
+        "ultima": "25-Nov-2026,4.586,4.474,4.503,4.823,2.605"
+      },
+      "ok": true
+    },
+    {
+      "bloque": "tipos",
+      "fuente": "Ministerio de Finanzas de Japón, JGB",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv",
+      "tipo": "csv",
+      "estado": 200,
+      "content_type": "text/csv",
+      "detalle": {
+        "filas": 5,
+        "cabecera": "Interest Rate (December 2026),,,,,,,,,,,,,,,(Unit : %)",
+        "ultima": "\"  ��If you cannot download the latest csv data, please clear the browser's cach"
+      },
+      "ok": true
+    },
+    {
+      "bloque": "tipos",
+      "fuente": "SNB, rentabilidades de bonos",
+      "url": "https://data.snb.ch/api/cube/rendoblid/data/csv/en",
+      "tipo": "csv",
+      "estado": 200,
+      "content_type": "text/csv",
+      "detalle": {
+        "filas": 215713,
+        "cabecera": "﻿\"CubeId\";\"rendoblid\"",
+        "ultima": "\"2025-07-31\";\"A\";\"1.052\""
+      },
+      "ok": true
     }
   ],
   "precios": {
@@ -584,7 +657,7 @@
       "hasta": "2026-12-02 20:00:00+00:00"
     },
     "AUDUSD 1h, 730 días": {
-      "filas": 17329,
+      "filas": 17266,
       "desde": "2024-02-15 00:00:00+00:00",
       "hasta": "2026-12-02 20:00:00+00:00"
     },

@@ -1,4 +1,4 @@
-# Sondeo de fuentes · 2026-12-02 20:12 UTC
+# Sondeo de fuentes · 2026-12-02 20:14 UTC
 
 | Bloque | Fuente | Responde | Detalle |
 | --- | --- | --- | --- |
@@ -30,11 +30,16 @@
 | tipos | [Atlanta Fed, avisos del tracker (RSS)](https://www.atlantafed.org/rss/MarketProbabilityTracker) | sí (200) | `{"elementos": 15, "primer_titulo": "Market Probability Tracker Updated", "primera_fecha": "Mon, 05 Oct 2026 11:54:00 EST", "etiquetas": ["description", "link", "pubDate", "title"], "descripciones_con": {}}` |
 | bancos | [Banxico, anuncios de política monetaria](https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/anuncios-politica-monetaria-t.html) | sí (200) | `{"titulo": "Anuncios de pol�tica monetaria, tasa objetivo, Banco de M�xico", "bytes": 205547, "cloudflare": false, "celdas_actual_ff": 0}` |
 | noticias | [Investing.com, noticias forex](https://www.investing.com/rss/news_1.rss) | sí (200) | `{"elementos": 10, "primer_titulo": "Canadian dollar edges higher as oil gains offset broad U.S. dollar strength", "primera_fecha": "2026-12-02 13:38:10", "etiquetas": ["author", "enclosure", "link", "pubDate", "title"], "descripciones_con": {}}` |
+| tipos | [BoC Valet, bono canadiense a 2 años](https://www.bankofcanada.ca/valet/observations/BD.CDN.2YR.DQ.YLD/json?recent=5) | sí (200) | `{"elementos": 5, "campos": ["BD.CDN.2YR.DQ.YLD", "d"], "rellenos": {}}` |
+| tipos | [BCE, curva euro a 2 años](https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y?lastNObservations=5&format=csvdata) | sí (200) | `{"filas": 6, "cabecera": "KEY,FREQ,REF_AREA,CURRENCY,PROVIDER_FM,INSTRUMENT_FM,PROVIDER_FM_ID,DATA_TYPE_FM", "ultima": "YC.B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y,B,U2,EUR,4F,G_N_A,SV_C_YM,SR_2Y,2026-12-01,3."}` |
+| tipos | [RBA, tabla F2 de rentabilidades](https://www.rba.gov.au/statistics/tables/csv/f2-data.csv) | sí (200) | `{"filas": 3435, "cabecera": "﻿F2 CAPITAL MARKET YIELDS – GOVERNMENT BONDS", "ultima": "25-Nov-2026,4.586,4.474,4.503,4.823,2.605"}` |
+| tipos | [Ministerio de Finanzas de Japón, JGB](https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv) | sí (200) | `{"filas": 5, "cabecera": "Interest Rate (December 2026),,,,,,,,,,,,,,,(Unit : %)", "ultima": "\"  ��If you cannot download the latest csv data, please clear the browser's cach"}` |
+| tipos | [SNB, rentabilidades de bonos](https://data.snb.ch/api/cube/rendoblid/data/csv/en) | sí (200) | `{"filas": 215713, "cabecera": "﻿\"CubeId\";\"rendoblid\"", "ultima": "\"2025-07-31\";\"A\";\"1.052\""}` |
 
 ## Precios (yfinance)
 
 - AUDUSD 1h, 5 días: `{"filas": 117, "desde": "2026-11-26 00:00:00+00:00", "hasta": "2026-12-02 20:00:00+00:00"}`
-- AUDUSD 1h, 730 días: `{"filas": 17329, "desde": "2024-02-15 00:00:00+00:00", "hasta": "2026-12-02 20:00:00+00:00"}`
+- AUDUSD 1h, 730 días: `{"filas": 17266, "desde": "2024-02-15 00:00:00+00:00", "hasta": "2026-12-02 20:00:00+00:00"}`
 - Fed funds futuro continuo, 1d: `{"filas": 22, "desde": "2026-11-02 00:00:00", "hasta": "2026-12-02 00:00:00"}`
 - Fed funds enero 2027, 1d: `{"filas": 22, "desde": "2026-11-02 00:00:00", "hasta": "2026-12-02 00:00:00"}`
 - Fed funds marzo 2027, 1d: `{"filas": 22, "desde": "2026-11-02 00:00:00", "hasta": "2026-12-02 00:00:00"}`
