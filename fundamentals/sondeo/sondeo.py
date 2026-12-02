@@ -51,6 +51,13 @@ SOURCES = [
     ("tipos", "Atlanta Fed, avisos del tracker (RSS)", "https://www.atlantafed.org/rss/MarketProbabilityTracker", "rss"),
     ("bancos", "Banxico, anuncios de política monetaria", "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/anuncios-politica-monetaria-t.html", "html"),
     ("noticias", "Investing.com, noticias forex", "https://www.investing.com/rss/news_1.rss", "rss"),
+    # Tercera ronda: rentabilidad a 2 años en fuentes oficiales, como
+    # aproximación a lo que descuenta el mercado fuera de la Fed.
+    ("tipos", "BoC Valet, bono canadiense a 2 años", "https://www.bankofcanada.ca/valet/observations/BD.CDN.2YR.DQ.YLD/json?recent=5", "json"),
+    ("tipos", "BCE, curva euro a 2 años", "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y?lastNObservations=5&format=csvdata", "csv"),
+    ("tipos", "RBA, tabla F2 de rentabilidades", "https://www.rba.gov.au/statistics/tables/csv/f2-data.csv", "csv"),
+    ("tipos", "Ministerio de Finanzas de Japón, JGB", "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/jgbcme.csv", "csv"),
+    ("tipos", "SNB, rentabilidades de bonos", "https://data.snb.ch/api/cube/rendoblid/data/csv/en", "csv"),
 ]
 
 
@@ -63,7 +70,7 @@ def fetch(url):
 def inspect_json(body):
     data = json.loads(body)
     if isinstance(data, dict):
-        for k in ("events", "items", "data"):
+        for k in ("events", "items", "data", "observations"):
             if isinstance(data.get(k), list):
                 data = data[k]
                 break
@@ -111,7 +118,7 @@ def inspect_html(body):
 
 
 def inspect_csv(body):
-    lines = body.decode("utf-8", "replace").strip().splitlines()
+    lines = [l for l in body.decode("utf-8", "replace").strip().splitlines() if l.strip()]
     return {"filas": len(lines), "cabecera": lines[0][:80] if lines else None, "ultima": lines[-1][:80] if lines else None}
 
 
