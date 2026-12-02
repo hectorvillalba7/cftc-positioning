@@ -1,14 +1,9 @@
 name: Sondeo de fuentes de fundamentales
 
-# Comprueba que las fuentes candidatas de los agentes responden y qué traen.
-# Se lanza a mano (Actions → Run workflow) o al cambiar el script en su rama.
+# Comprueba que las fuentes de los agentes responden y qué traen.
+# Se lanza a mano: Actions → "Sondeo de fuentes de fundamentales" → Run workflow.
 on:
   workflow_dispatch:
-  push:
-    branches: [fundamentales/fuentes]
-    paths:
-      - fundamentals/sondeo/sondeo.py
-      - .github/workflows/fundamentales-sondeo.yml
 
 permissions:
   contents: write
