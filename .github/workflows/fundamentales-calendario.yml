@@ -1,0 +1,43 @@
+name: Calendario de fundamentales
+
+# Cada hora en días laborables: registra los datos publicados (consenso y
+# dato real) y actualiza la agenda de la semana. Ver fundamentals/calendario.py.
+on:
+  schedule:
+    - cron: "17 * * * 1-5"
+  workflow_dispatch:
+  push:
+    branches: [fundamentales/recolector-calendario]
+    paths:
+      - fundamentals/calendario.py
+      - .github/workflows/fundamentales-calendario.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fundamentales-calendario
+  cancel-in-progress: false
+
+jobs:
+  calendario:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Recoger el calendario
+        run: python -m fundamentals.calendario
+      - name: Guardar en el repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add registro docs/data/fundamentals
+          git diff --cached --quiet && exit 0
+          git commit -m "Calendario de fundamentales actualizado"
+          # El workflow del COT también escribe en el repo: si ha empujado
+          # antes, se integra su cambio y se reintenta.
+          for i in 1 2 3; do git pull --rebase --autostash && git push && exit 0; sleep 5; done
+          exit 1
