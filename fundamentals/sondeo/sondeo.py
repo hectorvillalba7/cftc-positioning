@@ -44,6 +44,13 @@ SOURCES = [
     ("noticias", "investingLive, bancos centrales", "https://investinglive.com/feed/centralbank", "rss"),
     ("noticias", "investingLive, noticias", "https://investinglive.com/feed/news", "rss"),
     ("noticias", "FXStreet, noticias", "https://www.fxstreet.com/rss/news", "rss"),
+    # Segunda ronda: alternativas para lo que falló en la primera.
+    ("calendario", "Forex Factory, feed semanal XML", "https://nfs.faireconomy.media/ff_calendar_thisweek.xml", "rss"),
+    ("calendario", "Myfxbook, calendario RSS", "https://www.myfxbook.com/rss/forex-economic-calendar-events", "rss"),
+    ("calendario", "Hugging Face, histórico de Forex Factory", "https://huggingface.co/api/datasets/oprizzle/Forex_Factory_Calendar", "json"),
+    ("tipos", "Atlanta Fed, avisos del tracker (RSS)", "https://www.atlantafed.org/rss/MarketProbabilityTracker", "rss"),
+    ("bancos", "Banxico, anuncios de política monetaria", "https://www.banxico.org.mx/publicaciones-y-prensa/anuncios-de-las-decisiones-de-politica-monetaria/anuncios-politica-monetaria-t.html", "html"),
+    ("noticias", "Investing.com, noticias forex", "https://www.investing.com/rss/news_1.rss", "rss"),
 ]
 
 
@@ -80,7 +87,10 @@ def inspect_rss(body):
                 if el.tag.split("}")[-1] == t and (el.text or "").strip():
                     return el.text.strip()[:120]
         return None
-    return {"elementos": len(items), "primer_titulo": text(["title"]), "primera_fecha": text(["pubDate", "updated", "date", "published"])}
+    tags = sorted({el.tag.split("}")[-1] for el in first.iter() if el is not first})[:20]
+    desc = text(["description", "summary"])
+    return {"elementos": len(items), "primer_titulo": text(["title"]), "primera_fecha": text(["pubDate", "updated", "date", "published"]),
+            "etiquetas": tags, "menciona_actual": bool(desc and re.search(r"actual", desc, re.I))}
 
 
 def inspect_html(body):
@@ -110,6 +120,9 @@ def probe_prices():
         ("AUDUSD 1h, 5 días", "AUDUSD=X", "1h", "5d"),
         ("AUDUSD 1h, 730 días", "AUDUSD=X", "1h", "730d"),
         ("Fed funds futuro continuo, 1d", "ZQ=F", "1d", "1mo"),
+        ("Fed funds enero 2027, 1d", "ZQF27.CBT", "1d", "1mo"),
+        ("Fed funds marzo 2027, 1d", "ZQH27.CBT", "1d", "1mo"),
+        ("SOFR 3 meses marzo 2027, 1d", "SR3H27.CME", "1d", "1mo"),
     ):
         try:
             df = yf.download(ticker, interval=interval, period=period, progress=False, auto_adjust=False)
