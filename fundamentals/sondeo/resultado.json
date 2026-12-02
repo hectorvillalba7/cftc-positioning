@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-02 20:11 UTC",
+  "fecha": "2026-12-02 20:12 UTC",
   "fuentes": [
     {
       "bloque": "calendario",
@@ -131,7 +131,7 @@
           "surname",
           "title"
         ],
-        "menciona_actual": false
+        "descripciones_con": {}
       },
       "ok": true
     },
@@ -154,7 +154,7 @@
           "pubDate",
           "title"
         ],
-        "menciona_actual": false
+        "descripciones_con": {}
       },
       "ok": true
     },
@@ -177,7 +177,7 @@
           "pubDate",
           "title"
         ],
-        "menciona_actual": false
+        "descripciones_con": {}
       },
       "ok": true
     },
@@ -198,7 +198,7 @@
           "pubDate",
           "title"
         ],
-        "menciona_actual": false
+        "descripciones_con": {}
       },
       "ok": true
     },
@@ -220,7 +220,7 @@
           "pubDate",
           "title"
         ],
-        "menciona_actual": false
+        "descripciones_con": {}
       },
       "ok": true
     },
@@ -242,7 +242,7 @@
           "pubDate",
           "title"
         ],
-        "menciona_actual": false
+        "descripciones_con": {}
       },
       "ok": true
     },
@@ -264,7 +264,7 @@
           "link",
           "title"
         ],
-        "menciona_actual": false
+        "descripciones_con": {}
       },
       "ok": true
     },
@@ -290,7 +290,7 @@
           "title",
           "type"
         ],
-        "menciona_actual": false
+        "descripciones_con": {}
       },
       "ok": true
     },
@@ -316,7 +316,7 @@
           "title",
           "type"
         ],
-        "menciona_actual": false
+        "descripciones_con": {}
       },
       "ok": true
     },
@@ -349,7 +349,7 @@
           "title",
           "type"
         ],
-        "menciona_actual": false
+        "descripciones_con": {}
       },
       "ok": true
     },
@@ -371,7 +371,7 @@
           "pubDate",
           "title"
         ],
-        "menciona_actual": false
+        "descripciones_con": {}
       },
       "ok": true
     },
@@ -405,7 +405,11 @@
           "pubDate",
           "title"
         ],
-        "menciona_actual": false
+        "descripciones_con": {
+          "consensus": 2,
+          "forecast": 6,
+          "previous": 4
+        }
       },
       "ok": true
     },
@@ -430,7 +434,11 @@
           "pubDate",
           "title"
         ],
-        "menciona_actual": false
+        "descripciones_con": {
+          "actual": 1,
+          "forecast": 3,
+          "previous": 1
+        }
       },
       "ok": true
     },
@@ -472,7 +480,11 @@
           "pubDate",
           "title"
         ],
-        "menciona_actual": false
+        "descripciones_con": {
+          "actual": 83,
+          "consensus": 83,
+          "previous": 83
+        }
       },
       "ok": true
     },
@@ -523,7 +535,7 @@
           "pubDate",
           "title"
         ],
-        "menciona_actual": false
+        "descripciones_con": {}
       },
       "ok": true
     },
@@ -560,7 +572,7 @@
           "pubDate",
           "title"
         ],
-        "menciona_actual": false
+        "descripciones_con": {}
       },
       "ok": true
     }
