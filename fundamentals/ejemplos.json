@@ -121,12 +121,12 @@
           {
             "option": "cut_25",
             "p_agent": 0.7,
-            "p_market": 0.8
+            "p_market": null
           },
           {
             "option": "hold",
             "p_agent": 0.3,
-            "p_market": 0.2
+            "p_market": null
           }
         ]
       },
@@ -147,7 +147,15 @@
           "is_new": true,
           "source_id": "s3"
         }
-      ]
+      ],
+      "market_gauge": {
+        "bank": "RBA",
+        "policy_rate": 3.6,
+        "yield_2y": 3.35,
+        "gap_bp": -25.0,
+        "observed_on": "2026-12-01",
+        "source": "RBA, tabla F2 (ejemplo)"
+      }
     },
     "narrative": {
       "theme": "La debilidad de China lastra las materias primas y al AUD",
@@ -263,7 +271,17 @@
           "meeting_date": "2026-12-08",
           "option": "cut_25",
           "p_agent": 0.7,
-          "p_market": 0.8
+          "p_market": null
+        }
+      ],
+      "gauges": [
+        {
+          "bank": "RBA",
+          "policy_rate": 3.6,
+          "yield_2y": 3.35,
+          "gap_bp": -25.0,
+          "observed_on": "2026-12-01",
+          "source": "RBA, tabla F2 (ejemplo)"
         }
       ],
       "price_already_moved": true,
@@ -293,7 +311,7 @@
       ]
     },
     "scenario": 2,
-    "scenario_reason": "Motivo estancado, mercado 80 % frente a agente 70 % y el precio ya no reacciona a malas noticias",
+    "scenario_reason": "Motivo estancado, el bono a 2 años ya descuenta el recorte y el precio no reacciona a malas noticias",
     "sheet_ids": [
       "currency_sheet:AUD:20261202T0700Z",
       "currency_sheet:USD:20261202T0700Z"

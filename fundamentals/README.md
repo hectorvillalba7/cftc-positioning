@@ -38,12 +38,13 @@ Todos llevan `record_id` (`<tipo>:<clave>:<AAAAMMDDTHHMMZ>`), `as_of` en UTC, `m
 | Desgaste de la narrativa | fresh · mature · stale |
 | Nivel de descuento | not_priced · partly · fully |
 | Escenario | 1 esperar · 2 rumor y hecho · 3 sumarse al giro |
+| Brecha del bono (`gap_bp`) | Bono a 2 años menos tipo oficial, en puntos básicos: positiva = subidas descontadas, negativa = recortes |
 | Señal tras el evento | reversal_signal · join_reversal · wait · watch_profit_taking |
 | Sorpresa | (real − consenso) / σ histórica, con signo para la divisa. En línea si es menor de 1σ en valor absoluto (`IN_LINE_SIGMA`, a calibrar) |
 
 ## Reglas que el validador rechaza
 
-- Ficha: falta o se repite un área; el banco central no es el de la divisa; la puntuación del bloque banco central no coincide con la postura; la puntuación de narrativa contradice su efecto; las probabilidades de la reunión no suman 1.
+- Ficha: falta o se repite un área; la brecha del bono no cuadra con sus dos tipos; el banco central no es el de la divisa; la puntuación del bloque banco central no coincide con la postura; la puntuación de narrativa contradice su efecto; las probabilidades de la reunión no suman 1.
 - Veredicto: motivo que se gira sin escenario 3, o escenario 3 sin motivo que se gira; escenario 2 sin estar totalmente descontado; escenarios 2 y 3 sin catalizador; catalizador de una divisa ajena al par.
 - Todos: campos que no existen, fechas sin zona horaria, fuentes citadas que no están en `sources`, un `record_id` que ya existe.
 
@@ -66,13 +67,17 @@ Todos llevan `record_id` (`<tipo>:<clave>:<AAAAMMDDTHHMMZ>`), `as_of` en UTC, `m
 ## Evaluación mensual
 
 1. ¿Separan los escenarios? Retorno a 5 y 10 días contra el lado saturado tras el catalizador, y MFE/MAE en H4, por escenario.
-2. ¿Está calibrado el agente de bancos centrales? Brier score de `p_agent` frente a `p_market`.
+2. ¿Está calibrado el agente de bancos centrales? Brier score de `p_agent` (y, en la Fed, frente a `p_market`).
 3. ¿Funciona la señal tras el evento? Qué hizo el precio después de cada `reversal_signal` y `join_reversal`.
 4. ¿Ganas más por escenario? R medio de tus operaciones por `scenario_at_entry`.
 
-La parte de agentes solo se valida hacia delante. La regla del NewsPivot se puede backtestear ya con los max outs históricos de la web, el calendario con consenso y velas H1.
+Todo se valida hacia delante: el registro empieza el primer día que corren los agentes y la evaluación usa solo lo que se guardó en su momento. No hay backtest histórico, porque un modelo ya conoce lo que pasó en los años anteriores a su entrenamiento.
+
+## Mercado de tipos
+
+- **Fed:** `p_market` sale de los futuros de fed funds por contrato (probabilidad por reunión, como FedWatch).
+- **Resto de bancos:** `p_market` queda vacío. En su lugar, `market_gauge` (en la ficha) y `gauges` (en el veredicto) guardan el bono a 2 años frente al tipo oficial: `gap_bp` por encima de cero = el mercado descuenta subidas; por debajo, recortes. Es la opción gratuita; se revisa con la evaluación mensual.
 
 ## Pendiente
 
-- Elegir las fuentes de cada bloque: calendario con consenso, mercado de tipos, discursos y actas.
-- Calibrar `IN_LINE_SIGMA` y la ventana de velas H4 con el backtest de la regla del NewsPivot.
+- Fuentes del bono a 2 años y del tipo oficial para BoE, RBNZ y Banxico (ver `FUENTES.md`).

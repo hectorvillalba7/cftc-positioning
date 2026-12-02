@@ -40,6 +40,9 @@ def maxouts(asset):
     return out
 
 
+# Valores de ejemplo: bono a 2 años 25 pb por debajo del tipo oficial = el mercado descuenta un recorte.
+RBA_GAUGE = dict(bank="RBA", policy_rate=3.60, yield_2y=3.35, gap_bp=-25.0, observed_on="2026-12-01", source="RBA, tabla F2 (ejemplo)")
+
 aud_sheet_id = S.make_record_id("currency_sheet", "AUD", AS_OF)
 aud = S.CurrencySheet(
     record_id=aud_sheet_id, as_of=AS_OF, model=MODEL, prompt_version=PROMPT,
@@ -71,9 +74,10 @@ aud = S.CurrencySheet(
         bank="RBA", stance=-1, stance_change="unchanged",
         guidance="Prepara un recorte si la subyacente sigue en objetivo; no compromete más bajadas.",
         next_meeting=dict(date="2026-12-08", options=[
-            dict(option="cut_25", p_agent=0.70, p_market=0.80),
-            dict(option="hold", p_agent=0.30, p_market=0.20),
+            dict(option="cut_25", p_agent=0.70),
+            dict(option="hold", p_agent=0.30),
         ]),
+        market_gauge=RBA_GAUGE,
         members=[
             dict(member="Miembro A", bias="dove", last_comment="Ve margen para relajar si la inflación sigue en objetivo",
                  comment_date="2026-11-28", is_new=False, source_id="s2"),
@@ -102,7 +106,8 @@ verdict = S.PairVerdict(
         dict(block="central_bank", text="El RBA repite la guidance del mes pasado", source_ids=["s2"]),
         dict(block="narrative", text="«China débil» lleva meses; desgaste maduro", source_ids=["s4"]),
     ],
-    priced_in=dict(level="fully", rates=[dict(bank="RBA", meeting_date="2026-12-08", option="cut_25", p_agent=0.70, p_market=0.80)],
+    priced_in=dict(level="fully", rates=[dict(bank="RBA", meeting_date="2026-12-08", option="cut_25", p_agent=0.70)],
+                   gauges=[RBA_GAUGE],
                    price_already_moved=True, price_note="Lleva semanas cayendo y ya no reacciona a datos flojos de Australia"),
     catalyst=dict(event_id="2026-12-08_AUD_rba-decision", date="2026-12-08", currency="AUD", name="Decisión del RBA",
                   outcomes=[
@@ -110,7 +115,7 @@ verdict = S.PairVerdict(
                       dict(case="Mantiene tipos", reading="Sorpresa contra los cortos", action="join_reversal"),
                       dict(case="Recorta 50 pb o anuncia más", reading="El motivo se refuerza", action="wait"),
                   ]),
-    scenario=2, scenario_reason="Motivo estancado, mercado 80 % frente a agente 70 % y el precio ya no reacciona a malas noticias",
+    scenario=2, scenario_reason="Motivo estancado, el bono a 2 años ya descuenta el recorte y el precio no reacciona a malas noticias",
     sheet_ids=[aud_sheet_id, S.make_record_id("currency_sheet", "USD", AS_OF)],
 )
 
@@ -174,6 +179,8 @@ must_fail("puntuación BC distinta de la postura",
 must_fail("probabilidades que no suman 1", lambda: S.parse_record({**c, "central_bank": {**c["central_bank"], "next_meeting": {
     "date": "2026-12-08", "options": [{"option": "cut_25", "p_agent": 0.7}, {"option": "hold", "p_agent": 0.5}]}}}))
 p = examples["event_post"]
+must_fail("brecha del bono que no cuadra con sus tipos",
+          lambda: S.parse_record({**c, "central_bank": {**c["central_bank"], "market_gauge": {**c["central_bank"]["market_gauge"], "gap_bp": 40.0}}}))
 must_fail("señal que no sigue la regla del NewsPivot", lambda: S.parse_record({**p, "reactions": [{**p["reactions"][0], "signal": "wait"}]}))
 must_fail("campo que no existe", lambda: S.parse_record({**v, "opinion": "x"}))
 must_fail("fecha sin zona horaria", lambda: S.parse_record({**v, "as_of": "2026-12-02T07:00:00"}))
@@ -200,7 +207,9 @@ with tempfile.TemporaryDirectory() as d:
 with tempfile.TemporaryDirectory() as d:
     S.export_schemas(Path(d))
     agent = (Path(d) / "pair_verdict.agent.schema.json").read_text()
-    for k in ('"record_id"', '"as_of"', '"max_outs"', '"p_market"', '"sheet_ids"', '"snapshot"'):
+    for k in ('"record_id"', '"as_of"', '"max_outs"', '"p_market"', '"sheet_ids"', '"snapshot"', '"gauges"'):
         assert k not in agent, k
     assert '"motive_state"' in agent and '"p_agent"' in agent
+    sheet_agent = (Path(d) / "currency_sheet.agent.schema.json").read_text()
+    assert '"market_gauge"' not in sheet_agent and '"stance"' in sheet_agent
     print("OK esquema de agente sin campos de código:", sorted(p.name for p in Path(d).iterdir()))

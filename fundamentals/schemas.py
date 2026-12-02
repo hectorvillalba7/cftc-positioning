@@ -159,7 +159,7 @@ class SurpriseStreak(Strict):
 class MeetingOption(Strict):
     option: MeetingOptionCode
     p_agent: Probability
-    p_market: Probability | None = by_code(default=None)
+    p_market: Probability | None = by_code(default=None, description="Solo la Fed, con futuros de fed funds; el resto, vacío")
 
 
 class NextMeeting(Strict):
@@ -185,6 +185,27 @@ class MemberView(Strict):
     source_id: str | None = None
 
 
+class MarketGauge(Strict):
+    """Aproximación gratuita a lo que descuenta el mercado de tipos.
+
+    Bono a 2 años menos tipo oficial: por encima de cero, el mercado
+    descuenta subidas; por debajo, recortes. Se usa para los bancos sin
+    probabilidades por reunión (todos menos la Fed).
+    """
+    bank: str
+    policy_rate: float = Field(description="Tipo oficial vigente, en %")
+    yield_2y: float = Field(description="Rentabilidad del bono a 2 años, en %")
+    gap_bp: float = Field(description="(yield_2y − policy_rate) × 100")
+    observed_on: dt.date
+    source: str
+
+    @model_validator(mode="after")
+    def _gap_matches(self):
+        if abs(self.gap_bp - (self.yield_2y - self.policy_rate) * 100) > 1:
+            raise ValueError("gap_bp no coincide con yield_2y − policy_rate")
+        return self
+
+
 class CentralBankView(Strict):
     bank: str
     stance: Score = Field(description="−2 muy paloma … +2 muy halcón")
@@ -192,6 +213,7 @@ class CentralBankView(Strict):
     guidance: str = Field(max_length=400)
     next_meeting: NextMeeting | None = None
     members: list[MemberView] = Field(default_factory=list)
+    market_gauge: MarketGauge | None = by_code(default=None)
 
 
 class Narrative(Strict):
@@ -270,6 +292,7 @@ class RatesPricing(Strict):
 class PricedIn(Strict):
     level: Literal["not_priced", "partly", "fully"]
     rates: list[RatesPricing] = Field(default_factory=list)
+    gauges: list[MarketGauge] = by_code(default_factory=list, description="Bono a 2 años frente al tipo oficial de los dos bancos")
     price_already_moved: bool = Field(description="El par ya se ha movido a favor del motivo")
     price_note: str = Field(max_length=300)
 
