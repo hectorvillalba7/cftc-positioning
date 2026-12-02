@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-02T21:27Z",
+ "generado": "2026-12-02T21:28Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
    "cuando": "2026-11-29T11:15Z",
    "divisa": "EUR",
    "evento": "Spanish Parliamentary Election",
-   "tipo": "data",
+   "tipo": "other",
    "impacto": "medium",
    "consenso": null,
    "anterior": null,
