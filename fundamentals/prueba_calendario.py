@@ -31,11 +31,15 @@ RSS = ("<rss><channel>"
        + item("Euro Area Retail Sales MoM", "euro-area", "retail-sales-mom", "Wed, 2 Dec 2026 10:00 GMT", "low", "0.1%", "0.2%", "0.3%", -14400)
        + item("ECB Lagarde Speech", "euro-area", "ecb-lagarde-speech", "Wed, 2 Dec 2026 12:00 GMT", "high", "", "", "", -7200)
        + item("Canada Ivey PMI s.a", "canada", "ivey-pmi-sa", "Wed, 2 Dec 2026 15:00 GMT", "medium", "52.1", "51.5", "", 3600)
+       + item("Spain Unemployment Change", "spain", "unemployment-change", "Wed, 2 Dec 2026 08:00 GMT", "high", "-1.2K", "14.2K", "-4.234K", -21600)
+       + item("Germany Inflation Rate YoY", "germany", "inflation-rate-yoy", "Wed, 2 Dec 2026 13:00 GMT", "medium", "2.3%", "2.2%", "2.2%", -3600)
+       + item("United States EIA Crude Oil Stocks Change", "united-states", "eia-crude-oil-stocks-change", "Wed, 2 Dec 2026 15:30 GMT", "medium", "-1.1M", "-0.4M", "3.288M", -1800)
+       + item("United States MBA 30-Year Mortgage Rate", "united-states", "mba-30-year-mortgage-rate", "Wed, 2 Dec 2026 12:00 GMT", "medium", "7.30%", "", "7.28%", -7200)
        + item("United States Non Farm Payrolls", "united-states", "non-farm-payrolls", "Wed, 2 Dec 2026 13:30 GMT", "high", "119K", "50K", "64K", -1800)
        + "</channel></rss>").encode()
 
 items = C.parse_rss(RSS)
-assert len(items) == 8, len(items)
+assert len(items) == 12, len(items)
 assert items[0]["impact"] == "high" and items[0]["actual"] == "1.9%" and items[0]["time_left"] == -48600
 
 assert C.parse_number("2.1%") == (2.1, "%")
@@ -63,7 +67,7 @@ print(json.dumps(stats, ensure_ascii=False))
 
 gdp = by_id["2026-12-02_AUD_gdp-growth-rate-yoy"]
 assert gdp.record_type == "event_post" and gdp.name == "GDP Growth Rate YoY"
-assert abs(gdp.surprise_raw - (-0.2)) < 1e-9 and gdp.surprise_sigma is None and gdp.sigma_n == 0
+assert gdp.surprise_raw == -0.2 and gdp.surprise_sigma is None and gdp.sigma_n == 0  # redondeada, sin ruido
 
 unemp = by_id["2026-12-02_USD_unemployment-rate"]
 assert unemp.higher_is_good is False and abs(unemp.surprise_raw - 0.2) < 1e-9
@@ -77,20 +81,27 @@ assert ivey.record_type == "event_pre" and ivey.consensus == 51.5 and ivey.pairs
 assert "2026-12-02_EUR_ecb-lagarde-speech" not in by_id  # discurso sin cifras
 assert "2026-12-02_EUR_retail-sales-mom" not in by_id    # impacto bajo
 assert stats["paises_sin_divisa"] == ["argentina"]
-assert stats["post"] == 4 and stats["pre"] == 1
+es = by_id["2026-12-02_EUR_spain-unemployment-change"]
+assert es.name == "Spain Unemployment Change" and es.higher_is_good is False and es.surprise_raw == -18434.0
+assert "2026-12-02_EUR_germany-inflation-rate-yoy" in by_id
+assert "2026-12-02_USD_eia-crude-oil-stocks-change" not in by_id and "2026-12-02_USD_mba-30-year-mortgage-rate" not in by_id
+assert stats["post"] == 6 and stats["pre"] == 1 and stats["descartados"] == 2, stats  # EIA e hipotecas; el discurso pasa el filtro pero no tiene cifras
 
 # Una segunda pasada con lo ya registrado no duplica nada.
 again, stats2 = C.build_records(items, history + [r.model_dump(mode="json") for r in records], NOW, {})
-assert again == [] and stats2["ya_registrados"] >= 5, stats2
+assert again == [] and stats2["ya_registrados"] >= 7, stats2
 
 # Agenda de Forex Factory.
 ff = [
     {"title": "Cash Rate", "country": "AUD", "date": "2026-12-08T22:30:00-05:00", "impact": "High", "forecast": "3.35%", "previous": "3.60%"},
     {"title": "Bank Holiday", "country": "JPY", "date": "2026-12-03T00:00:00-05:00", "impact": "Holiday", "forecast": "", "previous": ""},
+    {"title": "Spanish Parliamentary Election", "country": "EUR", "date": "2026-12-06T05:15:00-05:00", "impact": "Medium", "forecast": "", "previous": ""},
     {"title": "CPI m/m", "country": "CNY", "date": "2026-12-03T20:30:00-05:00", "impact": "High", "forecast": "0.1%", "previous": "0.0%"},
 ]
 agenda = C.build_agenda(ff, NOW, {"AUD": ["AUDUSD"]})
-assert [e["evento"] for e in agenda["eventos"]] == ["Cash Rate"]
+assert [e["evento"] for e in agenda["eventos"]] == ["Spanish Parliamentary Election", "Cash Rate"]
+assert agenda["eventos"][0]["tipo"] == "other"
+agenda["eventos"] = agenda["eventos"][1:]
 assert agenda["eventos"][0]["cuando"] == "2026-12-09T03:30Z" and agenda["eventos"][0]["tipo"] == "meeting"
 assert agenda["eventos"][0]["pares_con_max_out"] == ["AUDUSD"]
 print("OK recolector del calendario: lectura del RSS, registros, σ, sin duplicados y agenda")

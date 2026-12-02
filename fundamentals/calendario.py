@@ -53,6 +53,9 @@ COUNTRY_CCY = {
     "australia": "AUD", "new-zealand": "NZD", "mexico": "MXN",
 }
 LOWER_IS_GOOD = re.compile(r"unemployment|jobless|claimant|continuing claims|initial claims", re.I)
+# Eventos que no informan sobre la divisa (inventarios, subastas, hipotecas…).
+SKIP = re.compile(r"\beia\b|\bapi\b|baker hughes|crude|gasoline|distillate|natural gas|mortgage|auction|bill|bond yield", re.I)
+EURO_AREA = {"euro-area", "eurozone", "european-union", "emu"}
 
 
 # ---------------------------------------------------------------------------
@@ -183,7 +186,7 @@ def sigma_for(history: list[dict], currency: str, slug: str) -> tuple[float | No
 def build_records(items: list[dict], history: list[dict], now: dt.datetime, max_out: dict[str, list[str]]) -> tuple[list, dict]:
     seen_pre = {e["event_id"] for e in history if e["record_type"] == "event_pre"}
     seen_post = {e["event_id"] for e in history if e["record_type"] == "event_post"}
-    stats = {"elementos": len(items), "sin_divisa": 0, "impacto_bajo": 0, "pre": 0, "post": 0, "ya_registrados": 0}
+    stats = {"elementos": len(items), "sin_divisa": 0, "impacto_bajo": 0, "descartados": 0, "pre": 0, "post": 0, "ya_registrados": 0}
     unknown = set()
     records = []
     for it in items:
@@ -195,9 +198,15 @@ def build_records(items: list[dict], history: list[dict], now: dt.datetime, max_
         if it.get("impact") not in KEEP_IMPACT:
             stats["impacto_bajo"] += 1
             continue
-        event_id = f"{it['when']:%Y-%m-%d}_{ccy}_{it['slug']}"
-        name = re.sub(rf"^{re.escape(it['country'].replace('-', ' '))}\s+", "", it["title"], flags=re.I)
         kind = classify(it["title"])
+        if SKIP.search(it["title"]) or (kind == "data" and not it.get("consensus")):
+            stats["descartados"] += 1
+            continue
+        # En el euro, el país va delante: el IPC alemán y el de la eurozona son datos distintos.
+        national = ccy == "EUR" and it["country"] not in EURO_AREA
+        key = f"{it['country']}-{it['slug']}" if national else it["slug"]
+        event_id = f"{it['when']:%Y-%m-%d}_{ccy}_{key}"
+        name = it["title"] if national else re.sub(rf"^{re.escape(it['country'].replace('-', ' '))}\s+", "", it["title"], flags=re.I)
         consensus, unit_c = parse_number(it.get("consensus"))
         previous, unit_p = parse_number(it.get("previous"))
         actual, unit_a = parse_number(it.get("actual"))
@@ -210,8 +219,8 @@ def build_records(items: list[dict], history: list[dict], now: dt.datetime, max_
             if event_id in seen_post:
                 stats["ya_registrados"] += 1
                 continue
-            raw = actual - consensus if consensus is not None else None
-            sd, n = sigma_for(history, ccy, it["slug"])
+            raw = round(actual - consensus, 9) if consensus is not None else None
+            sd, n = sigma_for(history, ccy, key)
             sigma = None
             if raw is not None and sd and higher_is_good is not None:
                 sigma = round(raw / sd * (1 if higher_is_good else -1), 3)
@@ -253,8 +262,11 @@ def build_agenda(ff: list[dict], now: dt.datetime, max_out: dict[str, list[str]]
             when = dt.datetime.fromisoformat(e["date"]).astimezone(dt.timezone.utc)
         except (KeyError, ValueError):
             continue
+        kind = classify(e.get("title", ""))
+        if kind == "data" and not (e.get("forecast") or e.get("previous")):
+            kind = "other"  # elecciones, cumbres, festivos…
         events.append({"cuando": when.strftime("%Y-%m-%dT%H:%MZ"), "divisa": ccy, "evento": e.get("title"),
-                       "tipo": classify(e.get("title", "")), "impacto": impact,
+                       "tipo": kind, "impacto": impact,
                        "consenso": e.get("forecast") or None, "anterior": e.get("previous") or None,
                        "pares_con_max_out": max_out.get(ccy, []), "pasado": when < now})
     events.sort(key=lambda x: x["cuando"])
