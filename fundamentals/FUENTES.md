@@ -13,10 +13,10 @@ comprobarlas: Actions → "Sondeo de fuentes de fundamentales" → Run workflow.
 | Calendario: dato real | Myfxbook, calendario RSS | Funciona |
 | Calendario: eventos de la Fed | Fed, `calendar.json` | Funciona |
 | Mercado de tipos: Fed | Futuros de fed funds por contrato (yfinance) y FRED | Funciona |
-| Mercado de tipos: resto | Rentabilidad oficial a 2 años | 5 de 8 bancos; es una aproximación (decisión 1) |
+| Mercado de tipos: resto | Rentabilidad oficial a 2 años frente al tipo oficial | 5 de 8 bancos; aproximación gratuita (decidido) |
 | Bancos centrales | RSS oficiales de 8 bancos y del BIS; página de anuncios de Banxico | Funciona |
 | Noticias y narrativa | investingLive y Investing.com | Funciona |
-| Precios para el NewsPivot | yfinance, velas de 1 hora | Desde feb 2024; antes, decisión 2 |
+| Precios para el NewsPivot | yfinance, velas de 1 hora | Funciona |
 
 ## Calendario
 
@@ -31,10 +31,12 @@ comprobarlas: Actions → "Sondeo de fuentes de fundamentales" → Run workflow.
   en días laborables para no perder publicaciones. Alimenta `event_post`.
 - **Eventos de la Fed:** `https://www.federalreserve.gov/json/calendar.json`
   (2.620 entradas: reuniones, actas, discursos).
-- **Histórico para el backtest:** el conjunto
+- **Histórico:** no se usa para backtest (la verificación es solo hacia
+  delante). El conjunto
   [oprizzle/Forex_Factory_Calendar](https://huggingface.co/datasets/oprizzle/Forex_Factory_Calendar)
-  de Hugging Face responde. Falta comprobar su cobertura antes de usarlo
-  (decisión 2).
+  de Hugging Face responde y podría servir para calibrar la σ de las
+  sorpresas de cada dato; si no, la σ se calcula con lo que se vaya
+  registrando.
 
 ## Mercado de tipos
 
@@ -91,10 +93,11 @@ el texto completo solo lo lee el agente.
 
 ## Precios para el NewsPivot
 
-yfinance da velas de 1 hora de los pares (`AUDUSD=X`…) desde el
-15 feb 2024, unas 17.300 velas. Las de 4 horas se construyen a partir de
-ellas. Para backtestear antes de 2024 hacen falta velas H1 exportadas de
-MT5 (decisión 2).
+yfinance da velas de 1 hora de los pares (`AUDUSD=X`…) de los últimos dos
+años (desde el 15 feb 2024 en la prueba, unas 17.300 velas). Las de 4
+horas se construyen a partir de ellas. Para la verificación hacia delante
+basta con esto: el NewsPivot y la reacción se calculan en el momento y se
+guardan en el registro.
 
 ## Descartadas
 
@@ -107,17 +110,21 @@ MT5 (decisión 2).
 | RSS de Banxico | 404: no existe |
 | Forex Factory, feed XML | Mismo contenido que el JSON, en otro formato |
 
-## Decisiones pendientes
+## Decisiones tomadas
 
-1. **Mercado de tipos fuera de la Fed.** Gratis: rentabilidad a 2 años
-   frente al tipo oficial, más el descuento que citan las noticias (con
-   la fuente). Es menos preciso que una probabilidad por reunión, y en ese
-   caso `p_market` queda vacío para esos bancos. De pago: un proveedor de
-   probabilidades derivadas de OIS. Recomendación: empezar gratis y
-   revisarlo con la evaluación mensual.
-2. **Histórico para el backtest de la regla del NewsPivot.** Velas H1
-   anteriores a 2024 exportadas de MT5, y comprobar si el conjunto de
-   Hugging Face cubre el calendario con consenso y dato real desde 2010.
+1. **Mercado de tipos fuera de la Fed: la opción gratuita.** Bono a 2 años
+   frente al tipo oficial (`market_gauge` en la ficha, `gauges` en el
+   veredicto), más el descuento que citen las noticias, con su fuente.
+   `p_market` queda solo para la Fed. Se revisa con la evaluación mensual.
+2. **Sin backtest histórico.** Se verifica hacia delante con el registro:
+   lo que decía la web en cada momento frente a lo que hizo el precio
+   después.
+
+## Pendiente
+
+- Fuente del bono a 2 años y del tipo oficial para BoE, RBNZ y Banxico.
+- Tipos oficiales vigentes de los nueve bancos, que el recolector
+  actualiza tras cada reunión.
 
 ## Siguiente paso
 
