@@ -79,6 +79,37 @@ Todo se valida hacia delante: el registro empieza el primer día que corren los 
 - **Fed:** `p_market` sale de los futuros de fed funds por contrato (probabilidad por reunión, como FedWatch).
 - **Resto de bancos:** `p_market` queda vacío. En su lugar, `market_gauge` (en la ficha) y `gauges` (en el veredicto) guardan el bono a 2 años frente al tipo oficial: `gap_bp` por encima de cero = el mercado descuenta subidas; por debajo, recortes. Es la opción gratuita; se revisa con la evaluación mensual.
 
+## Recolector del calendario
+
+`fundamentals/calendario.py`, cada hora en días laborables (workflow «Calendario de fundamentales»):
+
+- Lee el calendario de Myfxbook y añade a `registro/eventos/AAAA-MM.jsonl` cada dato publicado de las nueve divisas con impacto alto o medio: consenso, anterior, dato real y sorpresa bruta. La sorpresa en σ aparece cuando el mismo dato tiene 6 publicaciones anteriores en el registro.
+- Los datos nacionales del euro llevan el país en el identificador (`2026-12-02_EUR_spain-unemployment-change`); los de la eurozona, no.
+- Descarta inventarios de la EIA, hipotecas, subastas y datos sin consenso.
+- Escribe la agenda de la semana de Forex Factory en `docs/data/fundamentals/agenda.json`, para la web. Esa vista se reescribe; el registro no.
+
+Pruebas sin red: `python -m fundamentals.prueba_calendario`.
+
+## Recolector del mercado de tipos
+
+`fundamentals/tipos.py`, cada día laborable a las 07:05 UTC (workflow «Mercado de tipos de fundamentales»). Calcula la brecha `gap_bp` = (bono a 2 años − tipo oficial) × 100 de cada banco y la añade a `registro/mercado/AAAA-MM.jsonl` (una línea por banco y día de dato). La última lectura, con el estado de cada fuente, va a `docs/data/fundamentals/tipos.json`.
+
+| Banco | Tipo oficial | Bono a 2 años | Estado |
+| --- | --- | --- | --- |
+| Fed | FRED, rango objetivo (punto medio) | FRED `DGS2` | Funciona |
+| BCE | API del BCE, facilidad de depósito | API del BCE, curva euro AAA a 2 años | Funciona (la API da 503 a ratos: un reintento) |
+| BoE | Base de datos del BoE, `IUDBEDR` | Curva nominal diaria del BoE (spot a 2 años) | Funciona |
+| BoJ | Punto de partida + decisiones del calendario | Ministerio de Finanzas, JGB a 2 años | Funciona |
+| SNB | Portal de datos del SNB, `snbgwdzid` | Emisión de la Confederación más cercana a 2 años (`rendoeid`) | Funciona |
+| BoC | Valet, `V39079` | Valet, `BD.CDN.2YR.DQ.YLD` | Funciona |
+| RBA | Tabla F1, `FIRMMCRTD` | Tabla F2, `FCMYGBAG2D` | Funciona |
+| RBNZ | Punto de partida + decisiones del calendario | — | Pendiente: la web del RBNZ bloquea la descarga desde GitHub (403) |
+| Banxico | Punto de partida + decisiones del calendario | — | Pendiente: la API SIE de Banxico necesita un token gratuito |
+
+El tipo oficial sale, por orden, de la API del banco, de la última decisión registrada por el calendario o del punto de partida de `fundamentals/tipos_oficiales.json` (cada entrada dice su fuente). Un bono con más de 10 días no se usa.
+
 ## Pendiente
 
-- Fuentes del bono a 2 años y del tipo oficial para BoE, RBNZ y Banxico (ver `FUENTES.md`).
+- Bono a 2 años del RBNZ y de Banxico (ver la tabla del mercado de tipos).
+- Probabilidad por reunión de la Fed con futuros de fed funds (`p_market`).
+- Reacción del precio tras cada dato (NewsPivot): necesita el lado saturado de cada par, que da el veredicto del agente.

@@ -1,0 +1,232 @@
+{
+ "generado": "2026-12-03T13:38Z",
+ "bancos": [
+  {
+   "banco": "Fed",
+   "divisa": "USD",
+   "fuentes": [
+    {
+     "fuente": "fred_mid('DFEDTARL', 'DFEDTARU')",
+     "ok": true,
+     "fecha": "2026-12-03",
+     "valor": 3.875
+    },
+    {
+     "fuente": "fred('DGS2',)",
+     "ok": true,
+     "fecha": "2026-12-01",
+     "valor": 4.84
+    }
+   ],
+   "tipo_oficial": 3.875,
+   "tipo_fecha": "2026-12-03",
+   "tipo_fuente": "fred_mid('DFEDTARL', 'DFEDTARU')",
+   "bono_2y": 4.84,
+   "bono_fecha": "2026-12-01",
+   "bono_fuente": "fred('DGS2',)",
+   "gap_bp": 96.5,
+   "estado": "ok"
+  },
+  {
+   "banco": "BCE",
+   "divisa": "EUR",
+   "fuentes": [
+    {
+     "fuente": "ecb('FM/D.U2.EUR.4F.KR.DFR.LEV',)",
+     "ok": true,
+     "fecha": "2026-12-03",
+     "valor": 2.5
+    },
+    {
+     "fuente": "ecb('YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y',)",
+     "ok": true,
+     "fecha": "2026-12-02",
+     "valor": 3.0889124594
+    }
+   ],
+   "tipo_oficial": 2.5,
+   "tipo_fecha": "2026-12-03",
+   "tipo_fuente": "ecb('FM/D.U2.EUR.4F.KR.DFR.LEV',)",
+   "bono_2y": 3.0889124594,
+   "bono_fecha": "2026-12-02",
+   "bono_fuente": "ecb('YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y',)",
+   "gap_bp": 58.9,
+   "estado": "ok"
+  },
+  {
+   "banco": "BoE",
+   "divisa": "GBP",
+   "fuentes": [
+    {
+     "fuente": "boe('IUDBEDR',)",
+     "ok": true,
+     "fecha": "2026-12-02",
+     "valor": 4.0
+    },
+    {
+     "fuente": "boe_curve()",
+     "ok": true,
+     "fecha": "2026-12-02",
+     "valor": 4.720819236275857
+    }
+   ],
+   "tipo_oficial": 4.0,
+   "tipo_fecha": "2026-12-02",
+   "tipo_fuente": "boe('IUDBEDR',)",
+   "bono_2y": 4.720819236275857,
+   "bono_fecha": "2026-12-02",
+   "bono_fuente": "boe_curve()",
+   "gap_bp": 72.1,
+   "estado": "ok"
+  },
+  {
+   "banco": "BoJ",
+   "divisa": "JPY",
+   "fuentes": [
+    {
+     "fuente": "tipos_oficiales.json",
+     "ok": true,
+     "fecha": "2026-10-30",
+     "valor": 1.25,
+     "nota": "BoJ mantiene alrededor del 1,25 % el 30 oct 2026"
+    },
+    {
+     "fuente": "mof()",
+     "ok": true,
+     "fecha": "2026-12-02",
+     "valor": 1.851
+    }
+   ],
+   "tipo_oficial": 1.25,
+   "tipo_fecha": "2026-10-30",
+   "tipo_fuente": "punto de partida: BoJ mantiene alrededor del 1,25 % el 30 oct 2026",
+   "bono_2y": 1.851,
+   "bono_fecha": "2026-12-02",
+   "bono_fuente": "mof()",
+   "gap_bp": 60.1,
+   "estado": "ok"
+  },
+  {
+   "banco": "SNB",
+   "divisa": "CHF",
+   "fuentes": [
+    {
+     "fuente": "snb('snbgwdzid', 'LZ')",
+     "ok": true,
+     "fecha": "2026-11-27",
+     "valor": 0.0
+    },
+    {
+     "fuente": "snb_issues()",
+     "ok": true,
+     "fecha": "2026-11-30",
+     "valor": 0.453
+    }
+   ],
+   "tipo_oficial": 0.0,
+   "tipo_fecha": "2026-11-27",
+   "tipo_fuente": "snb('snbgwdzid', 'LZ')",
+   "bono_2y": 0.453,
+   "bono_fecha": "2026-11-30",
+   "bono_fuente": "snb_issues()",
+   "gap_bp": 45.3,
+   "estado": "ok"
+  },
+  {
+   "banco": "BoC",
+   "divisa": "CAD",
+   "fuentes": [
+    {
+     "fuente": "valet('V39079',)",
+     "ok": true,
+     "fecha": "2026-11-25",
+     "valor": 2.5
+    },
+    {
+     "fuente": "valet('BD.CDN.2YR.DQ.YLD',)",
+     "ok": true,
+     "fecha": "2026-11-25",
+     "valor": 3.24
+    }
+   ],
+   "tipo_oficial": 2.5,
+   "tipo_fecha": "2026-11-25",
+   "tipo_fuente": "valet('V39079',)",
+   "bono_2y": 3.24,
+   "bono_fecha": "2026-11-25",
+   "bono_fuente": "valet('BD.CDN.2YR.DQ.YLD',)",
+   "gap_bp": 74.0,
+   "estado": "ok"
+  },
+  {
+   "banco": "RBA",
+   "divisa": "AUD",
+   "fuentes": [
+    {
+     "fuente": "rba('f1', 'FIRMMCRTD')",
+     "ok": true,
+     "fecha": "2026-12-02",
+     "valor": 4.85
+    },
+    {
+     "fuente": "rba('f2', 'FCMYGBAG2D')",
+     "ok": true,
+     "fecha": "2026-11-25",
+     "valor": 4.586
+    }
+   ],
+   "tipo_oficial": 4.85,
+   "tipo_fecha": "2026-12-02",
+   "tipo_fuente": "rba('f1', 'FIRMMCRTD')",
+   "bono_2y": 4.586,
+   "bono_fecha": "2026-11-25",
+   "bono_fuente": "rba('f2', 'FCMYGBAG2D')",
+   "gap_bp": -26.4,
+   "estado": "ok"
+  },
+  {
+   "banco": "RBNZ",
+   "divisa": "NZD",
+   "fuentes": [
+    {
+     "fuente": "rbnz('ocr',)",
+     "ok": false,
+     "error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+     "fuente": "tipos_oficiales.json",
+     "ok": true,
+     "fecha": "2026-10-28",
+     "valor": 2.75,
+     "nota": "RBNZ mantiene el OCR en 2,75 % el 28 oct 2026"
+    },
+    {
+     "fuente": "rbnz('2y',)",
+     "ok": false,
+     "error": "HTTPError: HTTP Error 403: Forbidden"
+    }
+   ],
+   "tipo_oficial": 2.75,
+   "tipo_fecha": "2026-10-28",
+   "tipo_fuente": "punto de partida: RBNZ mantiene el OCR en 2,75 % el 28 oct 2026",
+   "estado": "sin bono"
+  },
+  {
+   "banco": "Banxico",
+   "divisa": "MXN",
+   "fuentes": [
+    {
+     "fuente": "tipos_oficiales.json",
+     "ok": true,
+     "fecha": "2026-11-06",
+     "valor": 6.25,
+     "nota": "Banxico baja al 6,25 % con efectos desde el 6 nov 2026"
+    }
+   ],
+   "tipo_oficial": 6.25,
+   "tipo_fecha": "2026-11-06",
+   "tipo_fuente": "punto de partida: Banxico baja al 6,25 % con efectos desde el 6 nov 2026",
+   "estado": "sin bono"
+  }
+ ]
+}
