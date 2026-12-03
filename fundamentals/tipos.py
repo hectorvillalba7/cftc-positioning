@@ -107,13 +107,20 @@ def boe_curve_2y():
     if not names:
         raise ValueError(f"sin xlsx nominal diario en el zip: {z.namelist()[:10]}")
     wb = openpyxl.load_workbook(io.BytesIO(z.read(sorted(names)[-1])), read_only=True, data_only=True)
-    sheet = next((wb[s] for s in wb.sheetnames if "spot" in s.lower()), wb[wb.sheetnames[0]])
+    # La hoja de la curva completa ("4. spot curve"), no la del tramo corto.
+    sheet = next((wb[s] for s in wb.sheetnames if "spot curve" in s.lower()),
+                 next((wb[s] for s in wb.sheetnames if "spot" in s.lower()), wb[wb.sheetnames[0]]))
     rows = list(sheet.iter_rows(values_only=True))
     col = None
-    for row in rows[:10]:
+    for row in rows[:12]:
+        label = str(row[0] or "").strip().lower()
+        target = 2 if label.startswith("year") else 24 if label.startswith("month") else None
+        if target is None:
+            continue
         for j, v in enumerate(row):
-            if isinstance(v, (int, float)) and abs(v - 2) < 1e-9 and j > 0:
+            if j > 0 and isinstance(v, (int, float)) and abs(v - target) < 1e-3:
                 col = j
+                break
         if col is not None:
             break
     if col is None:
@@ -168,7 +175,7 @@ def snb(cube: str, d0: str):
         raise ValueError(f"SNB {cube}: sin cabecera")
     names = rows[header]
     idate, ivalue = names.index("Date"), names.index("Value")
-    idim = [i for i, n in enumerate(names) if re.fullmatch(r"D\d+", n)]
+    idim = [i for i, n in enumerate(names) if re.fullmatch(r"D\d+", n, re.I)]
     data = [r for r in rows[header + 1:] if len(r) == len(names)]
     match = [r for r in data if any(r[i] == d0 for i in idim) and _num(r[ivalue]) is not None]
     if not match:
@@ -190,7 +197,7 @@ def snb_issues_2y():
         raise ValueError(f"SNB rendoeid: sin cabecera; inicio {rows[:3]}")
     names = rows[header]
     idate, ivalue = names.index("Date"), names.index("Value")
-    dims = [i for i, n in enumerate(names) if re.fullmatch(r"D\d+", n)]
+    dims = [i for i, n in enumerate(names) if re.fullmatch(r"D\d+", n, re.I)]
     data = [r for r in rows[header + 1:] if len(r) == len(names) and _num(r[ivalue]) is not None]
     if len(dims) < 2 or not data:
         raise ValueError(f"SNB rendoeid: formato inesperado {names}; filas {len(data)}")
