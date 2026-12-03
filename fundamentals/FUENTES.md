@@ -13,7 +13,7 @@ comprobarlas: Actions → "Sondeo de fuentes de fundamentales" → Run workflow.
 | Calendario: dato real | Myfxbook, calendario RSS | Funciona |
 | Calendario: eventos de la Fed | Fed, `calendar.json` | Funciona |
 | Mercado de tipos: Fed | Futuros de fed funds por contrato (yfinance) y FRED | Funciona |
-| Mercado de tipos: resto | Rentabilidad oficial a 2 años frente al tipo oficial | 5 de 8 bancos; aproximación gratuita (decidido) |
+| Mercado de tipos: resto | Rentabilidad oficial a 2 años frente al tipo oficial | 6 de 8 bancos; aproximación gratuita (decidido) |
 | Bancos centrales | RSS oficiales de 8 bancos y del BIS; página de anuncios de Banxico | Funciona |
 | Noticias y narrativa | investingLive y Investing.com | Funciona |
 | Precios para el NewsPivot | yfinance, velas de 1 hora | Funciona |
@@ -55,11 +55,11 @@ comprobarlas: Actions → "Sondeo de fuentes de fundamentales" → Run workflow.
 | BCE | API de datos del BCE, curva euro `SR_2Y` | Funciona |
 | BoC | Valet, `BD.CDN.2YR.DQ.YLD` | Funciona |
 | RBA | Tabla F2 en CSV | Funciona |
-| BoJ | Ministerio de Finanzas de Japón, CSV de JGB | Funciona (mes en curso; el histórico va en otro fichero) |
-| SNB | Portal de datos, cubo `rendoblid` | Funciona (falta elegir la serie diaria) |
-| BoE | Base de datos del BoE | Pendiente de probar |
-| RBNZ | Tabla B2 | Pendiente de probar |
-| Banxico | SIE (necesita un token gratuito) | Pendiente |
+| BoJ | Ministerio de Finanzas de Japón, CSV de JGB | Funciona |
+| SNB | Portal de datos, emisión de la Confederación más cercana a 2 años (`rendoeid`); `rendoblid` terminó en julio de 2025 | Funciona |
+| BoE | Curva nominal diaria del BoE (spot a 2 años) | Funciona |
+| RBNZ | Tabla B2 | Bloqueada desde GitHub (403) |
+| Banxico | SIE (necesita un token gratuito) | Pendiente del token |
 
 ## Bancos centrales
 
@@ -122,9 +122,11 @@ guardan en el registro.
 
 ## Pendiente
 
-- Fuente del bono a 2 años y del tipo oficial para BoE, RBNZ y Banxico.
-- Tipos oficiales vigentes de los nueve bancos, que el recolector
-  actualiza tras cada reunión.
+- Bono a 2 años del RBNZ (su web bloquea la descarga desde GitHub) y de
+  Banxico (su API necesita un token gratuito). Mientras tanto, su tipo
+  oficial sale del punto de partida y de las decisiones del calendario.
+- El detalle de cada banco, ya en marcha, está en `fundamentals/README.md`
+  (recolector del mercado de tipos).
 
 ## Siguiente paso
 
