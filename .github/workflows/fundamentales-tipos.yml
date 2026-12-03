@@ -6,12 +6,6 @@ on:
   schedule:
     - cron: "5 7 * * 1-5"
   workflow_dispatch:
-  push:
-    branches: [fundamentales/recolector-tipos]
-    paths:
-      - fundamentals/tipos.py
-      - fundamentals/tipos_oficiales.json
-      - .github/workflows/fundamentales-tipos.yml
 
 permissions:
   contents: write

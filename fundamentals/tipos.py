@@ -354,6 +354,8 @@ def main() -> int:
         if y2:
             entry.update(bono_2y=y2[1], bono_fecha=y2[0].isoformat(), bono_fuente=y2[2])
         if pol and y2:
+            y2 = (y2[0], round(y2[1], 4), y2[2])
+            entry["bono_2y"] = y2[1]
             gauge = S.MarketGauge(bank=bank, policy_rate=pol[1], yield_2y=y2[1], gap_bp=round((y2[1] - pol[1]) * 100, 1),
                                   observed_on=y2[0], source=f"{y2[2]} / {pol[2]}"[:300])
             entry["gap_bp"] = gauge.gap_bp
