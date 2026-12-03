@@ -1,0 +1,4 @@
+{"as_of": "2026-12-03T13:35:29Z", "bank": "Fed", "policy_rate": 3.875, "yield_2y": 4.84, "gap_bp": 96.5, "observed_on": "2026-12-01", "source": "fred('DGS2',) / fred_mid('DFEDTARL', 'DFEDTARU')"}
+{"as_of": "2026-12-03T13:35:29Z", "bank": "BoJ", "policy_rate": 1.25, "yield_2y": 1.851, "gap_bp": 60.1, "observed_on": "2026-12-02", "source": "mof() / punto de partida: BoJ mantiene alrededor del 1,25 % el 30 oct 2026"}
+{"as_of": "2026-12-03T13:35:29Z", "bank": "SNB", "policy_rate": 0.0, "yield_2y": -0.083, "gap_bp": -8.3, "observed_on": "2025-07-31", "source": "snb('rendoblid', '2J') / snb('snbgwdzid', 'LZ')"}
+{"as_of": "2026-12-03T13:35:29Z", "bank": "BoC", "policy_rate": 2.5, "yield_2y": 3.24, "gap_bp": 74.0, "observed_on": "2026-11-25", "source": "valet('BD.CDN.2YR.DQ.YLD',) / valet('V39079',)"}
