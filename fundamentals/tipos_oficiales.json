@@ -1,0 +1,10 @@
+{
+ "_nota": "Tipo oficial de partida de cada banco. Solo se usa si no hay dato de la API oficial ni una decisión más reciente en el registro del calendario. Cada entrada indica de dónde sale.",
+ "Fed": {"rate": 3.875, "since": "2026-10-28", "fuente": "Rango 3,75-4,00 %, mantenido el 28 oct 2026 (punto medio)"},
+ "BCE": {"rate": 2.50, "since": "2026-10-29", "fuente": "Facilidad de depósito 2,50 %, mantenida el 29 oct 2026"},
+ "BoJ": {"rate": 1.25, "since": "2026-10-30", "fuente": "BoJ mantiene alrededor del 1,25 % el 30 oct 2026"},
+ "BoC": {"rate": 2.50, "since": "2026-10-28", "fuente": "Subida de 25 pb al 2,50 % el 28 oct 2026"},
+ "RBA": {"rate": 4.85, "since": "2026-11-01", "fuente": "RBA, Statement on Monetary Policy nov 2026: sube al 4,85 %"},
+ "RBNZ": {"rate": 2.75, "since": "2026-10-28", "fuente": "RBNZ mantiene el OCR en 2,75 % el 28 oct 2026"},
+ "Banxico": {"rate": 6.25, "since": "2026-11-06", "fuente": "Banxico baja al 6,25 % con efectos desde el 6 nov 2026"}
+}
