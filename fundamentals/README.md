@@ -79,6 +79,18 @@ Todo se valida hacia delante: el registro empieza el primer día que corren los 
 - **Fed:** `p_market` sale de los futuros de fed funds por contrato (probabilidad por reunión, como FedWatch).
 - **Resto de bancos:** `p_market` queda vacío. En su lugar, `market_gauge` (en la ficha) y `gauges` (en el veredicto) guardan el bono a 2 años frente al tipo oficial: `gap_bp` por encima de cero = el mercado descuenta subidas; por debajo, recortes. Es la opción gratuita; se revisa con la evaluación mensual.
 
+## Recolector del calendario
+
+`fundamentals/calendario.py`, cada hora en días laborables (workflow «Calendario de fundamentales»):
+
+- Lee el calendario de Myfxbook y añade a `registro/eventos/AAAA-MM.jsonl` cada dato publicado de las nueve divisas con impacto alto o medio: consenso, anterior, dato real y sorpresa bruta. La sorpresa en σ aparece cuando el mismo dato tiene 6 publicaciones anteriores en el registro.
+- Los datos nacionales del euro llevan el país en el identificador (`2026-12-02_EUR_spain-unemployment-change`); los de la eurozona, no.
+- Descarta inventarios de la EIA, hipotecas, subastas y datos sin consenso.
+- Escribe la agenda de la semana de Forex Factory en `docs/data/fundamentals/agenda.json`, para la web. Esa vista se reescribe; el registro no.
+
+Pruebas sin red: `python -m fundamentals.prueba_calendario`.
+
 ## Pendiente
 
-- Fuentes del bono a 2 años y del tipo oficial para BoE, RBNZ y Banxico (ver `FUENTES.md`).
+- Fuentes del bono a 2 años y del tipo oficial para BoE, RBNZ y Banxico.
+- Reacción del precio tras cada dato (NewsPivot): necesita el lado saturado de cada par, que da el veredicto del agente.

@@ -1,0 +1,315 @@
+{
+ "generado": "2026-12-02T21:28Z",
+ "fuente": "Forex Factory, feed semanal",
+ "eventos": [
+  {
+   "cuando": "2026-11-29T11:15Z",
+   "divisa": "EUR",
+   "evento": "Spanish Parliamentary Election",
+   "tipo": "other",
+   "impacto": "medium",
+   "consenso": null,
+   "anterior": null,
+   "pares_con_max_out": [],
+   "pasado": true
+  },
+  {
+   "cuando": "2026-11-30T01:05Z",
+   "divisa": "JPY",
+   "evento": "BOJ Gov Ueda Speaks",
+   "tipo": "speech",
+   "impacto": "high",
+   "consenso": null,
+   "anterior": null,
+   "pares_con_max_out": [
+    "USDJPY"
+   ],
+   "pasado": true
+  },
+  {
+   "cuando": "2026-11-30T07:29Z",
+   "divisa": "EUR",
+   "evento": "German Prelim CPI m/m",
+   "tipo": "data",
+   "impacto": "medium",
+   "consenso": "-0.3%",
+   "anterior": "-0.2%",
+   "pares_con_max_out": [],
+   "pasado": true
+  },
+  {
+   "cuando": "2026-11-30T13:30Z",
+   "divisa": "CAD",
+   "evento": "GDP m/m",
+   "tipo": "data",
+   "impacto": "high",
+   "consenso": "-0.1%",
+   "anterior": "0.0%",
+   "pares_con_max_out": [],
+   "pasado": true
+  },
+  {
+   "cuando": "2026-11-30T14:30Z",
+   "divisa": "EUR",
+   "evento": "ECB President Lagarde Speaks",
+   "tipo": "speech",
+   "impacto": "medium",
+   "consenso": null,
+   "anterior": null,
+   "pares_con_max_out": [],
+   "pasado": true
+  },
+  {
+   "cuando": "2026-11-30T16:30Z",
+   "divisa": "EUR",
+   "evento": "ECB President Lagarde Speaks",
+   "tipo": "speech",
+   "impacto": "medium",
+   "consenso": null,
+   "anterior": null,
+   "pares_con_max_out": [],
+   "pasado": true
+  },
+  {
+   "cuando": "2026-12-01T08:15Z",
+   "divisa": "AUD",
+   "evento": "RBA Gov Bullock Speaks",
+   "tipo": "speech",
+   "impacto": "high",
+   "consenso": null,
+   "anterior": null,
+   "pares_con_max_out": [
+    "AUDUSD"
+   ],
+   "pasado": true
+  },
+  {
+   "cuando": "2026-12-01T10:00Z",
+   "divisa": "EUR",
+   "evento": "Core CPI Flash Estimate y/y",
+   "tipo": "data",
+   "impacto": "medium",
+   "consenso": "2.6%",
+   "anterior": "2.5%",
+   "pares_con_max_out": [],
+   "pasado": true
+  },
+  {
+   "cuando": "2026-12-01T10:00Z",
+   "divisa": "EUR",
+   "evento": "CPI Flash Estimate y/y",
+   "tipo": "data",
+   "impacto": "medium",
+   "consenso": "3.8%",
+   "anterior": "4.0%",
+   "pares_con_max_out": [],
+   "pasado": true
+  },
+  {
+   "cuando": "2026-12-01T15:00Z",
+   "divisa": "USD",
+   "evento": "ISM Manufacturing PMI",
+   "tipo": "data",
+   "impacto": "medium",
+   "consenso": "55.0",
+   "anterior": "55.5",
+   "pares_con_max_out": [
+    "AUDUSD",
+    "MXNUSD",
+    "NZDUSD",
+    "USDCHF",
+    "USDJPY"
+   ],
+   "pasado": true
+  },
+  {
+   "cuando": "2026-12-01T15:00Z",
+   "divisa": "USD",
+   "evento": "JOLTS Job Openings",
+   "tipo": "data",
+   "impacto": "medium",
+   "consenso": "7.44M",
+   "anterior": "7.52M",
+   "pares_con_max_out": [
+    "AUDUSD",
+    "MXNUSD",
+    "NZDUSD",
+    "USDCHF",
+    "USDJPY"
+   ],
+   "pasado": true
+  },
+  {
+   "cuando": "2026-12-02T00:30Z",
+   "divisa": "AUD",
+   "evento": "GDP q/q",
+   "tipo": "data",
+   "impacto": "high",
+   "consenso": "0.5%",
+   "anterior": "0.4%",
+   "pares_con_max_out": [
+    "AUDUSD"
+   ],
+   "pasado": true
+  },
+  {
+   "cuando": "2026-12-02T07:30Z",
+   "divisa": "CHF",
+   "evento": "CPI m/m",
+   "tipo": "data",
+   "impacto": "high",
+   "consenso": "-0.2%",
+   "anterior": "0.2%",
+   "pares_con_max_out": [
+    "USDCHF"
+   ],
+   "pasado": true
+  },
+  {
+   "cuando": "2026-12-02T08:40Z",
+   "divisa": "EUR",
+   "evento": "ECB President Lagarde Speaks",
+   "tipo": "speech",
+   "impacto": "medium",
+   "consenso": null,
+   "anterior": null,
+   "pares_con_max_out": [],
+   "pasado": true
+  },
+  {
+   "cuando": "2026-12-03T09:00Z",
+   "divisa": "EUR",
+   "evento": "ECB President Lagarde Speaks",
+   "tipo": "speech",
+   "impacto": "medium",
+   "consenso": null,
+   "anterior": null,
+   "pares_con_max_out": [],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-03T15:00Z",
+   "divisa": "USD",
+   "evento": "ISM Services PMI",
+   "tipo": "data",
+   "impacto": "medium",
+   "consenso": "54.6",
+   "anterior": "54.5",
+   "pares_con_max_out": [
+    "AUDUSD",
+    "MXNUSD",
+    "NZDUSD",
+    "USDCHF",
+    "USDJPY"
+   ],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-04T13:30Z",
+   "divisa": "CAD",
+   "evento": "Employment Change",
+   "tipo": "data",
+   "impacto": "high",
+   "consenso": "19.2K",
+   "anterior": "-4.7K",
+   "pares_con_max_out": [],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-04T13:30Z",
+   "divisa": "CAD",
+   "evento": "Unemployment Rate",
+   "tipo": "data",
+   "impacto": "high",
+   "consenso": "6.7%",
+   "anterior": "6.7%",
+   "pares_con_max_out": [],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-04T13:30Z",
+   "divisa": "USD",
+   "evento": "Average Hourly Earnings m/m",
+   "tipo": "data",
+   "impacto": "high",
+   "consenso": "0.3%",
+   "anterior": "0.4%",
+   "pares_con_max_out": [
+    "AUDUSD",
+    "MXNUSD",
+    "NZDUSD",
+    "USDCHF",
+    "USDJPY"
+   ],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-04T13:30Z",
+   "divisa": "USD",
+   "evento": "Non-Farm Employment Change",
+   "tipo": "data",
+   "impacto": "high",
+   "consenso": "92K",
+   "anterior": "165K",
+   "pares_con_max_out": [
+    "AUDUSD",
+    "MXNUSD",
+    "NZDUSD",
+    "USDCHF",
+    "USDJPY"
+   ],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-04T13:30Z",
+   "divisa": "USD",
+   "evento": "Unemployment Rate",
+   "tipo": "data",
+   "impacto": "high",
+   "consenso": "4.1%",
+   "anterior": "4.1%",
+   "pares_con_max_out": [
+    "AUDUSD",
+    "MXNUSD",
+    "NZDUSD",
+    "USDCHF",
+    "USDJPY"
+   ],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-04T15:00Z",
+   "divisa": "USD",
+   "evento": "Prelim UoM Consumer Sentiment",
+   "tipo": "data",
+   "impacto": "medium",
+   "consenso": "53.4",
+   "anterior": "51.0",
+   "pares_con_max_out": [
+    "AUDUSD",
+    "MXNUSD",
+    "NZDUSD",
+    "USDCHF",
+    "USDJPY"
+   ],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-04T15:00Z",
+   "divisa": "USD",
+   "evento": "Prelim UoM Inflation Expectations",
+   "tipo": "data",
+   "impacto": "medium",
+   "consenso": null,
+   "anterior": "4.3%",
+   "pares_con_max_out": [
+    "AUDUSD",
+    "MXNUSD",
+    "NZDUSD",
+    "USDCHF",
+    "USDJPY"
+   ],
+   "pasado": false
+  }
+ ]
+}
