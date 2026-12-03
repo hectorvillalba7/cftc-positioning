@@ -4,3 +4,5 @@
 {"as_of": "2026-12-03T13:35:29Z", "bank": "BoC", "policy_rate": 2.5, "yield_2y": 3.24, "gap_bp": 74.0, "observed_on": "2026-11-25", "source": "valet('BD.CDN.2YR.DQ.YLD',) / valet('V39079',)"}
 {"as_of": "2026-12-03T13:37:41Z", "bank": "BCE", "policy_rate": 2.5, "yield_2y": 3.0889124594, "gap_bp": 58.9, "observed_on": "2026-12-02", "source": "ecb('YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y',) / ecb('FM/D.U2.EUR.4F.KR.DFR.LEV',)"}
 {"as_of": "2026-12-03T13:37:41Z", "bank": "RBA", "policy_rate": 4.85, "yield_2y": 4.586, "gap_bp": -26.4, "observed_on": "2026-11-25", "source": "rba('f2', 'FCMYGBAG2D') / rba('f1', 'FIRMMCRTD')"}
+{"as_of": "2026-12-03T13:38:54Z", "bank": "BoE", "policy_rate": 4.0, "yield_2y": 4.720819236275857, "gap_bp": 72.1, "observed_on": "2026-12-02", "source": "boe_curve() / boe('IUDBEDR',)"}
+{"as_of": "2026-12-03T13:38:54Z", "bank": "SNB", "policy_rate": 0.0, "yield_2y": 0.453, "gap_bp": 45.3, "observed_on": "2026-11-30", "source": "snb_issues() / snb('snbgwdzid', 'LZ')"}

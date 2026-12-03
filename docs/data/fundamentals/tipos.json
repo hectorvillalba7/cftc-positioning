@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T13:37Z",
+ "generado": "2026-12-03T13:38Z",
  "bancos": [
   {
    "banco": "Fed",
@@ -65,14 +65,19 @@
     },
     {
      "fuente": "boe_curve()",
-     "ok": false,
-     "error": "ValueError: curva del BoE sin filas con fecha; hoja 3. spot, short end, columna 2, muestra [['None', \"'UK nominal spot cur\", 'None', 'None'], [\"'Maturity '\", 'None', 'None', 'None'], [\"'months:'\", '1', '2', '3'], [\"'years:'\", '0.08333333', '0.16666666', '0.24999999'], [\"'#VALUE!'\", 'None', 'None', '"
+     "ok": true,
+     "fecha": "2026-12-02",
+     "valor": 4.720819236275857
     }
    ],
    "tipo_oficial": 4.0,
    "tipo_fecha": "2026-12-02",
    "tipo_fuente": "boe('IUDBEDR',)",
-   "estado": "sin bono"
+   "bono_2y": 4.720819236275857,
+   "bono_fecha": "2026-12-02",
+   "bono_fuente": "boe_curve()",
+   "gap_bp": 72.1,
+   "estado": "ok"
   },
   {
    "banco": "BoJ",
@@ -113,14 +118,19 @@
     },
     {
      "fuente": "snb_issues()",
-     "ok": false,
-     "error": "ValueError: SNB rendoeid: formato inesperado ['Date', 'd0', 'd1', 'Value']; filas 552"
+     "ok": true,
+     "fecha": "2026-11-30",
+     "valor": 0.453
     }
    ],
    "tipo_oficial": 0.0,
    "tipo_fecha": "2026-11-27",
    "tipo_fuente": "snb('snbgwdzid', 'LZ')",
-   "estado": "sin bono"
+   "bono_2y": 0.453,
+   "bono_fecha": "2026-11-30",
+   "bono_fuente": "snb_issues()",
+   "gap_bp": 45.3,
+   "estado": "ok"
   },
   {
    "banco": "BoC",
