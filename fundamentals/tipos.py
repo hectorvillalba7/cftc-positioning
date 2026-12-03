@@ -75,7 +75,13 @@ def fred_mid(lower: str, upper: str):
 
 
 def ecb(key: str):
-    body = fetch(f"https://data-api.ecb.europa.eu/service/data/{key}?lastNObservations=5&format=csvdata").decode()
+    url = f"https://data-api.ecb.europa.eu/service/data/{key}?lastNObservations=5&format=csvdata"
+    try:
+        body = fetch(url).decode()
+    except Exception:  # noqa: BLE001 — la API del BCE devuelve 503 a ratos
+        import time
+        time.sleep(20)
+        body = fetch(url).decode()
     rows = [r for r in csv.DictReader(io.StringIO(body)) if _num(r.get("OBS_VALUE")) is not None]
     last = rows[-1]
     return dt.date.fromisoformat(last["TIME_PERIOD"][:10]), _num(last["OBS_VALUE"])
@@ -113,10 +119,27 @@ def boe_curve_2y():
     if col is None:
         raise ValueError(f"sin columna de 2 años; hojas {wb.sheetnames}")
     for row in reversed(rows):
-        if isinstance(row[0], (dt.datetime, dt.date)) and isinstance(row[col], (int, float)):
-            d = row[0].date() if isinstance(row[0], dt.datetime) else row[0]
+        d = _as_date(row[0]) if row else None
+        if d and len(row) > col and isinstance(row[col], (int, float)):
             return d, float(row[col])
-    raise ValueError("curva del BoE sin filas con fecha")
+    sample = [[repr(c)[:20] for c in r[:4]] for r in rows[:8]] + [[repr(c)[:20] for c in r[:4]] for r in rows[-3:]]
+    raise ValueError(f"curva del BoE sin filas con fecha; hoja {sheet.title}, columna {col}, muestra {sample}")
+
+
+def _as_date(v):
+    if isinstance(v, dt.datetime):
+        return v.date()
+    if isinstance(v, dt.date):
+        return v
+    if isinstance(v, (int, float)) and 30000 < v < 80000:  # número de serie de Excel
+        return dt.date(1899, 12, 30) + dt.timedelta(days=int(v))
+    if isinstance(v, str):
+        for fmt in ("%d %b %Y", "%d %b %y", "%Y-%m-%d", "%d/%m/%Y"):
+            try:
+                return dt.datetime.strptime(v.strip(), fmt).date()
+            except ValueError:
+                pass
+    return None
 
 
 def valet(series: str):
@@ -145,7 +168,7 @@ def snb(cube: str, d0: str):
         raise ValueError(f"SNB {cube}: sin cabecera")
     names = rows[header]
     idate, ivalue = names.index("Date"), names.index("Value")
-    idim = [i for i, n in enumerate(names) if n.startswith("D")]
+    idim = [i for i, n in enumerate(names) if re.fullmatch(r"D\d+", n)]
     data = [r for r in rows[header + 1:] if len(r) == len(names)]
     match = [r for r in data if any(r[i] == d0 for i in idim) and _num(r[ivalue]) is not None]
     if not match:
@@ -155,6 +178,42 @@ def snb(cube: str, d0: str):
     d = last[idate]
     d = dt.date.fromisoformat(d if len(d) == 10 else d + "-01")
     return d, _num(last[ivalue])
+
+
+def snb_issues_2y():
+    """Rendimiento del bono de la Confederación con vencimiento residual más cercano a 2 años."""
+    start = (dt.date.today() - dt.timedelta(days=20)).isoformat()
+    body = fetch(f"https://data.snb.ch/api/cube/rendoeid/data/csv/en?fromDate={start}").decode("utf-8-sig", "replace")
+    rows = [[c.strip().strip('"') for c in line.split(";")] for line in body.splitlines() if ";" in line]
+    header = next((i for i, r in enumerate(rows) if "Date" in r and "Value" in r), None)
+    if header is None:
+        raise ValueError(f"SNB rendoeid: sin cabecera; inicio {rows[:3]}")
+    names = rows[header]
+    idate, ivalue = names.index("Date"), names.index("Value")
+    dims = [i for i, n in enumerate(names) if re.fullmatch(r"D\d+", n)]
+    data = [r for r in rows[header + 1:] if len(r) == len(names) and _num(r[ivalue]) is not None]
+    if len(dims) < 2 or not data:
+        raise ValueError(f"SNB rendoeid: formato inesperado {names}; filas {len(data)}")
+    last_day = max(r[idate] for r in data)
+    day = [r for r in data if r[idate] == last_day]
+    # Una dimensión es la emisión y la otra la medida (rendimiento o vencimiento residual).
+    measure_dim = min(dims, key=lambda i: len({r[i] for r in day}))
+    issue_dim = next(i for i in dims if i != measure_dim)
+    measures = sorted({r[measure_dim] for r in day})
+    by_issue: dict = {}
+    for r in day:
+        by_issue.setdefault(r[issue_dim], {})[r[measure_dim]] = _num(r[ivalue])
+    # La medida de vencimiento residual es la que toma valores de años (mayores y crecientes).
+    def spread(m):
+        vals = [v[m] for v in by_issue.values() if m in v]
+        return max(vals) - min(vals) if vals else 0
+    if len(measures) != 2:
+        raise ValueError(f"SNB rendoeid: medidas {measures}")
+    maturity, yld = sorted(measures, key=spread, reverse=True)
+    best = min((v for v in by_issue.values() if maturity in v and yld in v), key=lambda v: abs(v[maturity] - 2))
+    if abs(best[maturity] - 2) > 0.75:
+        raise ValueError(f"SNB rendoeid: ninguna emisión cerca de 2 años (la más cercana, {best[maturity]})")
+    return dt.date.fromisoformat(last_day[:10]), best[yld]
 
 
 def mof_jgb_2y():
@@ -202,7 +261,7 @@ def rbnz_b2(kind: str):
     raise ValueError("RBNZ B2 sin filas con fecha")
 
 
-READERS = {"fred": fred, "fred_mid": fred_mid, "ecb": ecb, "boe": boe_iadb, "boe_curve": boe_curve_2y,
+READERS = {"fred": fred, "fred_mid": fred_mid, "ecb": ecb, "boe": boe_iadb, "boe_curve": boe_curve_2y, "snb_issues": snb_issues_2y,
            "valet": valet, "rba": rba, "snb": snb, "mof": mof_jgb_2y, "rbnz": rbnz_b2}
 
 # banco: (divisa, fuentes del tipo oficial, fuentes del bono a 2 años)
@@ -211,19 +270,24 @@ BANKS = {
     "BCE": ("EUR", [("ecb", ("FM/D.U2.EUR.4F.KR.DFR.LEV",))], [("ecb", ("YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y",))]),
     "BoE": ("GBP", [("boe", ("IUDBEDR",))], [("boe_curve", ())]),
     "BoJ": ("JPY", [], [("mof", ())]),
-    "SNB": ("CHF", [("snb", ("snbgwdzid", "LZ"))], [("snb", ("rendoblid", "2J"))]),
+    "SNB": ("CHF", [("snb", ("snbgwdzid", "LZ"))], [("snb_issues", ())]),
     "BoC": ("CAD", [("valet", ("V39079",))], [("valet", ("BD.CDN.2YR.DQ.YLD",))]),
-    "RBA": ("AUD", [("rba", ("f1", "FIRMMCRTD"))], [("rba", ("f2", "FCMYGBAG2"))]),
+    "RBA": ("AUD", [("rba", ("f1", "FIRMMCRTD"))], [("rba", ("f2", "FCMYGBAG2D"))]),
     "RBNZ": ("NZD", [("rbnz", ("ocr",))], [("rbnz", ("2y",))]),
     "Banxico": ("MXN", [], []),
 }
 
 
-def read_first(sources, log):
+MAX_AGE_DAYS = 10
+
+
+def read_first(sources, log, max_age=None):
     for name, args in sources:
         label = f"{name}{args}"
         try:
             d, v = READERS[name](*args)
+            if max_age is not None and (dt.date.today() - d).days > max_age:
+                raise ValueError(f"dato viejo: {d.isoformat()}")
             log.append({"fuente": label, "ok": True, "fecha": d.isoformat(), "valor": v})
             return d, v, label
         except Exception as e:  # noqa: BLE001 — se anota y se prueba la siguiente
@@ -276,7 +340,7 @@ def main() -> int:
     for bank, (ccy, policy_sources, yield_sources) in BANKS.items():
         log: list = []
         pol = policy_rate(bank, ccy, policy_sources, seeds, log)
-        y2 = read_first(yield_sources, log)
+        y2 = read_first(yield_sources, log, max_age=MAX_AGE_DAYS)
         entry = {"banco": bank, "divisa": ccy, "fuentes": log}
         if pol:
             entry.update(tipo_oficial=pol[1], tipo_fecha=pol[0].isoformat(), tipo_fuente=pol[2])
