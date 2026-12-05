@@ -160,9 +160,10 @@ def pairs_with_max_out() -> dict[str, list[str]]:
 
 
 def sigma_for(history: list[dict], currency: str, slug: str) -> tuple[float | None, int]:
-    raws = [e["surprise_raw"] for e in history
-            if e["record_type"] == "event_post" and e["currency"] == currency
-            and e["event_id"].split("_", 2)[2] == slug and e.get("surprise_raw") is not None]
+    # Un dato puede tener varias líneas (la de la reacción repite el event_post): cuenta una vez.
+    raws = list({e["event_id"]: e["surprise_raw"] for e in history
+                 if e["record_type"] == "event_post" and e["currency"] == currency
+                 and e["event_id"].split("_", 2)[2] == slug and e.get("surprise_raw") is not None}.values())
     if len(raws) < MIN_SIGMA_N:
         return None, len(raws)
     sd = statistics.pstdev(raws)

@@ -1,7 +1,9 @@
 name: Calendario de fundamentales
 
 # Cada hora en días laborables: registra los datos publicados (consenso y
-# dato real) y actualiza la agenda de la semana. Ver fundamentals/calendario.py.
+# dato real), actualiza la agenda de la semana (fundamentals/calendario.py) y
+# calcula la reacción del precio tras cada dato en los pares con max out
+# (regla del NewsPivot, fundamentals/reacciones.py).
 on:
   schedule:
     - cron: "17 * * * 1-5"
@@ -22,10 +24,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt yfinance
       - name: Recoger el calendario
         run: python -m fundamentals.calendario
+      - name: Reacción del precio tras los datos
+        if: ${{ !cancelled() }}
+        run: python -m fundamentals.reacciones
       - name: Guardar en el repositorio
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
