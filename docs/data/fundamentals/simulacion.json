@@ -1,0 +1,108 @@
+{
+ "fecha": "2026-12-05T15:32Z",
+ "tokens_entrada_estimados_total": 67548,
+ "divisas": [
+  {
+   "divisa": "USD",
+   "caracteres_entrada": 48502,
+   "tokens_entrada_estimados": 13858,
+   "datos": 9,
+   "agenda": 0,
+   "banco_central": 10,
+   "textos_completos": 2,
+   "noticias": 25,
+   "avisos": []
+  },
+  {
+   "divisa": "EUR",
+   "caracteres_entrada": 36093,
+   "tokens_entrada_estimados": 10312,
+   "datos": 8,
+   "agenda": 0,
+   "banco_central": 12,
+   "textos_completos": 2,
+   "noticias": 5,
+   "avisos": []
+  },
+  {
+   "divisa": "GBP",
+   "caracteres_entrada": 26897,
+   "tokens_entrada_estimados": 7685,
+   "datos": 1,
+   "agenda": 0,
+   "banco_central": 10,
+   "textos_completos": 2,
+   "noticias": 1,
+   "avisos": []
+  },
+  {
+   "divisa": "JPY",
+   "caracteres_entrada": 36043,
+   "tokens_entrada_estimados": 10298,
+   "datos": 1,
+   "agenda": 0,
+   "banco_central": 12,
+   "textos_completos": 2,
+   "noticias": 5,
+   "avisos": []
+  },
+  {
+   "divisa": "CHF",
+   "caracteres_entrada": 21847,
+   "tokens_entrada_estimados": 6242,
+   "datos": 1,
+   "agenda": 0,
+   "banco_central": 11,
+   "textos_completos": 2,
+   "noticias": 1,
+   "avisos": []
+  },
+  {
+   "divisa": "CAD",
+   "caracteres_entrada": 21675,
+   "tokens_entrada_estimados": 6193,
+   "datos": 6,
+   "agenda": 0,
+   "banco_central": 3,
+   "textos_completos": 2,
+   "noticias": 3,
+   "avisos": []
+  },
+  {
+   "divisa": "AUD",
+   "caracteres_entrada": 19678,
+   "tokens_entrada_estimados": 5622,
+   "datos": 2,
+   "agenda": 0,
+   "banco_central": 1,
+   "textos_completos": 1,
+   "noticias": 2,
+   "avisos": []
+  },
+  {
+   "divisa": "NZD",
+   "caracteres_entrada": 13883,
+   "tokens_entrada_estimados": 3967,
+   "datos": 0,
+   "agenda": 0,
+   "banco_central": 2,
+   "textos_completos": 0,
+   "noticias": 1,
+   "avisos": [
+    "texto de https://www.rbnz.govt.nz/news-and-events/news/2026/11/payments-system-modernisation-crucial-for-global-connection: HTTPError",
+    "texto de https://www.rbnz.govt.nz/news-and-events/news/2026/11/new-rbnz-research-sheds-light-on-economic-impacts-of-drought: HTTPError"
+   ]
+  },
+  {
+   "divisa": "MXN",
+   "caracteres_entrada": 11800,
+   "tokens_entrada_estimados": 3371,
+   "datos": 0,
+   "agenda": 0,
+   "banco_central": 0,
+   "textos_completos": 0,
+   "noticias": 0,
+   "avisos": []
+  }
+ ]
+}
