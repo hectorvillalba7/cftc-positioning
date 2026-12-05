@@ -144,7 +144,7 @@ class AreaReading(Strict):
 
 
 class InflationTarget(Strict):
-    position: Literal["above", "within", "below"]
+    position: Literal["above", "within", "below", "no_data"] = Field(description="no_data si no hay dato de inflación en las fuentes")
     measure: Literal["headline", "core", "trimmed_mean", "other"] = Field(description="Qué inflación mira el banco central")
     note: str = Field(max_length=240)
 
@@ -267,7 +267,8 @@ class CurrencySheet(Record):
 class MaxOut(Strict):
     """Copiado de docs/data/index.json (latest_events) de tu web COT."""
     report: Literal["tff", "legacy"]
-    group: Literal["asset_mgr", "dealer", "lev_money", "other_rept", "noncomm", "comm"]
+    group: Literal["asset_mgr", "dealer", "lev_money", "other_rept", "noncomm", "comm"] | None = Field(
+        description="None en la columna de traders totales (tt), que no es de ningún grupo")
     column: Literal["tt", "tl", "ts", "pl", "ps"]
     cot_date: dt.date
     value: int
@@ -315,7 +316,7 @@ class PairVerdict(Record):
     record_type: Literal["pair_verdict"] = "pair_verdict"
     pair: Pair
     max_outs: list[MaxOut] = by_code(min_length=1)
-    crowded_side: Side = Field(description="Lado saturado, respecto al par tal como se cotiza")
+    crowded_side: Side = by_code(description="Lado saturado, respecto al par tal como se cotiza (fundamentals/maxouts.py)")
     motive: str = Field(max_length=240, description="Qué construyó la posición")
     motive_state: Literal["strengthening", "stalling", "reversing"]
     evidence: list[Evidence] = Field(min_length=1)

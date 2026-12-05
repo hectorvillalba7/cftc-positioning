@@ -41,7 +41,7 @@ from pathlib import Path
 from fundamentals import schemas as S
 
 MODEL = os.environ.get("FICHAS_MODELO", "sonnet")
-PROMPT_VERSION = "0.1"
+PROMPT_VERSION = "0.2"  # 0.2: inflación sin dato = no_data
 MAX_BUDGET_USD = os.environ.get("FICHAS_TOPE_USD", "1.00")  # tope de seguridad por llamada
 SYSTEM_PROMPT = Path("fundamentals/prompts/ficha_sistema.md")
 UA = "Mozilla/5.0 (compatible; cftc-positioning/0.1; +https://github.com/hectorvillalba7/cftc-positioning)"
@@ -267,9 +267,9 @@ def agent_schema() -> dict:
     return S._drop_code_fields(S.CurrencySheet.model_json_schema())
 
 
-def call_claude(user_prompt: str, schema: dict) -> dict:
+def call_claude(user_prompt: str, schema: dict, system_prompt: Path = SYSTEM_PROMPT) -> dict:
     cmd = ["claude", "-p", "--output-format", "json", "--model", MODEL, "--tools", "",
-           "--system-prompt-file", str(SYSTEM_PROMPT), "--json-schema", json.dumps(schema, ensure_ascii=False),
+           "--system-prompt-file", str(system_prompt), "--json-schema", json.dumps(schema, ensure_ascii=False),
            "--max-budget-usd", MAX_BUDGET_USD, "--no-session-persistence"]
     proc = subprocess.run(cmd, input=user_prompt, capture_output=True, text=True, timeout=600)
     try:
@@ -289,10 +289,12 @@ def extract_sheet(out: dict) -> dict:
     return json.loads(m.group())
 
 
-def usage_line(out: dict, ccy: str, run_id: str, attempt: int, ok: bool, error: str | None, now: dt.datetime) -> dict:
+def usage_line(out: dict, ccy: str, run_id: str, attempt: int, ok: bool, error: str | None, now: dt.datetime,
+               agente: str = "fichas") -> dict:
+    """Una línea de consumo. En el agente de veredictos, «divisa» lleva el par."""
     u = out.get("usage") or {}
     return {
-        "as_of": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "run_id": run_id, "divisa": ccy, "intento": attempt, "ok": ok,
+        "as_of": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "agente": agente, "run_id": run_id, "divisa": ccy, "intento": attempt, "ok": ok,
         "modelo": MODEL, "model_usage": list((out.get("modelUsage") or out.get("model_usage") or {}).keys()),
         "input_tokens": u.get("input_tokens"), "output_tokens": u.get("output_tokens"),
         "cache_read_input_tokens": u.get("cache_read_input_tokens"), "cache_creation_input_tokens": u.get("cache_creation_input_tokens"),
@@ -342,23 +344,29 @@ def write_views(now: dt.datetime) -> None:
             latest[ccy] = r
     OUT_SHEETS.parent.mkdir(parents=True, exist_ok=True)
     OUT_SHEETS.write_text(json.dumps({"generado": now.strftime("%Y-%m-%dT%H:%MZ"), "fichas": latest}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    write_usage_view(now)
 
+
+def write_usage_view(now: dt.datetime) -> None:
+    """docs/data/fundamentals/consumo.json: consumo por lectura y agente."""
     rows = []
     for f in sorted(USAGE.glob("*.jsonl")):
         rows += [json.loads(l) for l in f.read_text(encoding="utf-8").splitlines() if l.strip()]
     runs: dict = {}
     for r in rows:
-        k = runs.setdefault(r["run_id"], {"run_id": r["run_id"], "fecha": r["as_of"][:10], "llamadas": 0, "fichas_ok": 0,
+        agente = r.get("agente", "fichas")
+        k = runs.setdefault((agente, r["run_id"]), {"agente": agente, "run_id": r["run_id"], "fecha": r["as_of"][:10], "llamadas": 0, "ok": 0,
                                           "input_tokens": 0, "output_tokens": 0, "cache_read_input_tokens": 0,
                                           "cache_creation_input_tokens": 0, "coste_equivalente_usd": 0.0, "errores": 0})
         k["llamadas"] += 1
-        k["fichas_ok"] += 1 if r["ok"] else 0
+        k["ok"] += 1 if r["ok"] else 0
         k["errores"] += 0 if r["ok"] else 1
         for f in ("input_tokens", "output_tokens", "cache_read_input_tokens", "cache_creation_input_tokens"):
             k[f] += r.get(f) or 0
         k["coste_equivalente_usd"] = round(k["coste_equivalente_usd"] + (r.get("coste_equivalente_usd") or 0), 4)
-    run_list = sorted(runs.values(), key=lambda x: x["run_id"])
-    full = [r for r in run_list if r["fichas_ok"] >= 9]
+    run_list = sorted(runs.values(), key=lambda x: (x["run_id"], x["agente"]))
+    full = [r for r in run_list if r["agente"] == "fichas" and r["ok"] >= 9]
+    verdicts = [r for r in run_list if r["agente"] == "veredictos" and r["ok"]]
     avg = (lambda xs, f: round(sum(x[f] for x in xs) / len(xs), 4) if xs else None)
     summary = {
         "generado": now.strftime("%Y-%m-%dT%H:%MZ"),
@@ -366,6 +374,7 @@ def write_views(now: dt.datetime) -> None:
                  "sirve para comparar lecturas y calibrar qué parte del límite semanal consume cada una."),
         "lecturas": len(run_list), "lecturas_completas": len(full),
         "media_por_lectura_completa": {f: avg(full, f) for f in ("input_tokens", "output_tokens", "cache_read_input_tokens", "coste_equivalente_usd")},
+        "media_por_lectura_de_veredictos": {f: avg(verdicts, f) for f in ("ok", "input_tokens", "output_tokens", "coste_equivalente_usd")},
         "ultimas": run_list[-30:],
     }
     OUT_USAGE.write_text(json.dumps(summary, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

@@ -222,19 +222,19 @@
         "report": "tff",
         "group": "dealer",
         "column": "pl",
-        "cot_date": "2026-11-24",
-        "value": 174892,
-        "prev_max": 172185,
-        "prev_max_date": "2026-11-17"
+        "cot_date": "2026-12-01",
+        "value": 204529,
+        "prev_max": 174892,
+        "prev_max_date": "2026-11-24"
       },
       {
         "report": "legacy",
         "group": "comm",
         "column": "pl",
-        "cot_date": "2026-11-24",
-        "value": 382821,
-        "prev_max": 271564,
-        "prev_max_date": "2026-09-08"
+        "cot_date": "2026-12-01",
+        "value": 388142,
+        "prev_max": 382821,
+        "prev_max_date": "2026-11-24"
       }
     ],
     "crowded_side": "short",

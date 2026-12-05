@@ -1,20 +1,31 @@
-name: Fichas de fundamentales
+name: Agentes de fundamentales
 
-# Cada día laborable, después del calendario y del mercado de tipos, el
-# agente rellena la ficha de cada divisa. Ver fundamentals/fichas.py.
-# A mano: Actions → "Fichas de fundamentales" → Run workflow (se puede
-# limitar a unas divisas o simular sin llamar a Claude).
+# Cada día laborable, después del calendario y del mercado de tipos:
+# 1. el agente de fichas rellena la ficha de cada divisa (fundamentals/fichas.py);
+# 2. el agente de veredictos dice en qué escenario está cada par con max out
+#    activo en la web COT (fundamentals/veredictos.py).
+# A mano: Actions → "Agentes de fundamentales" → Run workflow. Se puede lanzar
+# solo uno de los dos, limitar las fichas a unas divisas o simular sin llamar a Claude.
 on:
   schedule:
     - cron: "35 7 * * 1-5"
   workflow_dispatch:
     inputs:
+      agentes:
+        description: "Qué agentes ejecutar"
+        type: choice
+        options: [fichas y veredictos, solo fichas, solo veredictos]
+        default: fichas y veredictos
       divisas:
-        description: "Divisas separadas por comas (vacío = las nueve)"
+        description: "Fichas: divisas separadas por comas (vacío = las nueve)"
+        required: false
+        default: ""
+      pares:
+        description: "Veredictos: pares separados por comas (vacío = todos los que tienen max out)"
         required: false
         default: ""
       simular:
-        description: "Solo medir el tamaño de la entrada, sin llamar a Claude"
+        description: "Solo medir el tamaño de la entrada, sin llamar a Claude ni guardar nada"
         type: boolean
         default: false
 
@@ -22,21 +33,23 @@ permissions:
   contents: write
 
 concurrency:
-  group: fundamentales-fichas
+  group: fundamentales-agentes
   cancel-in-progress: false
 
 jobs:
-  fichas:
+  agentes:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
       SIMULAR: ${{ inputs.simular == true }}
+      FICHAS: ${{ inputs.agentes != 'solo veredictos' }}
+      VEREDICTOS: ${{ inputs.agentes != 'solo fichas' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -r requirements.txt
+      - run: pip install -r requirements.txt yfinance
       - uses: actions/setup-node@v4
         if: env.SIMULAR != 'true'
         with:
@@ -44,43 +57,63 @@ jobs:
       - name: Instalar Claude Code
         if: env.SIMULAR != 'true'
         run: npm install -g @anthropic-ai/claude-code
-      - name: Rellenar las fichas
+
+      - name: Preparar el token
+        id: token
+        if: env.SIMULAR != 'true'
         env:
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          CLAUDE_CODE_OAUTH_TOKEN_RAW: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          DIVISAS: ${{ inputs.divisas }}
+          RAW: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
-          if [ "$SIMULAR" = "true" ]; then
-            python -m fundamentals.fichas --simular --divisas "$DIVISAS" --informe docs/data/fundamentals/simulacion.json
-            exit 0
-          fi
           # El token se copia de la terminal: quita saltos de línea, espacios,
           # comillas y un posible "export CLAUDE_CODE_OAUTH_TOKEN=" delante.
-          tok=$(printf '%s' "$CLAUDE_CODE_OAUTH_TOKEN" | tr -d "[:space:]\"'")
+          tok=$(printf '%s' "$RAW" | tr -d "[:space:]\"'")
           tok=${tok#export}; tok=${tok#CLAUDE_CODE_OAUTH_TOKEN=}
           if [ -z "$tok" ]; then
             echo "::error::Falta el secreto CLAUDE_CODE_OAUTH_TOKEN (claude setup-token → Settings → Secrets → Actions)."
             exit 1
           fi
           echo "::add-mask::$tok"
-          export CLAUDE_CODE_OAUTH_TOKEN="$tok"
           case "$tok" in sk-ant-oat*) forma="sí" ;; *) forma="no" ;; esac
-          echo "Token: ${#tok} caracteres (el secreto tenía ${#CLAUDE_CODE_OAUTH_TOKEN_RAW}); empieza por sk-ant-oat: $forma"
-          # Llamada mínima para comprobar que el token sirve antes de leer las divisas.
-          out=$(claude -p "Responde solo: ok" --output-format json --tools "" --no-session-persistence --model sonnet 2>&1 || true)
+          echo "Token: ${#tok} caracteres (el secreto tenía ${#RAW}); empieza por sk-ant-oat: $forma"
+          # Llamada mínima para comprobar que el token sirve antes de nada.
+          out=$(CLAUDE_CODE_OAUTH_TOKEN="$tok" claude -p "Responde solo: ok" --output-format json --tools "" --no-session-persistence --model sonnet 2>&1 || true)
           if ! printf '%s' "$out" | python -c "import json,sys; d=json.loads(sys.stdin.read()); print('Comprobación del token:', d.get('result')); sys.exit(1 if d.get('is_error') else 0)"; then
             printf '%s\n' "$out" | head -c 400; echo
             echo "::error::Claude Code no acepta el token. Vuelve a ejecutar claude setup-token y pega el token completo en el secreto CLAUDE_CODE_OAUTH_TOKEN."
             exit 1
           fi
-          python -m fundamentals.fichas --divisas "$DIVISAS"
+          echo "CLAUDE_CODE_OAUTH_TOKEN=$tok" >> "$GITHUB_ENV"
+
+      - name: Fichas de las divisas
+        if: env.FICHAS == 'true' && (env.SIMULAR == 'true' || steps.token.outcome == 'success')
+        env:
+          DIVISAS: ${{ inputs.divisas }}
+        run: |
+          if [ "$SIMULAR" = "true" ]; then
+            python -m fundamentals.fichas --simular --divisas "$DIVISAS"
+          else
+            python -m fundamentals.fichas --divisas "$DIVISAS"
+          fi
+
+      - name: Veredictos de los pares con max out
+        # Corre aunque falle alguna ficha: usa la última ficha de cada divisa.
+        if: ${{ !cancelled() && env.VEREDICTOS == 'true' && (env.SIMULAR == 'true' || steps.token.outcome == 'success') }}
+        env:
+          PARES: ${{ inputs.pares }}
+        run: |
+          if [ "$SIMULAR" = "true" ]; then
+            python -m fundamentals.veredictos --simular --pares "$PARES"
+          else
+            python -m fundamentals.veredictos --pares "$PARES"
+          fi
+
       - name: Guardar en el repositorio
-        if: always()
+        if: ${{ !cancelled() && env.SIMULAR != 'true' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add registro docs/data/fundamentals 2>/dev/null || true
           git diff --cached --quiet && exit 0
-          git commit -m "Fichas de fundamentales actualizadas"
+          git commit -m "Fichas y veredictos de fundamentales actualizados"
           for i in 1 2 3; do git pull --rebase --autostash && git push && exit 0; sleep 5; done
           exit 1

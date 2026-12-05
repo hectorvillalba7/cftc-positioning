@@ -12,6 +12,7 @@ Reglas de la salida:
 - Las puntuaciones van de −2 a +2 desde el punto de vista de la divisa: negativo la debilita, positivo la refuerza. La postura del banco central va de −2 (muy paloma) a +2 (muy halcón), y scores.central_bank debe ser igual a central_bank.stance.
 - scores.narrative debe tener el signo de narrative.effect: "supports" ≥ 0, "hurts" ≤ 0, "neutral" = 0.
 - economy lleva las siete áreas, cada una una vez: employment, inflation, growth, consumption, industry, housing, external.
+- inflation_target.position: "above", "within" o "below" solo si las fuentes dan un dato de inflación; si no, "no_data".
 - central_bank.bank es exactamente el nombre que se te indica.
 - next_meeting solo si conoces la fecha de la próxima reunión por la agenda o las fuentes; si no, null. Sus probabilidades (p_agent) son tu estimación y suman 1.
 - members: solo miembros que aparezcan en las fuentes, con un resumen propio de lo que dijeron (nunca una cita literal) y is_new=false si repiten lo ya dicho.
