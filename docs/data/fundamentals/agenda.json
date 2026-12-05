@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T00:59Z",
+ "generado": "2026-12-05T16:57Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
@@ -45,7 +45,9 @@
    "impacto": "high",
    "consenso": "-0.1%",
    "anterior": "0.0%",
-   "pares_con_max_out": [],
+   "pares_con_max_out": [
+    "USDCAD"
+   ],
    "pasado": true
   },
   {
@@ -115,10 +117,11 @@
    "anterior": "55.5",
    "pares_con_max_out": [
     "AUDUSD",
-    "MXNUSD",
     "NZDUSD",
+    "USDCAD",
     "USDCHF",
-    "USDJPY"
+    "USDJPY",
+    "USDMXN"
    ],
    "pasado": true
   },
@@ -132,10 +135,11 @@
    "anterior": "7.52M",
    "pares_con_max_out": [
     "AUDUSD",
-    "MXNUSD",
     "NZDUSD",
+    "USDCAD",
     "USDCHF",
-    "USDJPY"
+    "USDJPY",
+    "USDMXN"
    ],
    "pasado": true
   },
@@ -197,10 +201,11 @@
    "anterior": "54.5",
    "pares_con_max_out": [
     "AUDUSD",
-    "MXNUSD",
     "NZDUSD",
+    "USDCAD",
     "USDCHF",
-    "USDJPY"
+    "USDJPY",
+    "USDMXN"
    ],
    "pasado": true
   },
@@ -212,7 +217,9 @@
    "impacto": "high",
    "consenso": "19.2K",
    "anterior": "-4.7K",
-   "pares_con_max_out": [],
+   "pares_con_max_out": [
+    "USDCAD"
+   ],
    "pasado": true
   },
   {
@@ -223,7 +230,9 @@
    "impacto": "high",
    "consenso": "6.7%",
    "anterior": "6.7%",
-   "pares_con_max_out": [],
+   "pares_con_max_out": [
+    "USDCAD"
+   ],
    "pasado": true
   },
   {
@@ -236,10 +245,11 @@
    "anterior": "0.4%",
    "pares_con_max_out": [
     "AUDUSD",
-    "MXNUSD",
     "NZDUSD",
+    "USDCAD",
     "USDCHF",
-    "USDJPY"
+    "USDJPY",
+    "USDMXN"
    ],
    "pasado": true
   },
@@ -253,10 +263,11 @@
    "anterior": "165K",
    "pares_con_max_out": [
     "AUDUSD",
-    "MXNUSD",
     "NZDUSD",
+    "USDCAD",
     "USDCHF",
-    "USDJPY"
+    "USDJPY",
+    "USDMXN"
    ],
    "pasado": true
   },
@@ -270,10 +281,11 @@
    "anterior": "4.1%",
    "pares_con_max_out": [
     "AUDUSD",
-    "MXNUSD",
     "NZDUSD",
+    "USDCAD",
     "USDCHF",
-    "USDJPY"
+    "USDJPY",
+    "USDMXN"
    ],
    "pasado": true
   },
@@ -287,10 +299,11 @@
    "anterior": "51.0",
    "pares_con_max_out": [
     "AUDUSD",
-    "MXNUSD",
     "NZDUSD",
+    "USDCAD",
     "USDCHF",
-    "USDJPY"
+    "USDJPY",
+    "USDMXN"
    ],
    "pasado": true
   },
@@ -304,10 +317,11 @@
    "anterior": "4.3%",
    "pares_con_max_out": [
     "AUDUSD",
-    "MXNUSD",
     "NZDUSD",
+    "USDCAD",
     "USDCHF",
-    "USDJPY"
+    "USDJPY",
+    "USDMXN"
    ],
    "pasado": true
   }
