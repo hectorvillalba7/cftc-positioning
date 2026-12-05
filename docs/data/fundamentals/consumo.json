@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-05T16:27Z",
+ "generado": "2026-12-05T16:29Z",
  "nota": "Coste equivalente = estimación de Claude Code a precio de API. Con la suscripción no se paga: sirve para comparar lecturas y calibrar qué parte del límite semanal consume cada una.",
- "lecturas": 2,
+ "lecturas": 3,
  "lecturas_completas": 0,
  "media_por_lectura_completa": {
   "input_tokens": null,
@@ -33,6 +33,18 @@
    "cache_creation_input_tokens": 0,
    "coste_equivalente_usd": 0.0,
    "errores": 2
+  },
+  {
+   "run_id": "20261205T1629Z",
+   "fecha": "2026-12-05",
+   "llamadas": 1,
+   "fichas_ok": 1,
+   "input_tokens": 2,
+   "output_tokens": 1793,
+   "cache_read_input_tokens": 0,
+   "cache_creation_input_tokens": 8774,
+   "coste_equivalente_usd": 0.053,
+   "errores": 0
   }
  ]
 }
