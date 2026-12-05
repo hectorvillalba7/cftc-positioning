@@ -110,20 +110,53 @@ El tipo oficial sale, por orden, de la API del banco, de la última decisión re
 
 ## Agente de fichas
 
-`fundamentals/fichas.py`, cada día laborable a las 07:35 UTC (workflow «Fichas de fundamentales»), después del calendario y del mercado de tipos.
+`fundamentals/fichas.py`, cada día laborable a las 07:35 UTC (workflow «Agentes de fundamentales»), después del calendario y del mercado de tipos.
 
 - Para cada divisa reúne los datos publicados de los últimos 21 días, la agenda que viene, la brecha del bono, lo último de su banco central (RSS oficiales y discursos del BIS, con el texto de las dos piezas más recientes), los titulares de los últimos 3 días y su ficha anterior.
 - Llama a Claude Code con la suscripción (`claude -p`, modelo `sonnet`, sin herramientas, con el esquema de la ficha como salida obligatoria y un tope de seguridad de 1 $ equivalente por llamada). Instrucciones del agente: `fundamentals/prompts/ficha_sistema.md`.
 - Completa los campos del código, reconstruye las fuentes desde la lista que se le dio (nunca guarda una URL escrita por el agente), valida y añade la ficha a `registro/fichas/AAAA-MM.jsonl`. Si la ficha no valida, reintenta una vez con el error.
 - Si se alcanza el límite del plan, para y no sigue con las demás divisas.
 
-A mano: Actions → «Fichas de fundamentales» → Run workflow. Se puede limitar a unas divisas (`AUD`) o marcar «simular» para medir la entrada sin llamar a Claude. Necesita el secreto `CLAUDE_CODE_OAUTH_TOKEN` (se genera con `claude setup-token`). Antes de leer, el workflow limpia el token (saltos de línea, espacios o comillas que se cuelan al copiarlo de la terminal) y lo prueba con una llamada mínima; si no vale, para con un error que lo dice.
+A mano: Actions → «Agentes de fundamentales» → Run workflow. Se puede lanzar solo uno de los dos agentes, limitar las fichas a unas divisas (`AUD`) o los veredictos a unos pares (`AUDUSD`), o marcar «simular» para medir la entrada sin llamar a Claude ni guardar nada. Necesita el secreto `CLAUDE_CODE_OAUTH_TOKEN` (se genera con `claude setup-token`). Antes de leer, el workflow limpia el token (saltos de línea, espacios o comillas que se cuelan al copiarlo de la terminal) y lo prueba con una llamada mínima; si no vale, para con un error que lo dice.
 
 Pruebas sin red ni Claude: `python -m fundamentals.prueba_fichas`.
 
+## Max out activos
+
+`fundamentals/maxouts.py` lee lo que ya publica la web COT (`docs/data/{tff,legacy}/*.json`) y no añade nada más del COT.
+
+- Un max out está activo si salió en alguno de los últimos 4 reportes COT del activo (`ACTIVE_REPORTS`).
+- Lado saturado, respecto al par tal como se opera:
+  - Asset Managers, Leveraged Funds (TFF) y Non-commercials (legacy): el lado de su max out (máximo de largos → saturado el largo).
+  - Dealers (TFF) y Commercials (legacy): el contrario, porque los especuladores están del otro lado.
+  - Traders totales: cuenta como max out pero no dice lado.
+- Si los max out de un par apuntan a lados distintos, o solo hay de traders totales, el par se queda sin veredicto y `veredictos.json` dice por qué.
+- La web muestra el peso como MXNUSD; aquí es USDMXN, como se opera. JPY, CAD y CHF ya vienen girados por la web.
+
+El calendario usa la misma regla para marcar los pares con max out en la agenda y en los eventos.
+
+`python -m fundamentals.maxouts` imprime los pares con max out activo y su lado.
+
+## Agente de veredictos
+
+`fundamentals/veredictos.py`, en el mismo workflow, justo después de las fichas (si alguna ficha falla, usa la última de esa divisa).
+
+- Para cada par con max out activo reúne:
+  - el lado saturado y qué columnas están en max out, sin cifras;
+  - la última ficha de las dos divisas;
+  - la brecha del bono de los dos bancos;
+  - un resumen del precio de Yahoo Finance (variación a 1, 4 y 13 semanas, rango de 52 semanas y variación desde el primer max out activo), que sirve solo para juzgar si el motivo está descontado;
+  - lo que queda de la agenda de la semana de las dos divisas;
+  - su veredicto anterior.
+- El agente decide el motivo y su estado, las pruebas, si está descontado, el catalizador (un evento de la agenda, por su `event_id`) y el escenario. Instrucciones: `fundamentals/prompts/veredicto_sistema.md`.
+- El código pone el par, el lado saturado, los max out, las fichas usadas, las brechas y la fecha, la divisa y el nombre del catalizador (salen de la agenda). Reconstruye las fuentes desde la lista que se dio al agente. Valida y añade el veredicto a `registro/veredictos/AAAA-MM.jsonl`, y la vista a `docs/data/fundamentals/veredictos.json`.
+- La agenda solo cubre la semana en curso. El fin de semana no queda ningún evento, así que no hay catalizador y el escenario es 1.
+
+Pruebas sin red ni Claude: `python -m fundamentals.prueba_veredictos`.
+
 ## Consumo
 
-Cada llamada deja una línea en `registro/consumo/AAAA-MM.jsonl` con los tokens (entrada, salida, caché), el coste equivalente a precio de API que estima Claude Code, la duración y si hubo error. `docs/data/fundamentals/consumo.json` resume cada lectura y la media de las lecturas completas.
+Cada llamada deja una línea en `registro/consumo/AAAA-MM.jsonl` con el agente (`fichas` o `veredictos`), los tokens (entrada, salida, caché), el coste equivalente a precio de API que estima Claude Code, la duración y si hubo error. `docs/data/fundamentals/consumo.json` resume cada lectura y la media de las lecturas completas.
 
 Con la suscripción no se paga por llamada, y el token de `setup-token` no permite leer el porcentaje del plan desde GitHub. Para saber cuántas lecturas caben:
 
@@ -137,6 +170,6 @@ Medida en simulación (5 dic 2026, fuentes reales): unos 67.500 tokens de entrad
 
 - Bono a 2 años del RBNZ y de Banxico (ver la tabla del mercado de tipos).
 - Probabilidad por reunión de la Fed con futuros de fed funds (`p_market`).
-- Reacción del precio tras cada dato (NewsPivot): necesita el lado saturado de cada par, que da el veredicto del agente.
-- Agente de veredictos para los pares con max out.
+- Reacción del precio tras cada dato (NewsPivot): el lado saturado ya está en `fundamentals/maxouts.py`; falta calcularla en el calendario.
+- Agenda de la semana siguiente: Forex Factory solo publica la semana en curso.
 - MXN: sin RSS de Banxico ni datos recientes en el calendario, su ficha tiene poca información.

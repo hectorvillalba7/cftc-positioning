@@ -41,7 +41,6 @@ FF_URL = "https://nfs.faireconomy.media/ff_calendar_thisweek.json"
 UA = "Mozilla/5.0 (compatible; cftc-positioning/0.1; +https://github.com/hectorvillalba7/cftc-positioning)"
 REGISTRY = Path("registro/eventos")
 AGENDA = Path("docs/data/fundamentals/agenda.json")
-INDEX = Path("docs/data/index.json")
 MIN_SIGMA_N = 6
 KEEP_IMPACT = {"high", "medium"}
 
@@ -154,23 +153,10 @@ def load_events() -> list[dict]:
 
 
 def pairs_with_max_out() -> dict[str, list[str]]:
-    """Divisa -> pares con algún max out en el último reporte de la web."""
-    if not INDEX.exists():
-        return {}
-    index = json.loads(INDEX.read_text())
-    pairs = set()
-    for report in index.get("reports", []):
-        if report["key"] not in ("tff", "legacy"):
-            continue
-        for a in report["assets"]:
-            name = a["name"].replace(" ", "")
-            if a.get("latest_events") and len(name) == 6 and name[:3] in S.CURRENCIES and name[3:] in S.CURRENCIES:
-                pairs.add(name)
-    out: dict[str, list[str]] = {}
-    for p in sorted(pairs):
-        for ccy in (p[:3], p[3:]):
-            out.setdefault(ccy, []).append(p)
-    return out
+    """Divisa -> pares con algún max out activo en la web COT (ver fundamentals/maxouts.py)."""
+    from fundamentals import maxouts
+
+    return maxouts.by_currency(maxouts.active())
 
 
 def sigma_for(history: list[dict], currency: str, slug: str) -> tuple[float | None, int]:
