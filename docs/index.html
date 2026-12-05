@@ -66,6 +66,8 @@ h1 { margin: 0; font-size: 19px; font-weight: 600; letter-spacing: -.01em; }
 .reports button + button { border-left: 1px solid var(--rule); }
 .reports button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
 .asof { margin-left: auto; color: var(--muted); }
+.fx-link { color: var(--label); text-decoration: none; font-weight: 500; }
+.fx-link:hover { text-decoration: underline; }
 .assets { display: flex; gap: 2px; margin-top: 12px; overflow-x: auto; border-bottom: 1px solid var(--rule); }
 .assets button {
   border: 0; background: transparent; padding: 7px 12px 8px; white-space: nowrap;
@@ -203,6 +205,7 @@ aside .none { padding: 12px; color: var(--muted); }
   <div class="top-row">
     <h1>Posicionamiento CFTC</h1>
     <div class="reports" id="reports" role="group" aria-label="Reporte"></div>
+    <a class="fx-link" href="fundamentales.html">Fundamentales FX →</a>
     <div class="asof" id="asof"></div>
   </div>
   <nav class="assets" id="assets" role="tablist" aria-label="Activo"></nav>

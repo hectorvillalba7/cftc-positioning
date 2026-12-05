@@ -33,6 +33,8 @@ from fundamentals import maxouts as M
 from fundamentals import schemas as S
 
 REGISTRY = Path("registro/eventos")
+OUT_DATA = Path("docs/data/fundamentals/datos.json")
+VIEW_DAYS = 30
 NY = ZoneInfo("America/New_York")
 LOOKBACK_DAYS = 7
 STAGES = (2, 6)
@@ -142,6 +144,24 @@ def pending(posts: dict[str, dict], active: dict[str, dict], now: dt.datetime) -
     return out
 
 
+def write_view(now: dt.datetime) -> None:
+    """docs/data/fundamentals/datos.json: los datos de los últimos 30 días, con su reacción, para la web."""
+    rows = []
+    for post in latest_posts().values():
+        released = dt.datetime.fromisoformat(post["released_at"].replace("Z", "+00:00"))
+        if now - released <= dt.timedelta(days=VIEW_DAYS):
+            rows.append({"event_id": post["event_id"], "divisa": post["currency"], "tipo": post["kind"], "dato": post["name"],
+                         "publicado": released.strftime("%Y-%m-%dT%H:%MZ"), "impacto": post.get("impact"),
+                         "unidad": post.get("unit"), "real": post.get("actual"), "consenso": post.get("consensus"),
+                         "anterior": post.get("previous"), "mas_alto_es_bueno": post.get("higher_is_good"),
+                         "sorpresa_bruta": post.get("surprise_raw"), "sorpresa_sigma": post.get("surprise_sigma"),
+                         "sigma_n": post.get("sigma_n"), "reacciones": post.get("reactions", [])})
+    rows.sort(key=lambda r: r["publicado"], reverse=True)
+    OUT_DATA.parent.mkdir(parents=True, exist_ok=True)
+    OUT_DATA.write_text(json.dumps({"generado": now.strftime("%Y-%m-%dT%H:%MZ"), "datos": rows}, ensure_ascii=False, indent=1) + "\n",
+                        encoding="utf-8")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--dry-run", action="store_true", help="calcula e imprime, sin escribir")
@@ -178,6 +198,8 @@ def main() -> int:
         if not args.dry_run:
             S.append_record(REGISTRY / f"{now:%Y-%m}.jsonl", record)
         written += 1
+    if not args.dry_run:
+        write_view(now)
     print(json.dumps({"ejecucion": now.strftime("%Y-%m-%dT%H:%MZ"), "pendientes": len(todo), "escritos": written,
                       "errores": errors}, ensure_ascii=False))
     return 0

@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fundamentales FX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #EEF1F4; --panel: #FFFFFF; --ink: #16202E; --muted: #5B6878;
+  --line: #E3E8ED; --rule: #B9C3CE; --head: #E6EBF0; --hover: #F5F7F9;
+  --label: #0070C0; --record: #6A35D8; --record-soft: #EFE8FD;
+  --s1-bg: #DCEBFA; --s1-fg: #0B4F8A; --s2-bg: #FCEFD2; --s2-fg: #6B4500; --s3-bg: #DDF1E3; --s3-fg: #1E6B3A;
+  --neg2: #E2484F; --neg1: #F6C3C5; --zero: #E6EBF0; --pos1: #BFE6CB; --pos2: #2E9D57;
+  --good: #1E7A43; --bad: #C2333A;
+  box-sizing: border-box;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0F151C; --panel: #151D26; --ink: #E4EAF0; --muted: #8E9BAA;
+    --line: #232E3A; --rule: #3B4958; --head: #1C2631; --hover: #1A232D;
+    --label: #2F8FD8; --record: #B49BFF; --record-soft: #2A2244;
+    --s1-bg: #1D3349; --s1-fg: #9CCBF5; --s2-bg: #40351C; --s2-fg: #F2D08A; --s3-bg: #1F3A2B; --s3-fg: #9ED9B1;
+    --neg2: #C9474E; --neg1: #4A2A2E; --zero: #232E3A; --pos1: #22432F; --pos2: #3E9B60;
+    --good: #6CC98F; --bad: #F08A8F;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0F151C; --panel: #151D26; --ink: #E4EAF0; --muted: #8E9BAA;
+  --line: #232E3A; --rule: #3B4958; --head: #1C2631; --hover: #1A232D;
+  --label: #2F8FD8; --record: #B49BFF; --record-soft: #2A2244;
+  --s1-bg: #1D3349; --s1-fg: #9CCBF5; --s2-bg: #40351C; --s2-fg: #F2D08A; --s3-bg: #1F3A2B; --s3-fg: #9ED9B1;
+  --neg2: #C9474E; --neg1: #4A2A2E; --zero: #232E3A; --pos1: #22432F; --pos2: #3E9B60;
+  --good: #6CC98F; --bad: #F08A8F;
+}
+*, *::before, *::after { box-sizing: inherit; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 14px/1.45 "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+a { color: var(--label); text-decoration: none; }
+a:hover { text-decoration: underline; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--label); outline-offset: 1px; }
+
+/* Cabecera, igual que la web COT */
+.top { padding: 14px 20px 12px; border-bottom: 1px solid var(--rule); padding-top: calc(14px + env(safe-area-inset-top, 0px)); }
+.top-row { display: flex; align-items: center; gap: 10px 18px; flex-wrap: wrap; max-width: 1240px; margin: 0 auto; }
+h1 { margin: 0; font-size: 19px; font-weight: 600; letter-spacing: -.01em; }
+.views { display: flex; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; }
+.views a { padding: 4px 12px; color: inherit; }
+.views a + a { border-left: 1px solid var(--rule); }
+.views a[aria-current="page"] { background: var(--ink); color: var(--bg); }
+.views a:hover { text-decoration: none; background: var(--hover); }
+.views a[aria-current="page"]:hover { background: var(--ink); }
+.asof { margin-left: auto; color: var(--muted); font-size: 13px; }
+
+#view { max-width: 1240px; margin: 0 auto; padding: 16px 20px 32px; }
+.crumb { display: inline-block; margin-bottom: 6px; }
+.page-head { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 12px; margin-bottom: 4px; }
+.page-head h2 { margin: 0; font-size: 24px; font-weight: 600; }
+.sub { color: var(--muted); margin: 2px 0 12px; }
+
+section.panel { background: var(--panel); border: 1px solid var(--rule); border-radius: 6px; padding: 14px 16px; margin-top: 14px; }
+section.panel > h3 { margin: 0 0 2px; font-size: 16px; font-weight: 600; }
+section.panel > .hint { margin: 0 0 10px; color: var(--muted); font-size: 13px; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+.cols > section.panel { margin-top: 14px; }
+
+.badge { border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 600; white-space: nowrap; display: inline-block; }
+.sc1 { background: var(--s1-bg); color: var(--s1-fg); }
+.sc2 { background: var(--s2-bg); color: var(--s2-fg); }
+.sc3 { background: var(--s3-bg); color: var(--s3-fg); }
+.chip { border: 1px solid var(--record); background: var(--record-soft); border-radius: 999px; padding: 1px 9px; font-size: 12.5px; display: inline-block; margin: 2px 4px 2px 0; white-space: nowrap; }
+.chip.plain { border-color: var(--rule); background: transparent; }
+.dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--record); margin-left: 6px; vertical-align: 1px; }
+.muted { color: var(--muted); }
+.small { font-size: 12.5px; }
+.good { color: var(--good); } .bad { color: var(--bad); }
+
+/* Tarjetas de señales activas */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 12px; }
+.card { border: 1px solid var(--line); border-radius: 6px; padding: 12px; display: flex; flex-direction: column; gap: 6px; background: var(--panel); }
+.card header { display: flex; align-items: center; gap: 8px; }
+.card h4 { margin: 0; font-size: 17px; font-weight: 600; }
+.card .side { margin-left: auto; color: var(--muted); font-size: 12.5px; }
+.card dl { display: grid; grid-template-columns: 92px 1fr; gap: 4px 10px; margin: 4px 0 0; font-size: 13px; }
+.card dt { color: var(--muted); }
+.card dd { margin: 0; }
+.card .go { margin-top: auto; padding-top: 4px; font-weight: 500; }
+
+/* Tablas */
+.tw { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+thead th { background: var(--head); font-weight: 500; color: var(--muted); white-space: nowrap; border-bottom-color: var(--rule); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tbody tr.link { cursor: pointer; }
+tbody tr.link:hover td { background: var(--hover); }
+tr.hl td { background: var(--record-soft); }
+tr.grp td { background: var(--head); font-weight: 600; font-size: 12.5px; }
+.sc { display: inline-block; min-width: 34px; text-align: center; border-radius: 4px; padding: 2px 6px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.v-2 { background: var(--neg2); color: #fff; } .v-1 { background: var(--neg1); }
+.v0 { background: var(--zero); color: var(--muted); } .v1 { background: var(--pos1); } .v2 { background: var(--pos2); color: #fff; }
+.clamp { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; max-width: 46ch; }
+.legend { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; color: var(--muted); font-size: 12.5px; margin-bottom: 8px; }
+
+/* Segmentos (estado del motivo, desgaste, escenario) */
+.seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; margin: 6px 0; }
+.seg span { padding: 3px 10px; font-size: 13px; color: var(--muted); }
+.seg span + span { border-left: 1px solid var(--rule); }
+.seg span.on { background: var(--ink); color: var(--bg); font-weight: 500; }
+ul.ev { margin: 8px 0 0; padding-left: 18px; }
+ul.ev li { margin: 4px 0; }
+.blk { font-weight: 600; }
+.src { font-size: 11.5px; color: var(--muted); }
+.kv { display: grid; grid-template-columns: max-content 1fr; gap: 4px 12px; margin: 6px 0; }
+.kv dt { color: var(--muted); } .kv dd { margin: 0; }
+
+.scen { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.scen > div { border: 1px solid var(--line); border-radius: 6px; padding: 10px; color: var(--muted); }
+.scen > div.on { border: 2px solid var(--ink); color: var(--ink); }
+.scen b { display: block; margin-bottom: 4px; color: var(--ink); }
+
+.empty { padding: 28px; text-align: center; color: var(--muted); }
+footer.foot { max-width: 1240px; margin: 0 auto; padding: 0 20px 24px; color: var(--muted); font-size: 12.5px; }
+ol.sources { margin: 6px 0 0; padding-left: 20px; font-size: 13px; }
+ol.sources li { margin: 2px 0; }
+
+@media (max-width: 820px) {
+  .top, #view, footer.foot { padding-left: 12px; padding-right: 12px; }
+  .asof { margin-left: 0; width: 100%; }
+  .cols, .scen { grid-template-columns: 1fr; }
+  .cards { grid-template-columns: 1fr; }
+  .clamp { max-width: none; }
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-row">
+    <h1>Fundamentales FX</h1>
+    <nav class="views" aria-label="Vista">
+      <a href="index.html">Posicionamiento CFTC</a>
+      <a href="#" aria-current="page">Fundamentales</a>
+    </nav>
+    <div class="asof" id="asof"></div>
+  </div>
+</header>
+<main id="view"><div class="empty">Cargando…</div></main>
+<footer class="foot" id="foot"></footer>
+
+<script>
+(function () {
+  const $ = (s) => document.querySelector(s);
+  const D = {};  // datos cargados
+  const esc = (v) => String(v == null ? '' : v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const safeUrl = (u) => (typeof u === 'string' && /^https?:\/\//i.test(u) ? u : null);
+
+  const CCY = { USD: 'Dólar estadounidense', EUR: 'Euro', GBP: 'Libra esterlina', JPY: 'Yen japonés', CHF: 'Franco suizo',
+    CAD: 'Dólar canadiense', AUD: 'Dólar australiano', NZD: 'Dólar neozelandés', MXN: 'Peso mexicano' };
+  const ORDER = ['USD', 'EUR', 'GBP', 'JPY', 'CHF', 'CAD', 'AUD', 'NZD', 'MXN'];
+  const AREA = { employment: 'Empleo', inflation: 'Inflación', growth: 'Crecimiento', consumption: 'Consumo', industry: 'Industria', housing: 'Vivienda', external: 'Sector exterior' };
+  const TREND = { improving: 'Mejora', stable: 'Estable', worsening: 'Empeora' };
+  const STATE = { strengthening: 'Se refuerza', stalling: 'Se estanca', reversing: 'Se gira' };
+  const PRICED = { not_priced: 'No descontado', partly: 'En parte', fully: 'Totalmente descontado' };
+  const SCEN = { 1: '1 · Esperar', 2: '2 · Rumor y hecho', 3: '3 · Sumarse al giro' };
+  const SCEN_TXT = {
+    1: 'El motivo sigue en pie o no está del todo descontado, o no hay catalizador. Todavía no toca ir contra el lado saturado.',
+    2: 'El motivo está totalmente descontado y hay un catalizador cerca. Si sale como se espera y el precio no se extiende, se abre la ventana de giro.',
+    3: 'El motivo se está girando en contra del lado saturado. El disparador es el catalizador que sorprenda en su contra.' };
+  const ACTION = { wait: 'Esperar', enter_after_event: 'Entrar tras el evento', join_reversal: 'Sumarse al giro' };
+  const SIGNAL = { reversal_signal: 'Señal de giro', join_reversal: 'Sumarse al giro', wait: 'Esperar', watch_profit_taking: 'Vigilar toma de beneficios' };
+  const VS = { favours: 'a favor del lado saturado', against: 'en contra del lado saturado', in_line: 'en línea' };
+  const SIDE = { long: 'largo', short: 'corto' };
+  const STANCE = { '-2': 'muy paloma', '-1': 'paloma', '0': 'neutral', '1': 'halcón', '2': 'muy halcón' };
+  const STANCE_CHANGE = { more_hawkish: 'Más halcón que en la lectura anterior', unchanged: 'Sin cambios frente a la lectura anterior', more_dovish: 'Más paloma que en la lectura anterior' };
+  const EFFECT = { supports: 'apoya a la divisa', hurts: 'perjudica a la divisa', neutral: 'neutral para la divisa' };
+  const WEAR = { fresh: 'Fresco', mature: 'Maduro', stale: 'Gastado' };
+  const BIAS = { hawk: 'Halcón', centre: 'Centro', dove: 'Paloma' };
+  const INFL = { above: 'por encima del objetivo', within: 'dentro del objetivo', below: 'por debajo del objetivo', no_data: 'sin dato en las fuentes' };
+  const MEASURE = { headline: 'general', core: 'subyacente', trimmed_mean: 'media recortada', other: 'otra medida' };
+  const KIND = { data: 'Dato', meeting: 'Reunión', speech: 'Discurso', minutes: 'Actas', other: 'Otro' };
+  const BLOCK = { data: 'Datos', central_bank: 'Banco central', narrative: 'Narrativa' };
+  const IMPACT = { high: 'Alto', medium: 'Medio', low: 'Bajo' };
+  const GROUP = { asset_mgr: 'Asset Managers', lev_money: 'Leveraged Funds', dealer: 'Dealers', noncomm: 'Non-commercials', comm: 'Commercials', other_rept: 'Other reportables' };
+  const COLUMN = { tt: 'traders totales', tl: 'traders largos', ts: 'traders cortos', pl: 'posiciones largas', ps: 'posiciones cortas' };
+
+  // ---------- Fechas, en la hora local del navegador ----------
+  const parse = (iso) => new Date(iso);  // «2026-12-04T15:00Z» y «2026-12-04T15:00:00Z» son ISO válidos
+  const fDay = (iso) => parse(iso).toLocaleDateString('es-ES', { weekday: 'short', day: 'numeric', month: 'short' });
+  const fDayUTC = (iso) => new Date(iso + 'T00:00:00Z').toLocaleDateString('es-ES', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
+  const fTime = (iso) => parse(iso).toLocaleString('es-ES', { weekday: 'short', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' });
+  function rel(dateIso) {
+    const d = new Date(dateIso + 'T00:00:00'), t = new Date(); t.setHours(0, 0, 0, 0);
+    const n = Math.round((d - t) / 864e5);
+    return n === 0 ? 'hoy' : n === 1 ? 'mañana' : n === -1 ? 'ayer' : n > 0 ? 'en ' + n + ' días' : 'hace ' + -n + ' días';
+  }
+  const sc = (v) => (v == null ? '<span class="sc v0">—</span>' : '<span class="sc v' + v + '">' + (v > 0 ? '+' : '') + v + '</span>');
+  // de-DE como la web COT: agrupa también los miles de 4 cifras (6.000).
+  const num = (v, d) => (v == null ? '—' : Number(v).toLocaleString('de-DE', { maximumFractionDigits: d == null ? 4 : d }));
+  const val = (v, u) => (v == null ? '—' : num(v) + (u === '%' ? ' %' : ''));
+  const bp = (v) => (v == null ? '—' : (v > 0 ? '+' : '') + num(v, 1) + ' pb');
+  const option = (o) => o === 'hold' ? 'Mantener' : o.replace(/^cut_(\d+)$/, 'Recorte de $1 pb').replace(/^hike_(\d+)$/, 'Subida de $1 pb');
+
+  async function get(path) {
+    try { const r = await fetch('data/' + path, { cache: 'no-cache' }); return r.ok ? await r.json() : null; } catch (e) { return null; }
+  }
+
+  // ---------- Ayudas compartidas ----------
+  const sheet = (c) => (D.fichas && D.fichas.fichas[c]) || null;
+  const verdicts = () => (D.veredictos && D.veredictos.veredictos) || {};
+  const gauge = (c) => ((D.tipos && D.tipos.bancos) || []).find((b) => b.divisa === c) || null;
+  const pairsOf = (c) => Object.keys(verdicts()).concat(Object.keys((D.veredictos && D.veredictos.sin_veredicto) || {})).filter((p, i, a) => a.indexOf(p) === i && (p.slice(0, 3) === c || p.slice(3) === c));
+  const agendaLeft = () => ((D.agenda && D.agenda.eventos) || []).filter((e) => parse(e.cuando) > new Date());
+
+  function maxOutLabels(mos) {
+    const seen = new Map();
+    (mos || []).forEach((m) => {
+      const k = m.report + '|' + m.group + '|' + m.column;
+      if (!seen.has(k) || m.cot_date > seen.get(k).cot_date) seen.set(k, m);
+    });
+    return Array.from(seen.values()).map((m) => (m.report === 'tff' ? 'TFF' : 'Legacy') + ' · ' + (m.group ? GROUP[m.group] : 'todos') + ' · ' + COLUMN[m.column]);
+  }
+
+  // Reacciones de un par, agrupadas por publicación (los datos que salen a la vez van juntos).
+  function packages(pair) {
+    const out = new Map();
+    ((D.datos && D.datos.datos) || []).forEach((x) => (x.reacciones || []).forEach((r) => {
+      if (r.pair !== pair) return;
+      const k = x.publicado + '|' + x.divisa;
+      if (!out.has(k)) out.set(k, { when: x.publicado, ccy: x.divisa, items: [] });
+      out.get(k).items.push({ x, r });
+    }));
+    return Array.from(out.values()).sort((a, b) => (a.when < b.when ? 1 : -1));
+  }
+  function signalSummary(pkg) {
+    const n = {};
+    pkg.items.forEach(({ r }) => { n[r.signal] = (n[r.signal] || 0) + 1; });
+    return Object.keys(n).map((s) => SIGNAL[s] + (pkg.items.length > 1 ? ' ×' + n[s] : '')).join(' · ');
+  }
+  // Sorpresa para la divisa: verde si la favorece, rojo si la perjudica.
+  function surpriseCell(x) {
+    if (x.sorpresa_bruta == null) return '—';
+    const good = x.mas_alto_es_bueno == null ? null : (x.sorpresa_bruta > 0) === x.mas_alto_es_bueno;
+    const cls = x.sorpresa_bruta === 0 || good == null ? 'muted' : good ? 'good' : 'bad';
+    const sig = x.sorpresa_sigma != null ? ' (' + (x.sorpresa_sigma > 0 ? '+' : '') + num(x.sorpresa_sigma, 1) + 'σ)' : '';
+    return '<span class="' + cls + '">' + (x.sorpresa_bruta > 0 ? '+' : '') + num(x.sorpresa_bruta) + sig + '</span>';
+  }
+  function sourcesList(srcs) {
+    if (!srcs || !srcs.length) return '';
+    return '<ol class="sources">' + srcs.map((s) => {
+      const u = safeUrl(s.url);
+      return '<li>' + (u ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(s.title) + '</a>' : esc(s.title)) +
+        (s.published_at ? ' <span class="muted">· ' + fDay(s.published_at) + '</span>' : '') + ' <span class="src">[' + esc(s.id) + ']</span></li>';
+    }).join('') + '</ol>';
+  }
+  const srcTags = (ids) => (ids && ids.length ? ' <span class="src">[' + ids.map(esc).join(', ') + ']</span>' : '');
+  const seg = (opts, on) => '<div class="seg">' + Object.keys(opts).map((k) => '<span' + (k === on ? ' class="on"' : '') + '>' + opts[k] + '</span>').join('') + '</div>';
+
+  // ---------- Vista principal ----------
+  function viewMain() {
+    const vs = Object.values(verdicts()).sort((a, b) => b.scenario - a.scenario || (a.pair < b.pair ? -1 : 1));
+    const skipped = (D.veredictos && D.veredictos.sin_veredicto) || {};
+    let h = '';
+
+    h += '<section class="panel"><h3>Señales activas</h3><p class="hint">Pares con max out activo en tu web COT (últimos 4 reportes). Solo estos reciben el veredicto del agente.</p>';
+    if (!vs.length && !Object.keys(skipped).length) {
+      h += '<div class="empty">Todavía no hay veredictos. Se generan cada día laborable a las 08:35 (hora de Madrid).</div>';
+    } else {
+      h += '<div class="cards">' + vs.map((v) => {
+        const cat = v.catalyst;
+        const pk = packages(v.pair)[0];
+        return '<article class="card"><header><h4>' + esc(v.pair) + '</h4><span class="badge sc' + v.scenario + '">' + SCEN[v.scenario] + '</span>' +
+          '<span class="side">saturado: ' + SIDE[v.crowded_side] + '</span></header>' +
+          '<div>' + maxOutLabels(v.max_outs).map((m) => '<span class="chip">' + esc(m) + '</span>').join('') + '</div>' +
+          '<dl><dt>Motivo</dt><dd>' + esc(v.motive) + '</dd>' +
+          '<dt>Estado</dt><dd>' + STATE[v.motive_state] + '</dd>' +
+          '<dt>Descontado</dt><dd>' + PRICED[v.priced_in.level] + (v.priced_in.price_already_moved ? ' · el precio ya se movió a favor' : ' · el precio no se ha movido a favor') + '</dd>' +
+          '<dt>Catalizador</dt><dd>' + (cat ? esc(cat.name) + ' <span class="muted">· ' + fDayUTC(cat.date) + ', ' + rel(cat.date) + '</span>' : '<span class="muted">Ninguno en la agenda de esta semana</span>') + '</dd>' +
+          '<dt>Tras el dato</dt><dd>' + (pk ? '<span class="muted">' + fTime(pk.when) + ' · ' + esc(pk.ccy) + ':</span> ' + signalSummary(pk) : '<span class="muted">Sin datos recientes</span>') + '</dd></dl>' +
+          '<a class="go" href="#par/' + esc(v.pair) + '">Ver análisis del par →</a></article>';
+      }).join('') + '</div>';
+      const sk = Object.keys(skipped);
+      if (sk.length) h += '<p class="small muted" style="margin:10px 0 0">Sin veredicto: ' + sk.map((p) => '<b>' + esc(p) + '</b> (' + esc(skipped[p]) + ')').join(' · ') + '</p>';
+    }
+    h += '</section>';
+
+    h += '<section class="panel"><h3>Mapa de divisas</h3><p class="hint">Un par se lee comparando dos filas. Escala de −2 a +2: negativo debilita la divisa, positivo la refuerza. Pulsa una fila para ver su ficha.</p>' +
+      '<div class="legend">' + [-2, -1, 0, 1, 2].map(sc).join('') + '<span style="margin-left:8px"><span class="dot" style="margin:0 4px 0 0"></span>con max out activo</span></div>' +
+      '<div class="tw"><table><thead><tr><th>Divisa</th><th>Economía</th><th>Sorpresas</th><th>Banco central</th><th>Narrativa</th><th class="num">Bono 2a − tipo</th><th>Qué ha cambiado</th><th>Próximo evento</th></tr></thead><tbody>';
+    const left = agendaLeft();
+    ORDER.forEach((c) => {
+      const s = sheet(c), g = gauge(c), nx = left.find((e) => e.divisa === c), mo = pairsOf(c).length;
+      h += '<tr class="link" tabindex="0" data-go="#divisa/' + c + '"><td><b>' + c + '</b>' + (mo ? '<span class="dot" title="Max out activo en ' + pairsOf(c).join(', ') + '"></span>' : '') +
+        '<div class="small muted">' + CCY[c] + '</div></td>' +
+        (s ? '<td>' + sc(s.scores.economy) + '</td><td>' + sc(s.scores.surprises) + '</td><td>' + sc(s.scores.central_bank) + '</td><td>' + sc(s.scores.narrative) + '</td>'
+          : '<td colspan="4" class="muted">Sin ficha</td>') +
+        '<td class="num">' + bp(g && g.gap_bp) + '</td>' +
+        '<td><div class="clamp">' + (s ? esc(s.changes) : '') + '</div></td>' +
+        '<td class="small">' + (nx ? esc(nx.evento) + '<div class="muted">' + fTime(nx.cuando) + '</div>' : '<span class="muted">—</span>') + '</td></tr>';
+    });
+    h += '</tbody></table></div></section>';
+
+    h += '<section class="panel"><h3>Agenda de catalizadores</h3><p class="hint">Lo que queda de esta semana, en tu hora local. En morado, lo que afecta a un par con max out.</p>';
+    if (!left.length) {
+      h += '<div class="empty">No queda ningún evento esta semana. Forex Factory solo publica la semana en curso: la agenda nueva aparece al empezar la semana.</div>';
+    } else {
+      h += '<div class="tw"><table><thead><tr><th>Fecha</th><th>Divisa</th><th>Evento</th><th>Impacto</th><th>Qué se espera</th><th>Pares con max out</th></tr></thead><tbody>' +
+        left.map((e) => '<tr' + (e.pares_con_max_out.length ? ' class="hl"' : '') + '><td class="num" style="text-align:left">' + fTime(e.cuando) + '</td><td><b>' + esc(e.divisa) + '</b></td><td>' + esc(e.evento) +
+          '</td><td>' + (IMPACT[e.impacto] || '') + '</td><td>' + (e.consenso ? 'Consenso ' + esc(e.consenso) : '') + (e.anterior ? (e.consenso ? ' · ' : '') + 'anterior ' + esc(e.anterior) : '') +
+          '</td><td>' + e.pares_con_max_out.map((p) => '<a class="chip" href="#par/' + esc(p) + '">' + esc(p) + '</a>').join('') + '</td></tr>').join('') +
+        '</tbody></table></div>';
+    }
+    h += '</section>';
+    return h;
+  }
+
+  // ---------- Detalle de un par ----------
+  function viewPair(pair) {
+    const v = verdicts()[pair];
+    if (!v) {
+      const why = ((D.veredictos && D.veredictos.sin_veredicto) || {})[pair];
+      return '<a class="crumb" href="#">← Fundamentales</a><div class="page-head"><h2>' + esc(pair) + '</h2></div>' +
+        '<div class="empty">' + (why ? 'Sin veredicto: ' + esc(why) + '.' : 'Este par no tiene max out activo.') + '</div>';
+    }
+    const b = pair.slice(0, 3), q = pair.slice(3), sb = sheet(b), sq = sheet(q), p = v.priced_in;
+    let h = '<a class="crumb" href="#">← Fundamentales</a>' +
+      '<div class="page-head"><h2>' + esc(pair) + '</h2><span class="badge sc' + v.scenario + '">' + SCEN[v.scenario] + '</span></div>' +
+      '<p class="sub">Lectura: ' + fTime(v.as_of) + ' · lado saturado: <b>' + SIDE[v.crowded_side] + '</b> · max out activos: ' +
+      maxOutLabels(v.max_outs).map((m) => '<span class="chip">' + esc(m) + '</span>').join('') + '</p>';
+
+    h += '<section class="panel"><h3>¿Siguen vigentes el motivo y las variables que crearon la posición?</h3>' +
+      '<p style="margin:6px 0 0"><b>Motivo:</b> ' + esc(v.motive) + '</p>' + seg(STATE, v.motive_state) +
+      '<ul class="ev">' + v.evidence.map((e) => '<li><span class="blk">' + BLOCK[e.block] + ':</span> ' + esc(e.text) + srcTags(e.source_ids) + '</li>').join('') + '</ul>' +
+      '<p class="small" style="margin:8px 0 0"><a href="#divisa/' + b + '">Ver ficha ' + b + ' →</a> &nbsp; <a href="#divisa/' + q + '">Ver ficha ' + q + ' →</a></p></section>';
+
+    h += '<section class="panel"><h3>¿Cuánto está descontado?</h3>' + seg(PRICED, p.level) +
+      '<dl class="kv">' + (p.gauges || []).map((g) => '<dt>' + esc(g.bank) + ': bono 2a − tipo</dt><dd><b>' + bp(g.gap_bp) + '</b> <span class="muted">(' +
+        (g.gap_bp > 0 ? 'descuenta subidas' : g.gap_bp < 0 ? 'descuenta recortes' : 'sin cambios') + '; tipo ' + num(g.policy_rate, 3) + ' %, bono ' + num(g.yield_2y, 3) + ' %, ' + fDayUTC(g.observed_on) + ')</span></dd>').join('') +
+      '<dt>Precio</dt><dd>' + (p.price_already_moved ? 'Ya se ha movido a favor del lado saturado.' : 'No se ha movido a favor del lado saturado.') + ' ' + esc(p.price_note) + '</dd></dl>';
+    if (p.rates && p.rates.length) {
+      h += '<div class="tw"><table><thead><tr><th>Banco</th><th>Reunión</th><th>Opción</th><th class="num">Agente</th><th class="num">Mercado</th></tr></thead><tbody>' +
+        p.rates.map((r) => '<tr><td>' + esc(r.bank) + '</td><td>' + fDayUTC(r.meeting_date) + '</td><td>' + option(r.option) + '</td><td class="num">' + Math.round(r.p_agent * 100) +
+          ' %</td><td class="num">' + (r.p_market == null ? '—' : Math.round(r.p_market * 100) + ' %') + '</td></tr>').join('') + '</tbody></table></div>';
+    }
+    h += '</section>';
+
+    const cat = v.catalyst, others = agendaLeft().filter((e) => (e.divisa === b || e.divisa === q) && (!cat || e.cuando.slice(0, 10) !== cat.date || e.evento !== cat.name));
+    h += '<section class="panel"><h3>¿Qué catalizador próximo puede darle la vuelta?</h3>';
+    if (cat) {
+      h += '<p style="margin:6px 0"><b>' + esc(cat.name) + '</b> <span class="muted">· ' + esc(cat.currency) + ' · ' + fDayUTC(cat.date) + ', ' + rel(cat.date) + '</span></p>' +
+        '<div class="tw"><table><thead><tr><th>Si…</th><th>Lectura</th><th>Qué hacer</th></tr></thead><tbody>' +
+        cat.outcomes.map((o) => '<tr><td>' + esc(o.case) + '</td><td>' + esc(o.reading) + '</td><td><b>' + ACTION[o.action] + '</b></td></tr>').join('') + '</tbody></table></div>';
+    } else {
+      h += '<p class="muted" style="margin:6px 0">Ningún evento de la agenda de esta semana puede girar el par.</p>';
+    }
+    if (others.length) h += '<p class="small muted" style="margin:8px 0 0">También esta semana: ' + others.slice(0, 8).map((e) => esc(e.divisa) + ' · ' + esc(e.evento) + ' (' + fTime(e.cuando) + ')').join(' · ') + '</p>';
+    h += '</section>';
+
+    const pk = packages(pair);
+    h += '<section class="panel"><h3>Tras el dato: ¿buena noticia, mal precio?</h3><p class="hint">NewsPivot = precio justo antes del dato. Señal de giro si la sorpresa favorece al lado saturado y el precio no se extiende o vuelve a cruzar el NewsPivot en H4. Con 2 cierres H4 la señal es provisional; con 6, definitiva. Los datos que salen a la vez se juzgan por el principal.</p>';
+    if (!pk.length) {
+      h += '<div class="empty">Sin datos con reacción en los últimos 30 días.</div>';
+    } else {
+      h += '<div class="tw"><table><thead><tr><th>Dato</th><th class="num">Real</th><th class="num">Consenso</th><th>Sorpresa</th><th class="num">NewsPivot</th><th class="num">Cierres H4</th><th>Señal</th></tr></thead><tbody>' +
+        pk.slice(0, 12).map((g) => '<tr class="grp"><td colspan="7">' + fTime(g.when) + ' · ' + esc(g.ccy) + '</td></tr>' + g.items.map(({ x, r }) =>
+          '<tr><td>' + esc(x.dato) + (x.impacto ? ' <span class="muted small">· ' + (IMPACT[x.impacto] || '') + '</span>' : '') + '</td><td class="num">' + val(x.real, x.unidad) + '</td><td class="num">' + val(x.consenso, x.unidad) +
+          '</td><td>' + VS[r.surprise_vs_crowded] + '</td><td class="num">' + num(r.newspivot, 5) + '</td><td class="num">' + r.h4_closes.length + '</td><td><b>' + SIGNAL[r.signal] + '</b></td></tr>').join('')).join('') +
+        '</tbody></table></div>';
+    }
+    h += '</section>';
+
+    h += '<section class="panel"><h3>Escenario</h3><div class="scen">' + [1, 2, 3].map((n) => '<div' + (n === v.scenario ? ' class="on"' : '') + '><b>' + SCEN[n] +
+      (n === v.scenario ? ' · actual' : '') + '</b>' + SCEN_TXT[n] + (n === v.scenario ? '<p style="margin:8px 0 0"><b style="display:inline">Por qué:</b> ' + esc(v.scenario_reason) + '</p>' : '') + '</div>').join('') + '</div></section>';
+
+    const row = (name, a, c) => '<tr><td>' + name + '</td><td>' + sc(a) + '</td><td>' + sc(c) + '</td><td>' + (a == null || c == null ? '—' :
+      a - c === 0 ? '<span class="muted">igual</span>' : '<b>' + (a - c > 0 ? '+' : '') + (a - c) + '</b> <span class="muted">a favor de ' + (a - c > 0 ? b : q) + '</span>') + '</td></tr>';
+    const ga = gauge(b), gq = gauge(q);
+    h += '<section class="panel"><h3>Fichas comparadas: ' + b + ' frente a ' + q + '</h3><p class="hint">Diferencia positiva: los fundamentales favorecen a ' + b + ' (el par arriba); negativa, a ' + q + '.</p>' +
+      '<div class="tw"><table><thead><tr><th>Bloque</th><th>' + b + '</th><th>' + q + '</th><th>Diferencia</th></tr></thead><tbody>' +
+      ['economy', 'surprises', 'central_bank', 'narrative'].map((k) => row({ economy: 'Economía', surprises: 'Sorpresas', central_bank: 'Banco central', narrative: 'Narrativa' }[k], sb && sb.scores[k], sq && sq.scores[k])).join('') +
+      '<tr><td>Bono 2a − tipo</td><td>' + bp(ga && ga.gap_bp) + '</td><td>' + bp(gq && gq.gap_bp) + '</td><td>' + (ga && gq && ga.gap_bp != null && gq.gap_bp != null ? bp(ga.gap_bp - gq.gap_bp) : '—') + '</td></tr>' +
+      '</tbody></table></div></section>';
+
+    h += '<section class="panel"><h3>Fuentes</h3>' + sourcesList(v.sources) + '<p class="small muted" style="margin:8px 0 0">' + esc(v.model) + ' · prompt v' + esc(v.prompt_version) + ' · ' + esc(v.record_id) + '</p></section>';
+    return h;
+  }
+
+  // ---------- Ficha de una divisa ----------
+  function viewCurrency(c) {
+    const s = sheet(c);
+    let h = '<a class="crumb" href="#">← Fundamentales</a><div class="page-head"><h2>' + esc(c) + '</h2><span class="muted">' + (CCY[c] || '') + '</span>' +
+      pairsOf(c).map((p) => '<a class="chip" href="#par/' + p + '">Max out activo en ' + p + '</a>').join('') + '</div>';
+    if (!s) return h + '<div class="empty">Todavía no hay ficha de esta divisa.</div>';
+    const cb = s.central_bank, nm = cb.next_meeting, g = cb.market_gauge;
+    h += '<p class="sub">Lectura: ' + fTime(s.as_of) + (s.previous_record_id ? ' · anterior: ' + esc(s.previous_record_id.split(':').pop()) : '') + '</p>';
+
+    h += '<section class="panel"><h3>Qué ha cambiado desde la última lectura</h3><p style="margin:6px 0 0">' + esc(s.changes) + '</p></section>';
+
+    h += '<div class="cols"><section class="panel"><h3>Economía ' + sc(s.scores.economy) + '</h3><div class="tw"><table><thead><tr><th>Área</th><th>Estado</th><th>Tendencia</th><th>Nota</th></tr></thead><tbody>' +
+      s.economy.map((e) => '<tr><td>' + AREA[e.area] + '</td><td>' + sc(e.score) + '</td><td>' + TREND[e.trend] + '</td><td class="small">' + esc(e.note) + '</td></tr>').join('') +
+      '</tbody></table></div><p class="small" style="margin:8px 0 0"><b>Inflación frente al objetivo:</b> ' + INFL[s.inflation_target.position] +
+      (s.inflation_target.position !== 'no_data' ? ' (' + MEASURE[s.inflation_target.measure] + ')' : '') + '. <span class="muted">' + esc(s.inflation_target.note) + '</span></p></section>';
+
+    const datos = ((D.datos && D.datos.datos) || []).filter((x) => x.divisa === c).slice(0, 20);
+    h += '<section class="panel"><h3>Datos frente a expectativas ' + sc(s.scores.surprises) + '</h3><p class="hint">Últimos 30 días. Verde: la sorpresa favorece a la divisa; rojo, la perjudica. La σ aparece cuando el dato tiene historia suficiente.</p>' +
+      (datos.length ? '<div class="tw"><table><thead><tr><th>Fecha</th><th>Publicación</th><th class="num">Real</th><th class="num">Consenso</th><th class="num">Anterior</th><th>Sorpresa</th></tr></thead><tbody>' +
+        datos.map((x) => '<tr><td class="small">' + fDay(x.publicado) + '</td><td>' + esc(x.dato) + '</td><td class="num">' + val(x.real, x.unidad) + '</td><td class="num">' + val(x.consenso, x.unidad) +
+          '</td><td class="num">' + val(x.anterior, x.unidad) + '</td><td>' + surpriseCell(x) + '</td></tr>').join('') + '</tbody></table></div>' : '<div class="empty">Sin datos publicados en los últimos 30 días.</div>') +
+      (s.surprises.length ? '<p class="small" style="margin:8px 0 0"><b>Rachas:</b> ' + s.surprises.map((r) => AREA[r.area] + ', ' + r.count + ' ' +
+        ({ positive: 'a favor', negative: 'en contra', neutral: 'neutras' }[r.direction]) + ' seguidas').join(' · ') + '</p>' : '') + '</section></div>';
+
+    h += '<section class="panel"><h3>Banco central · ' + esc(cb.bank) + ' ' + sc(cb.stance) + ' <span class="muted" style="font-weight:400">' + STANCE[String(cb.stance)] + '</span></h3>' +
+      '<p class="hint">' + STANCE_CHANGE[cb.stance_change] + '</p><p style="margin:0"><b>Guidance:</b> ' + esc(cb.guidance) + '</p>' +
+      (g ? '<p style="margin:6px 0 0"><b>Mercado:</b> bono a 2 años ' + bp(g.gap_bp) + ' sobre el tipo oficial (' + num(g.policy_rate, 3) + ' %) → ' +
+        (g.gap_bp > 0 ? 'descuenta subidas' : g.gap_bp < 0 ? 'descuenta recortes' : 'sin cambios') + '. <span class="muted">Bono del ' + fDayUTC(g.observed_on) + '.</span></p>' : '<p class="muted small" style="margin:6px 0 0">Sin bono a 2 años para comparar.</p>');
+    if (nm) {
+      h += '<p style="margin:10px 0 4px"><b>Próxima reunión:</b> ' + fDayUTC(nm.date) + ', ' + rel(nm.date) + '</p><div class="tw"><table><thead><tr><th>Opción</th><th class="num">Agente</th><th class="num">Mercado</th></tr></thead><tbody>' +
+        nm.options.map((o) => '<tr><td>' + option(o.option) + '</td><td class="num">' + Math.round(o.p_agent * 100) + ' %</td><td class="num">' + (o.p_market == null ? '—' : Math.round(o.p_market * 100) + ' %') + '</td></tr>').join('') + '</tbody></table></div>';
+    }
+    if (cb.members.length) {
+      h += '<div class="tw" style="margin-top:10px"><table><thead><tr><th>Miembro</th><th>Sesgo</th><th>Último comentario</th><th>¿Nuevo?</th></tr></thead><tbody>' +
+        cb.members.map((m) => '<tr><td>' + esc(m.member) + '</td><td>' + BIAS[m.bias] + '</td><td class="small">' + esc(m.last_comment) + ' <span class="muted">· ' + fDayUTC(m.comment_date) + '</span>' + srcTags(m.source_id ? [m.source_id] : []) +
+          '</td><td>' + (m.is_new ? 'Sí' : 'No, repite') + '</td></tr>').join('') + '</tbody></table></div>';
+    }
+    h += '</section>';
+
+    const n = s.narrative;
+    h += '<div class="cols"><section class="panel"><h3>Narrativa ' + sc(s.scores.narrative) + '</h3><p style="margin:6px 0 0"><b>Tema dominante:</b> ' + esc(n.theme) + '</p>' +
+      '<p style="margin:4px 0 0"><b>Efecto:</b> ' + EFFECT[n.effect] + '</p><div><b>Desgaste:</b> ' + seg(WEAR, n.wear) + '</div>' +
+      (n.risks.length ? '<p class="small" style="margin:0"><b>Riesgos:</b> ' + n.risks.map(esc).join(' · ') + '</p>' : '') + '</section>';
+    const left = agendaLeft().filter((e) => e.divisa === c);
+    h += '<section class="panel"><h3>Qué se espera</h3>' +
+      (s.outlook.length ? '<div class="tw"><table><tbody>' + s.outlook.map((o) => '<tr><td class="small" style="white-space:nowrap">' + fDayUTC(o.date) + '</td><td>' + (KIND[o.kind] || '') +
+        '</td><td><b>' + esc(o.name) + '</b><div class="small muted">' + esc(o.expectation) + '</div></td></tr>').join('') + '</tbody></table></div>' : '') +
+      (left.length ? '<p class="small" style="margin:8px 0 0"><b>Agenda de esta semana:</b> ' + left.map((e) => esc(e.evento) + ' (' + fTime(e.cuando) + ')').join(' · ') + '</p>'
+        : (s.outlook.length ? '' : '<div class="empty">Nada en la agenda de esta semana.</div>')) + '</section></div>';
+
+    h += '<section class="panel"><h3>Fuentes de esta lectura</h3>' + sourcesList(s.sources) + '<p class="small muted" style="margin:8px 0 0">' + esc(s.model) + ' · prompt v' + esc(s.prompt_version) + ' · ' + esc(s.record_id) + '</p></section>';
+    return h;
+  }
+
+  // ---------- Navegación ----------
+  function render() {
+    let hash = '';
+    try { hash = decodeURIComponent(location.hash.slice(1)); } catch (e) { /* sin hash */ }
+    const [kind, key] = hash.split('/');
+    const html = kind === 'par' && key ? viewPair(key.toUpperCase()) : kind === 'divisa' && key ? viewCurrency(key.toUpperCase()) : viewMain();
+    $('#view').innerHTML = html;
+    window.scrollTo(0, 0);
+  }
+
+  async function init() {
+    const [fichas, veredictos, agenda, tipos, datos, cot] = await Promise.all(
+      ['fundamentals/fichas.json', 'fundamentals/veredictos.json', 'fundamentals/agenda.json', 'fundamentals/tipos.json', 'fundamentals/datos.json', 'index.json'].map(get));
+    Object.assign(D, { fichas, veredictos, agenda, tipos, datos, cot });
+    if (!fichas && !veredictos) {
+      $('#view').innerHTML = '<div class="empty">Todavía no hay datos de fundamentales. Se generan cada día laborable en GitHub Actions («Agentes de fundamentales»).</div>';
+      return;
+    }
+    const when = [fichas && fichas.generado && 'fichas ' + fTime(fichas.generado), veredictos && veredictos.generado && 'veredictos ' + fTime(veredictos.generado)].filter(Boolean);
+    $('#asof').textContent = 'Lectura: ' + when.join(' · ') + (cot && cot.latest ? ' · COT del ' + fDayUTC(cot.latest) : '');
+    $('#foot').innerHTML = 'Fichas y veredictos los escriben agentes de IA a partir de las fuentes citadas, y se guardan en el registro del repositorio para verificarlos más adelante. No son una recomendación de inversión.';
+    render();
+  }
+
+  window.addEventListener('hashchange', render);
+  document.addEventListener('click', (e) => {
+    const tr = e.target.closest('tr[data-go]');
+    if (tr && !e.target.closest('a')) location.hash = tr.dataset.go;
+  });
+  document.addEventListener('keydown', (e) => {
+    const tr = e.target.closest && e.target.closest('tr[data-go]');
+    if (tr && e.key === 'Enter') location.hash = tr.dataset.go;
+  });
+  init();
+})();
+</script>
+</body>
+</html>
