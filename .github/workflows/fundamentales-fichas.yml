@@ -17,12 +17,6 @@ on:
         description: "Solo medir el tamaño de la entrada, sin llamar a Claude"
         type: boolean
         default: false
-  push:
-    branches: [fundamentales/agente-fichas]
-    paths:
-      - fundamentals/fichas.py
-      - fundamentals/prompts/**
-      - .github/workflows/fundamentales-fichas.yml
 
 permissions:
   contents: write
@@ -36,7 +30,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env:
-      SIMULAR: ${{ github.event_name == 'push' || inputs.simular }}
+      SIMULAR: ${{ inputs.simular == true }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

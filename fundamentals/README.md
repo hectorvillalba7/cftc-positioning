@@ -108,8 +108,35 @@ Pruebas sin red: `python -m fundamentals.prueba_calendario`.
 
 El tipo oficial sale, por orden, de la API del banco, de la última decisión registrada por el calendario o del punto de partida de `fundamentals/tipos_oficiales.json` (cada entrada dice su fuente). Un bono con más de 10 días no se usa.
 
+## Agente de fichas
+
+`fundamentals/fichas.py`, cada día laborable a las 07:35 UTC (workflow «Fichas de fundamentales»), después del calendario y del mercado de tipos.
+
+- Para cada divisa reúne los datos publicados de los últimos 21 días, la agenda que viene, la brecha del bono, lo último de su banco central (RSS oficiales y discursos del BIS, con el texto de las dos piezas más recientes), los titulares de los últimos 3 días y su ficha anterior.
+- Llama a Claude Code con la suscripción (`claude -p`, modelo `sonnet`, sin herramientas, con el esquema de la ficha como salida obligatoria y un tope de seguridad de 1 $ equivalente por llamada). Instrucciones del agente: `fundamentals/prompts/ficha_sistema.md`.
+- Completa los campos del código, reconstruye las fuentes desde la lista que se le dio (nunca guarda una URL escrita por el agente), valida y añade la ficha a `registro/fichas/AAAA-MM.jsonl`. Si la ficha no valida, reintenta una vez con el error.
+- Si se alcanza el límite del plan, para y no sigue con las demás divisas.
+
+A mano: Actions → «Fichas de fundamentales» → Run workflow. Se puede limitar a unas divisas (`AUD`) o marcar «simular» para medir la entrada sin llamar a Claude. Necesita el secreto `CLAUDE_CODE_OAUTH_TOKEN` (se genera con `claude setup-token`).
+
+Pruebas sin red ni Claude: `python -m fundamentals.prueba_fichas`.
+
+## Consumo
+
+Cada llamada deja una línea en `registro/consumo/AAAA-MM.jsonl` con los tokens (entrada, salida, caché), el coste equivalente a precio de API que estima Claude Code, la duración y si hubo error. `docs/data/fundamentals/consumo.json` resume cada lectura y la media de las lecturas completas.
+
+Con la suscripción no se paga por llamada, y el token de `setup-token` no permite leer el porcentaje del plan desde GitHub. Para saber cuántas lecturas caben:
+
+1. Mira el porcentaje del límite semanal antes de la primera lectura (Claude Code: `/usage`; o el uso del plan en la configuración de Claude).
+2. Lanza una lectura a mano y vuelve a mirarlo.
+3. Lecturas por semana que caben ≈ margen semanal que quieras dedicarle ÷ porcentaje que consumió una lectura. Las lecturas diarias son 5 por semana.
+
+Medida en simulación (5 dic 2026, fuentes reales): unos 67.500 tokens de entrada por lectura completa de las nueve divisas, entre 3.400 (MXN) y 13.900 (USD) por divisa.
+
 ## Pendiente
 
 - Bono a 2 años del RBNZ y de Banxico (ver la tabla del mercado de tipos).
 - Probabilidad por reunión de la Fed con futuros de fed funds (`p_market`).
 - Reacción del precio tras cada dato (NewsPivot): necesita el lado saturado de cada par, que da el veredicto del agente.
+- Agente de veredictos para los pares con max out.
+- MXN: sin RSS de Banxico ni datos recientes en el calendario, su ficha tiene poca información.
