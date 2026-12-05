@@ -121,6 +121,21 @@ A mano: Actions → «Agentes de fundamentales» → Run workflow. Se puede lanz
 
 Pruebas sin red ni Claude: `python -m fundamentals.prueba_fichas`.
 
+## Reacción tras el dato (NewsPivot)
+
+`fundamentals/reacciones.py`, cada hora en el workflow del calendario, justo después de recoger los datos.
+
+- Para cada dato de los últimos 7 días cuya divisa está en un par con max out activo:
+  - NewsPivot: el cierre de la vela de 5 minutos justo antes de la publicación (Yahoo Finance).
+  - Cierres H4 desde la vela que contiene la publicación. Las velas H4 se alinean al cierre de Nueva York (límites a las 17, 21, 1, 5, 9 y 13 h de NY), como en MT5 con hora de servidor GMT+2/+3.
+  - Sorpresa frente al lado saturado: con la σ cuando el dato ya tiene 6 publicaciones registradas. Hasta entonces, «en línea» solo si el dato coincide con el consenso; si no, cuenta el signo de la sorpresa.
+  - La señal la da la regla del NewsPivot (`schemas.classify_reaction`).
+- Escribe un `event_post` nuevo del mismo dato con las reacciones (vale el último): uno con 2 cierres H4, que es la señal temprana, y otro con 6, la definitiva (24 horas de mercado).
+- El calendario (σ) y las fichas cuentan cada dato una vez aunque tenga varias líneas.
+- El agente de veredictos recibe las señales de su par de los últimos 7 días. Los datos de una divisa que salen a la vez van en un paquete, porque el precio reacciona al conjunto: el agente lo juzga por el dato principal.
+
+Pruebas sin red: `python -m fundamentals.prueba_reacciones`.
+
 ## Max out activos
 
 `fundamentals/maxouts.py` lee lo que ya publica la web COT (`docs/data/{tff,legacy}/*.json`) y no añade nada más del COT.
@@ -170,6 +185,6 @@ Medida en simulación (5 dic 2026, fuentes reales): unos 67.500 tokens de entrad
 
 - Bono a 2 años del RBNZ y de Banxico (ver la tabla del mercado de tipos).
 - Probabilidad por reunión de la Fed con futuros de fed funds (`p_market`).
-- Reacción del precio tras cada dato (NewsPivot): el lado saturado ya está en `fundamentals/maxouts.py`; falta calcularla en el calendario.
+- Evaluación de la señal tras el dato: separar el dato principal de cada paquete (nóminas frente a sus componentes).
 - Agenda de la semana siguiente: Forex Factory solo publica la semana en curso.
 - MXN: sin RSS de Banxico ni datos recientes en el calendario, su ficha tiene poca información.

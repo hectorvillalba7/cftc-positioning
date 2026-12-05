@@ -7,6 +7,8 @@ Para cada par con max out activo en la web COT (fundamentals/maxouts.py) reúne:
 - un resumen del precio del par (Yahoo Finance), solo para juzgar si el
   motivo ya está descontado;
 - la agenda de esta semana de las dos divisas, con un event_id por evento;
+- las señales tras los datos de los últimos días (regla del NewsPivot,
+  fundamentals/reacciones.py);
 - su veredicto anterior, si lo hay.
 
 Con eso llama a Claude Code como el agente de fichas, completa los campos del
@@ -32,9 +34,10 @@ from pathlib import Path
 
 from fundamentals import fichas as F
 from fundamentals import maxouts as M
+from fundamentals import reacciones as R
 from fundamentals import schemas as S
 
-PROMPT_VERSION = "0.1"
+PROMPT_VERSION = "0.2"  # 0.2: señales tras los datos (NewsPivot)
 SYSTEM_PROMPT = Path("fundamentals/prompts/veredicto_sistema.md")
 VERDICTS = Path("registro/veredictos")
 OUT_VERDICTS = Path("docs/data/fundamentals/veredictos.json")
@@ -127,6 +130,29 @@ def compact_sheet(sheet: dict) -> tuple[dict, list[dict]]:
     return keep, sources
 
 
+def signals_for(pair: str, now: dt.datetime, days: int = 7) -> list[dict]:
+    """Señales del NewsPivot de este par en los datos de los últimos días.
+
+    Los datos de una divisa que salen a la vez (nóminas, paro, salarios…) van
+    juntos en un paquete: el precio reacciona al conjunto, no a cada uno.
+    """
+    packages: dict[tuple[str, str], dict] = {}
+    for post in R.latest_posts().values():
+        released = dt.datetime.fromisoformat(post["released_at"].replace("Z", "+00:00"))
+        if now - released > dt.timedelta(days=days):
+            continue
+        for r in post.get("reactions", []):
+            if r["pair"] != pair:
+                continue
+            when = released.strftime("%Y-%m-%d %H:%MZ")
+            pkg = packages.setdefault((when, post["currency"]), {"fecha": when, "divisa": post["currency"],
+                                                                 "cierres_h4_mirados": len(r["h4_closes"]), "datos": []})
+            pkg["datos"].append({"dato": post["name"], "impacto": post.get("impact"), "real": post.get("actual"),
+                                 "consenso": post.get("consensus"),
+                                 "sorpresa_frente_al_lado_saturado": r["surprise_vs_crowded"], "senal": r["signal"]})
+    return [packages[k] for k in sorted(packages)]
+
+
 def last_verdict(pair: str) -> dict | None:
     best = None
     for f in sorted(VERDICTS.glob("*.jsonl")):
@@ -138,7 +164,8 @@ def last_verdict(pair: str) -> dict | None:
     return best
 
 
-def gather(pair: str, entry: dict, notes: list) -> dict:
+def gather(pair: str, entry: dict, notes: list, now: dt.datetime | None = None) -> dict:
+    now = now or dt.datetime.now(dt.timezone.utc)
     sources = [{"id": "cot", "kind": "cot", "title": f"Web COT: max out activos de {pair}", "url": WEB_COT}]
     fichas, sheet_ids = {}, []
     for ccy in (pair[:3], pair[3:]):
@@ -168,6 +195,10 @@ def gather(pair: str, entry: dict, notes: list) -> dict:
         price = None
         notes.append(f"precio de {pair}: {type(e).__name__}: {e}"[:200])
 
+    signals = signals_for(pair, now)
+    if signals:
+        sources.append({"id": "reacciones", "kind": "market_data", "url": None,
+                        "title": f"Reacción de {pair} tras los datos (regla del NewsPivot)"})
     previous = last_verdict(pair)
     side = entry["crowded_side"]
     return {
@@ -180,6 +211,7 @@ def gather(pair: str, entry: dict, notes: list) -> dict:
         "mercado_de_tipos": [{k: g[k] for k in ("bank", "policy_rate", "yield_2y", "gap_bp", "observed_on")} for g in gauges],
         "precio": price,
         "agenda": agenda,
+        "senales_tras_datos": signals,
         "veredicto_anterior": ({k: previous[k] for k in ("as_of", "motive", "motive_state", "priced_in", "catalyst", "scenario", "scenario_reason")}
                                if previous else None),
         "fuentes": sources,
@@ -275,7 +307,7 @@ def main() -> int:
             print(f"{pair}: sin veredicto ({skipped[pair]})")
             continue
         notes: list = []
-        inputs = gather(pair, entry, notes)
+        inputs = gather(pair, entry, notes, now)
         prompt = prompt_for(inputs)
         print(json.dumps({"par": pair, "lado_saturado": entry["crowded_side"], "max_out": len(entry["max_outs"]),
                           "tokens_entrada_estimados": round((len(prompt) + system_chars) / 3.5),

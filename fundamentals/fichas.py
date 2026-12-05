@@ -175,17 +175,21 @@ def gather(ccy: str, now: dt.datetime, feeds_cache: dict, notes: list) -> dict:
         return feeds_cache[url]
 
     # Datos publicados y agenda
-    published = []
+    latest: dict = {}  # vale la última línea de cada dato (la de la reacción repite el event_post)
     for f in sorted(EVENTS.glob("*.jsonl")):
         for line in f.read_text(encoding="utf-8").splitlines():
             e = json.loads(line) if line.strip() else None
             if e and e["record_type"] == "event_post" and e["currency"] == ccy:
-                when = dt.datetime.fromisoformat(e["released_at"].replace("Z", "+00:00"))
-                if (now - when).days <= EVENT_DAYS:
-                    published.append({"fecha": when.strftime("%Y-%m-%d %H:%MZ"), "dato": e["name"], "real": e.get("actual"),
-                                      "consenso": e.get("consensus"), "anterior": e.get("previous"), "unidad": e.get("unit"),
-                                      "sorpresa_bruta": e.get("surprise_raw"), "sorpresa_sigma": e.get("surprise_sigma"),
-                                      "mas_alto_es_bueno": e.get("higher_is_good"), "impacto": e.get("impact")})
+                latest[e["event_id"]] = e
+    published = []
+    for e in latest.values():
+        when = dt.datetime.fromisoformat(e["released_at"].replace("Z", "+00:00"))
+        if (now - when).days <= EVENT_DAYS:
+            published.append({"fecha": when.strftime("%Y-%m-%d %H:%MZ"), "dato": e["name"], "real": e.get("actual"),
+                              "consenso": e.get("consensus"), "anterior": e.get("previous"), "unidad": e.get("unit"),
+                              "sorpresa_bruta": e.get("surprise_raw"), "sorpresa_sigma": e.get("surprise_sigma"),
+                              "mas_alto_es_bueno": e.get("higher_is_good"), "impacto": e.get("impact")})
+    published.sort(key=lambda x: x["fecha"])
     if published:
         add_source("calendar", f"Calendario Myfxbook: datos publicados de {ccy}", "https://www.myfxbook.com/forex-economic-calendar", None)
     agenda = []
