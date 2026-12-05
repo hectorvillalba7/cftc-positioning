@@ -63,7 +63,7 @@ Todos llevan `record_id` (`<tipo>:<clave>:<AAAAMMDDTHHMMZ>`), `as_of` en UTC, `m
 
 - `registro/<tipo>/<AAAA-MM>.jsonl`, una línea por registro, escrita con `append_record`.
 - Tu repo `cftc-positioning` es público. Fichas, veredictos y eventos pueden ir ahí; tus operaciones y el texto completo de las fuentes, en un repo privado (en el registro público, solo título y URL de cada fuente).
-- La web lee `docs/data/fundamentals/latest.json`, generado con las últimas líneas de cada tipo.
+- La web lee las vistas de `docs/data/fundamentals/`, que se reescriben en cada ejecución: `fichas.json`, `veredictos.json`, `agenda.json`, `tipos.json` y `datos.json` (datos de los últimos 30 días con su reacción). El registro no se reescribe nunca.
 
 ## Evaluación mensual
 
@@ -180,6 +180,16 @@ Con la suscripción no se paga por llamada, y el token de `setup-token` no permi
 3. Lecturas por semana que caben ≈ margen semanal que quieras dedicarle ÷ porcentaje que consumió una lectura. Las lecturas diarias son 5 por semana.
 
 Medida en simulación (5 dic 2026, fuentes reales): unos 67.500 tokens de entrada por lectura completa de las nueve divisas, entre 3.400 (MXN) y 13.900 (USD) por divisa.
+
+## Página web
+
+`docs/fundamentales.html`, enlazada desde la web COT («Fundamentales FX →»). No necesita compilar nada: lee las vistas de `docs/data/fundamentals/` y las pinta en el navegador.
+
+- **Vista principal**: las señales activas (una tarjeta por par con max out, con su escenario, motivo, descuento, catalizador y última señal tras un dato), el mapa de divisas (puntuaciones de las fichas y brecha del bono) y lo que queda de la agenda de la semana.
+- **Par** (`#par/AUDUSD`): las tres preguntas (motivo, descuento, catalizador), las señales tras los datos con el NewsPivot, el escenario con su porqué, las fichas comparadas y las fuentes.
+- **Divisa** (`#divisa/AUD`): la ficha completa (qué ha cambiado, economía, datos frente a expectativas, banco central, narrativa, qué se espera) y sus fuentes.
+
+Las horas salen en la hora local del navegador.
 
 ## Pendiente
 

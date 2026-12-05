@@ -73,6 +73,7 @@ assert R.reaction(malo_aud, "AUDUSD", crowded, [b for b in barras["AUDUSD"] if b
 # Etapas: con 2 cierres se escribe la señal temprana; con 6, la definitiva; nada más.
 with tempfile.TemporaryDirectory() as d:
     R.REGISTRY = Path(d)
+    R.OUT_DATA = Path(d) / "datos.json"
     S.append_record(R.REGISTRY / "2026-12.jsonl", S.EventPost.model_validate(malo_aud))
     R.M.active = lambda: {"AUDUSD": {"crowded_side": "short"}, "EURUSD": {"crowded_side": None}}
     R.bar_source = lambda pair: barras[pair]
@@ -91,6 +92,8 @@ with tempfile.TemporaryDirectory() as d:
     assert len(lineas) == 3 and len(lineas[-1]["reactions"][0]["h4_closes"]) == 6
     assert len(corre("2026-12-02T07:00Z")) == 3           # no se repite
     assert list(R.latest_posts()) == ["2026-12-01_AUD_gdp-q-q"]
+    vista = json.loads(R.OUT_DATA.read_text())["datos"]
+    assert len(vista) == 1 and len(vista[0]["reacciones"][0]["h4_closes"]) == 6 and vista[0]["divisa"] == "AUD"
 
     # La σ del calendario cuenta cada dato una vez aunque tenga líneas de reacción.
     hist = lineas * 3
