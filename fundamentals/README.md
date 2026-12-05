@@ -117,7 +117,7 @@ El tipo oficial sale, por orden, de la API del banco, de la última decisión re
 - Completa los campos del código, reconstruye las fuentes desde la lista que se le dio (nunca guarda una URL escrita por el agente), valida y añade la ficha a `registro/fichas/AAAA-MM.jsonl`. Si la ficha no valida, reintenta una vez con el error.
 - Si se alcanza el límite del plan, para y no sigue con las demás divisas.
 
-A mano: Actions → «Fichas de fundamentales» → Run workflow. Se puede limitar a unas divisas (`AUD`) o marcar «simular» para medir la entrada sin llamar a Claude. Necesita el secreto `CLAUDE_CODE_OAUTH_TOKEN` (se genera con `claude setup-token`).
+A mano: Actions → «Fichas de fundamentales» → Run workflow. Se puede limitar a unas divisas (`AUD`) o marcar «simular» para medir la entrada sin llamar a Claude. Necesita el secreto `CLAUDE_CODE_OAUTH_TOKEN` (se genera con `claude setup-token`). Antes de leer, el workflow limpia el token (saltos de línea, espacios o comillas que se cuelan al copiarlo de la terminal) y lo prueba con una llamada mínima; si no vale, para con un error que lo dice.
 
 Pruebas sin red ni Claude: `python -m fundamentals.prueba_fichas`.
 
