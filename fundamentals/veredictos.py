@@ -131,19 +131,26 @@ def compact_sheet(sheet: dict) -> tuple[dict, list[dict]]:
 
 
 def signals_for(pair: str, now: dt.datetime, days: int = 7) -> list[dict]:
-    """Señales del NewsPivot de este par en los datos de los últimos días."""
-    out = []
+    """Señales del NewsPivot de este par en los datos de los últimos días.
+
+    Los datos de una divisa que salen a la vez (nóminas, paro, salarios…) van
+    juntos en un paquete: el precio reacciona al conjunto, no a cada uno.
+    """
+    packages: dict[tuple[str, str], dict] = {}
     for post in R.latest_posts().values():
         released = dt.datetime.fromisoformat(post["released_at"].replace("Z", "+00:00"))
         if now - released > dt.timedelta(days=days):
             continue
         for r in post.get("reactions", []):
-            if r["pair"] == pair:
-                out.append({"fecha": released.strftime("%Y-%m-%d %H:%MZ"), "divisa": post["currency"], "dato": post["name"],
-                            "real": post.get("actual"), "consenso": post.get("consensus"),
-                            "sorpresa_frente_al_lado_saturado": r["surprise_vs_crowded"],
-                            "cierres_h4_mirados": len(r["h4_closes"]), "senal": r["signal"]})
-    return sorted(out, key=lambda x: x["fecha"])
+            if r["pair"] != pair:
+                continue
+            when = released.strftime("%Y-%m-%d %H:%MZ")
+            pkg = packages.setdefault((when, post["currency"]), {"fecha": when, "divisa": post["currency"],
+                                                                 "cierres_h4_mirados": len(r["h4_closes"]), "datos": []})
+            pkg["datos"].append({"dato": post["name"], "impacto": post.get("impact"), "real": post.get("actual"),
+                                 "consenso": post.get("consensus"),
+                                 "sorpresa_frente_al_lado_saturado": r["surprise_vs_crowded"], "senal": r["signal"]})
+    return [packages[k] for k in sorted(packages)]
 
 
 def last_verdict(pair: str) -> dict | None:

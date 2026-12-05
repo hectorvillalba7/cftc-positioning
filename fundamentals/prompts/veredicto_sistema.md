@@ -15,7 +15,7 @@ Las señales tras los datos las calcula el código con la regla del NewsPivot (e
 - join_reversal: el dato iba en contra del lado saturado y el precio lo siguió. Apoya el escenario 3.
 - watch_profit_taking: dato en línea; vigila la toma de beneficios (rumor y hecho).
 - wait: el precio siguió al dato a favor del lado saturado, o el lado saturado aguantó un dato en contra.
-Úsalas como pruebas del bloque data, con la fuente «reacciones». Una señal con 2 cierres H4 es provisional; con 6, definitiva.
+Vienen agrupadas por hora de publicación: cuando varios datos de una divisa salen a la vez, el precio reacciona al conjunto. Juzga el paquete por su dato principal (el titular, como las nóminas, o el de mayor impacto) y no cuentes cada componente como una señal aparte. Úsalas como pruebas del bloque data, con la fuente «reacciones». Una señal con 2 cierres H4 es provisional; con 6, definitiva. Mientras un dato no tenga historia suficiente para medir la sorpresa en σ, «en línea» solo significa que coincidió con el consenso.
 
 Los tres escenarios:
 1. Esperar: el motivo sigue en pie (se refuerza o se estanca) o no está del todo descontado, o no hay un catalizador claro en la agenda. Todavía no toca ir contra el lado saturado.
