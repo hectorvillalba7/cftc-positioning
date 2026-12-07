@@ -1,120 +1,178 @@
 {
- "generado": "2026-12-05T16:57Z",
+ "generado": "2026-12-07T08:20Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
-   "cuando": "2026-11-29T11:15Z",
-   "divisa": "EUR",
-   "evento": "Spanish Parliamentary Election",
-   "tipo": "other",
+   "cuando": "2026-12-07T09:15Z",
+   "divisa": "GBP",
+   "evento": "BOE Gov Bailey Speaks",
+   "tipo": "speech",
    "impacto": "medium",
    "consenso": null,
    "anterior": null,
    "pares_con_max_out": [],
-   "pasado": true
+   "pasado": false
   },
   {
-   "cuando": "2026-11-30T01:05Z",
-   "divisa": "JPY",
-   "evento": "BOJ Gov Ueda Speaks",
+   "cuando": "2026-12-07T13:30Z",
+   "divisa": "EUR",
+   "evento": "ECB President-Designate Hernandez de Cos Speaks",
+   "tipo": "speech",
+   "impacto": "high",
+   "consenso": null,
+   "anterior": null,
+   "pares_con_max_out": [],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-08T03:30Z",
+   "divisa": "AUD",
+   "evento": "Cash Rate",
+   "tipo": "meeting",
+   "impacto": "high",
+   "consenso": "4.85%",
+   "anterior": "4.85%",
+   "pares_con_max_out": [
+    "AUDUSD"
+   ],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-08T03:30Z",
+   "divisa": "AUD",
+   "evento": "RBA Rate Statement",
+   "tipo": "other",
+   "impacto": "high",
+   "consenso": null,
+   "anterior": null,
+   "pares_con_max_out": [
+    "AUDUSD"
+   ],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-08T04:30Z",
+   "divisa": "AUD",
+   "evento": "RBA Press Conference",
    "tipo": "speech",
    "impacto": "high",
    "consenso": null,
    "anterior": null,
    "pares_con_max_out": [
-    "USDJPY"
+    "AUDUSD"
    ],
-   "pasado": true
+   "pasado": false
   },
   {
-   "cuando": "2026-11-30T07:29Z",
-   "divisa": "EUR",
-   "evento": "German Prelim CPI m/m",
-   "tipo": "data",
-   "impacto": "medium",
-   "consenso": "-0.3%",
-   "anterior": "-0.2%",
-   "pares_con_max_out": [],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-11-30T13:30Z",
-   "divisa": "CAD",
-   "evento": "GDP m/m",
-   "tipo": "data",
+   "cuando": "2026-12-09T01:00Z",
+   "divisa": "NZD",
+   "evento": "Official Cash Rate",
+   "tipo": "meeting",
    "impacto": "high",
-   "consenso": "-0.1%",
-   "anterior": "0.0%",
+   "consenso": "3.00%",
+   "anterior": "2.75%",
+   "pares_con_max_out": [
+    "NZDUSD"
+   ],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-09T01:00Z",
+   "divisa": "NZD",
+   "evento": "RBNZ Monetary Policy Statement",
+   "tipo": "meeting",
+   "impacto": "high",
+   "consenso": null,
+   "anterior": null,
+   "pares_con_max_out": [
+    "NZDUSD"
+   ],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-09T01:00Z",
+   "divisa": "NZD",
+   "evento": "RBNZ Rate Statement",
+   "tipo": "other",
+   "impacto": "high",
+   "consenso": null,
+   "anterior": null,
+   "pares_con_max_out": [
+    "NZDUSD"
+   ],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-09T02:00Z",
+   "divisa": "NZD",
+   "evento": "RBNZ Press Conference",
+   "tipo": "speech",
+   "impacto": "high",
+   "consenso": null,
+   "anterior": null,
+   "pares_con_max_out": [
+    "NZDUSD"
+   ],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-09T09:10Z",
+   "divisa": "EUR",
+   "evento": "ECB President Lagarde Speaks",
+   "tipo": "speech",
+   "impacto": "medium",
+   "consenso": null,
+   "anterior": null,
+   "pares_con_max_out": [],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-09T14:45Z",
+   "divisa": "CAD",
+   "evento": "BOC Rate Statement",
+   "tipo": "other",
+   "impacto": "high",
+   "consenso": null,
+   "anterior": null,
    "pares_con_max_out": [
     "USDCAD"
    ],
-   "pasado": true
+   "pasado": false
   },
   {
-   "cuando": "2026-11-30T14:30Z",
-   "divisa": "EUR",
-   "evento": "ECB President Lagarde Speaks",
-   "tipo": "speech",
-   "impacto": "medium",
-   "consenso": null,
-   "anterior": null,
-   "pares_con_max_out": [],
-   "pasado": true
+   "cuando": "2026-12-09T14:45Z",
+   "divisa": "CAD",
+   "evento": "Overnight Rate",
+   "tipo": "data",
+   "impacto": "high",
+   "consenso": "2.75%",
+   "anterior": "2.50%",
+   "pares_con_max_out": [
+    "USDCAD"
+   ],
+   "pasado": false
   },
   {
-   "cuando": "2026-11-30T16:30Z",
-   "divisa": "EUR",
-   "evento": "ECB President Lagarde Speaks",
-   "tipo": "speech",
-   "impacto": "medium",
-   "consenso": null,
-   "anterior": null,
-   "pares_con_max_out": [],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-01T08:15Z",
-   "divisa": "AUD",
-   "evento": "RBA Gov Bullock Speaks",
+   "cuando": "2026-12-09T15:30Z",
+   "divisa": "CAD",
+   "evento": "BOC Press Conference",
    "tipo": "speech",
    "impacto": "high",
    "consenso": null,
    "anterior": null,
    "pares_con_max_out": [
-    "AUDUSD"
+    "USDCAD"
    ],
-   "pasado": true
+   "pasado": false
   },
   {
-   "cuando": "2026-12-01T10:00Z",
-   "divisa": "EUR",
-   "evento": "Core CPI Flash Estimate y/y",
-   "tipo": "data",
-   "impacto": "medium",
-   "consenso": "2.6%",
-   "anterior": "2.5%",
-   "pares_con_max_out": [],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-01T10:00Z",
-   "divisa": "EUR",
-   "evento": "CPI Flash Estimate y/y",
-   "tipo": "data",
-   "impacto": "medium",
-   "consenso": "3.8%",
-   "anterior": "4.0%",
-   "pares_con_max_out": [],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-01T15:00Z",
+   "cuando": "2026-12-09T19:00Z",
    "divisa": "USD",
-   "evento": "ISM Manufacturing PMI",
+   "evento": "Federal Funds Rate",
    "tipo": "data",
-   "impacto": "medium",
-   "consenso": "55.0",
-   "anterior": "55.5",
+   "impacto": "high",
+   "consenso": "4.25%",
+   "anterior": "4.00%",
    "pares_con_max_out": [
     "AUDUSD",
     "NZDUSD",
@@ -123,16 +181,16 @@
     "USDJPY",
     "USDMXN"
    ],
-   "pasado": true
+   "pasado": false
   },
   {
-   "cuando": "2026-12-01T15:00Z",
+   "cuando": "2026-12-09T19:00Z",
    "divisa": "USD",
-   "evento": "JOLTS Job Openings",
-   "tipo": "data",
-   "impacto": "medium",
-   "consenso": "7.44M",
-   "anterior": "7.52M",
+   "evento": "FOMC Economic Projections",
+   "tipo": "other",
+   "impacto": "high",
+   "consenso": null,
+   "anterior": null,
    "pares_con_max_out": [
     "AUDUSD",
     "NZDUSD",
@@ -141,64 +199,91 @@
     "USDJPY",
     "USDMXN"
    ],
-   "pasado": true
+   "pasado": false
   },
   {
-   "cuando": "2026-12-02T00:30Z",
-   "divisa": "AUD",
-   "evento": "GDP q/q",
-   "tipo": "data",
+   "cuando": "2026-12-09T19:00Z",
+   "divisa": "USD",
+   "evento": "FOMC Statement",
+   "tipo": "other",
    "impacto": "high",
-   "consenso": "0.5%",
-   "anterior": "0.4%",
+   "consenso": null,
+   "anterior": null,
    "pares_con_max_out": [
-    "AUDUSD"
+    "AUDUSD",
+    "NZDUSD",
+    "USDCAD",
+    "USDCHF",
+    "USDJPY",
+    "USDMXN"
    ],
-   "pasado": true
+   "pasado": false
   },
   {
-   "cuando": "2026-12-02T07:30Z",
+   "cuando": "2026-12-09T19:30Z",
+   "divisa": "USD",
+   "evento": "FOMC Press Conference",
+   "tipo": "speech",
+   "impacto": "high",
+   "consenso": null,
+   "anterior": null,
+   "pares_con_max_out": [
+    "AUDUSD",
+    "NZDUSD",
+    "USDCAD",
+    "USDCHF",
+    "USDJPY",
+    "USDMXN"
+   ],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-10T08:30Z",
    "divisa": "CHF",
-   "evento": "CPI m/m",
-   "tipo": "data",
+   "evento": "SNB Monetary Policy Assessment",
+   "tipo": "other",
    "impacto": "high",
-   "consenso": "-0.2%",
-   "anterior": "0.2%",
+   "consenso": null,
+   "anterior": null,
    "pares_con_max_out": [
     "USDCHF"
    ],
-   "pasado": true
+   "pasado": false
   },
   {
-   "cuando": "2026-12-02T08:40Z",
-   "divisa": "EUR",
-   "evento": "ECB President Lagarde Speaks",
+   "cuando": "2026-12-10T08:30Z",
+   "divisa": "CHF",
+   "evento": "SNB Policy Rate",
+   "tipo": "meeting",
+   "impacto": "high",
+   "consenso": "0.00%",
+   "anterior": "0.00%",
+   "pares_con_max_out": [
+    "USDCHF"
+   ],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-10T09:00Z",
+   "divisa": "CHF",
+   "evento": "SNB Press Conference",
    "tipo": "speech",
-   "impacto": "medium",
+   "impacto": "high",
    "consenso": null,
    "anterior": null,
-   "pares_con_max_out": [],
-   "pasado": true
+   "pares_con_max_out": [
+    "USDCHF"
+   ],
+   "pasado": false
   },
   {
-   "cuando": "2026-12-03T09:00Z",
-   "divisa": "EUR",
-   "evento": "ECB President Lagarde Speaks",
-   "tipo": "speech",
-   "impacto": "medium",
-   "consenso": null,
-   "anterior": null,
-   "pares_con_max_out": [],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-03T15:00Z",
+   "cuando": "2026-12-10T13:30Z",
    "divisa": "USD",
-   "evento": "ISM Services PMI",
+   "evento": "Core CPI m/m",
    "tipo": "data",
-   "impacto": "medium",
-   "consenso": "54.6",
-   "anterior": "54.5",
+   "impacto": "high",
+   "consenso": "0.2%",
+   "anterior": "0.3%",
    "pares_con_max_out": [
     "AUDUSD",
     "NZDUSD",
@@ -207,41 +292,33 @@
     "USDJPY",
     "USDMXN"
    ],
-   "pasado": true
+   "pasado": false
   },
   {
-   "cuando": "2026-12-04T13:30Z",
-   "divisa": "CAD",
-   "evento": "Employment Change",
-   "tipo": "data",
-   "impacto": "high",
-   "consenso": "19.2K",
-   "anterior": "-4.7K",
-   "pares_con_max_out": [
-    "USDCAD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-04T13:30Z",
-   "divisa": "CAD",
-   "evento": "Unemployment Rate",
-   "tipo": "data",
-   "impacto": "high",
-   "consenso": "6.7%",
-   "anterior": "6.7%",
-   "pares_con_max_out": [
-    "USDCAD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-04T13:30Z",
+   "cuando": "2026-12-10T13:30Z",
    "divisa": "USD",
-   "evento": "Average Hourly Earnings m/m",
+   "evento": "Core CPI y/y",
    "tipo": "data",
    "impacto": "high",
-   "consenso": "0.3%",
+   "consenso": "2.9%",
+   "anterior": "2.6%",
+   "pares_con_max_out": [
+    "AUDUSD",
+    "NZDUSD",
+    "USDCAD",
+    "USDCHF",
+    "USDJPY",
+    "USDMXN"
+   ],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-10T13:30Z",
+   "divisa": "USD",
+   "evento": "CPI m/m",
+   "tipo": "data",
+   "impacto": "high",
+   "consenso": "-0.1%",
    "anterior": "0.4%",
    "pares_con_max_out": [
     "AUDUSD",
@@ -251,16 +328,16 @@
     "USDJPY",
     "USDMXN"
    ],
-   "pasado": true
+   "pasado": false
   },
   {
-   "cuando": "2026-12-04T13:30Z",
+   "cuando": "2026-12-10T13:30Z",
    "divisa": "USD",
-   "evento": "Non-Farm Employment Change",
+   "evento": "CPI y/y",
    "tipo": "data",
    "impacto": "high",
-   "consenso": "92K",
-   "anterior": "165K",
+   "consenso": "3.7%",
+   "anterior": "3.7%",
    "pares_con_max_out": [
     "AUDUSD",
     "NZDUSD",
@@ -269,52 +346,27 @@
     "USDJPY",
     "USDMXN"
    ],
-   "pasado": true
+   "pasado": false
   },
   {
-   "cuando": "2026-12-04T13:30Z",
-   "divisa": "USD",
-   "evento": "Unemployment Rate",
+   "cuando": "2026-12-11T07:00Z",
+   "divisa": "GBP",
+   "evento": "GDP m/m",
    "tipo": "data",
    "impacto": "high",
-   "consenso": "4.1%",
-   "anterior": "4.1%",
-   "pares_con_max_out": [
-    "AUDUSD",
-    "NZDUSD",
-    "USDCAD",
-    "USDCHF",
-    "USDJPY",
-    "USDMXN"
-   ],
-   "pasado": true
+   "consenso": "0.1%",
+   "anterior": "0.2%",
+   "pares_con_max_out": [],
+   "pasado": false
   },
   {
-   "cuando": "2026-12-04T15:00Z",
+   "cuando": "2026-12-11T19:00Z",
    "divisa": "USD",
-   "evento": "Prelim UoM Consumer Sentiment",
-   "tipo": "data",
-   "impacto": "medium",
-   "consenso": "53.4",
-   "anterior": "51.0",
-   "pares_con_max_out": [
-    "AUDUSD",
-    "NZDUSD",
-    "USDCAD",
-    "USDCHF",
-    "USDJPY",
-    "USDMXN"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-04T15:00Z",
-   "divisa": "USD",
-   "evento": "Prelim UoM Inflation Expectations",
-   "tipo": "data",
+   "evento": "FOMC Member Waller Speaks",
+   "tipo": "speech",
    "impacto": "medium",
    "consenso": null,
-   "anterior": "4.3%",
+   "anterior": null,
    "pares_con_max_out": [
     "AUDUSD",
     "NZDUSD",
@@ -323,7 +375,7 @@
     "USDJPY",
     "USDMXN"
    ],
-   "pasado": true
+   "pasado": false
   }
  ]
 }

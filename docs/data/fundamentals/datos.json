@@ -1,6 +1,74 @@
 {
- "generado": "2026-12-05T17:00Z",
+ "generado": "2026-12-07T08:20Z",
  "datos": [
+  {
+   "event_id": "2026-12-07_CHF_unemployment-rate",
+   "divisa": "CHF",
+   "tipo": "data",
+   "dato": "Unemployment Rate",
+   "publicado": "2026-12-07T08:00Z",
+   "impacto": "high",
+   "unidad": "%",
+   "real": 3.1,
+   "consenso": 3.0,
+   "anterior": 3.0,
+   "mas_alto_es_bueno": false,
+   "sorpresa_bruta": 0.1,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-07_GBP_lloyds-house-price-index-yoy",
+   "divisa": "GBP",
+   "tipo": "data",
+   "dato": "Lloyds House Price Index YoY",
+   "publicado": "2026-12-07T07:00Z",
+   "impacto": "medium",
+   "unidad": "%",
+   "real": -0.7,
+   "consenso": -1.5,
+   "anterior": -1.1,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 0.8,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-07_GBP_lloyds-house-price-index-mom",
+   "divisa": "GBP",
+   "tipo": "data",
+   "dato": "Lloyds House Price Index MoM",
+   "publicado": "2026-12-07T07:00Z",
+   "impacto": "medium",
+   "unidad": "%",
+   "real": 0.2,
+   "consenso": 0.2,
+   "anterior": -0.6,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 0.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-07_EUR_germany-factory-orders-mom",
+   "divisa": "EUR",
+   "tipo": "data",
+   "dato": "Germany Factory Orders MoM",
+   "publicado": "2026-12-07T07:00Z",
+   "impacto": "medium",
+   "unidad": "%",
+   "real": -3.1,
+   "consenso": 1.0,
+   "anterior": 4.9,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -4.1,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
   {
    "event_id": "2026-12-04_CAD_ivey-pmi-s-a",
    "divisa": "CAD",
@@ -151,7 +219,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.41991,
-      1.42149
+      1.42149,
+      1.4231,
+      1.4234,
+      1.423,
+      1.42316
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -182,7 +254,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.41991,
-      1.42149
+      1.42149,
+      1.4231,
+      1.4234,
+      1.423,
+      1.42316
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -213,7 +289,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.41991,
-      1.42149
+      1.42149,
+      1.4231,
+      1.4234,
+      1.423,
+      1.42316
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -244,7 +324,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.41991,
-      1.42149
+      1.42149,
+      1.4231,
+      1.4234,
+      1.423,
+      1.42316
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -275,7 +359,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.41991,
-      1.42149
+      1.42149,
+      1.4231,
+      1.4234,
+      1.423,
+      1.42316
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
