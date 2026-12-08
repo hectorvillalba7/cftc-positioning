@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T20:32Z",
+ "generado": "2026-12-08T19:20Z",
  "bancos": [
   {
    "banco": "Fed",
@@ -8,23 +8,23 @@
     {
      "fuente": "fred_mid('DFEDTARL', 'DFEDTARU')",
      "ok": true,
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-08",
      "valor": 3.875
     },
     {
      "fuente": "fred('DGS2',)",
      "ok": true,
-     "fecha": "2026-12-03",
-     "valor": 4.86
+     "fecha": "2026-12-04",
+     "valor": 4.79
     }
    ],
    "tipo_oficial": 3.875,
-   "tipo_fecha": "2026-12-07",
+   "tipo_fecha": "2026-12-08",
    "tipo_fuente": "fred_mid('DFEDTARL', 'DFEDTARU')",
-   "bono_2y": 4.86,
-   "bono_fecha": "2026-12-03",
+   "bono_2y": 4.79,
+   "bono_fecha": "2026-12-04",
    "bono_fuente": "fred('DGS2',)",
-   "gap_bp": 98.5,
+   "gap_bp": 91.5,
    "estado": "ok"
   },
   {
@@ -34,23 +34,23 @@
     {
      "fuente": "ecb('FM/D.U2.EUR.4F.KR.DFR.LEV',)",
      "ok": true,
-     "fecha": "2026-12-07",
+     "fecha": "2026-12-08",
      "valor": 2.5
     },
     {
      "fuente": "ecb('YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y',)",
      "ok": true,
-     "fecha": "2026-12-04",
-     "valor": 3.013650838
+     "fecha": "2026-12-07",
+     "valor": 3.0037438671
     }
    ],
    "tipo_oficial": 2.5,
-   "tipo_fecha": "2026-12-07",
+   "tipo_fecha": "2026-12-08",
    "tipo_fuente": "ecb('FM/D.U2.EUR.4F.KR.DFR.LEV',)",
-   "bono_2y": 3.0137,
-   "bono_fecha": "2026-12-04",
+   "bono_2y": 3.0037,
+   "bono_fecha": "2026-12-07",
    "bono_fuente": "ecb('YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y',)",
-   "gap_bp": 51.4,
+   "gap_bp": 50.4,
    "estado": "ok"
   },
   {
@@ -60,23 +60,23 @@
     {
      "fuente": "boe('IUDBEDR',)",
      "ok": true,
-     "fecha": "2026-12-04",
+     "fecha": "2026-12-07",
      "valor": 4.0
     },
     {
      "fuente": "boe_curve()",
      "ok": true,
-     "fecha": "2026-12-04",
-     "valor": 4.692846909344964
+     "fecha": "2026-12-07",
+     "valor": 4.65957063435354
     }
    ],
    "tipo_oficial": 4.0,
-   "tipo_fecha": "2026-12-04",
+   "tipo_fecha": "2026-12-07",
    "tipo_fuente": "boe('IUDBEDR',)",
-   "bono_2y": 4.6928,
-   "bono_fecha": "2026-12-04",
+   "bono_2y": 4.6596,
+   "bono_fecha": "2026-12-07",
    "bono_fuente": "boe_curve()",
-   "gap_bp": 69.3,
+   "gap_bp": 66.0,
    "estado": "ok"
   },
   {
@@ -93,17 +93,17 @@
     {
      "fuente": "mof()",
      "ok": true,
-     "fecha": "2026-12-04",
-     "valor": 1.852
+     "fecha": "2026-12-07",
+     "valor": 1.858
     }
    ],
    "tipo_oficial": 1.25,
    "tipo_fecha": "2026-10-30",
    "tipo_fuente": "punto de partida: BoJ mantiene alrededor del 1,25 % el 30 oct 2026",
-   "bono_2y": 1.852,
-   "bono_fecha": "2026-12-04",
+   "bono_2y": 1.858,
+   "bono_fecha": "2026-12-07",
    "bono_fuente": "mof()",
-   "gap_bp": 60.2,
+   "gap_bp": 60.8,
    "estado": "ok"
   },
   {
@@ -139,23 +139,23 @@
     {
      "fuente": "valet('V39079',)",
      "ok": true,
-     "fecha": "2026-11-30",
+     "fecha": "2026-12-01",
      "valor": 2.5
     },
     {
      "fuente": "valet('BD.CDN.2YR.DQ.YLD',)",
      "ok": true,
-     "fecha": "2026-11-30",
-     "valor": 3.3
+     "fecha": "2026-12-01",
+     "valor": 3.39
     }
    ],
    "tipo_oficial": 2.5,
-   "tipo_fecha": "2026-11-30",
+   "tipo_fecha": "2026-12-01",
    "tipo_fuente": "valet('V39079',)",
-   "bono_2y": 3.3,
-   "bono_fecha": "2026-11-30",
+   "bono_2y": 3.39,
+   "bono_fecha": "2026-12-01",
    "bono_fuente": "valet('BD.CDN.2YR.DQ.YLD',)",
-   "gap_bp": 80.0,
+   "gap_bp": 89.0,
    "estado": "ok"
   },
   {
@@ -165,7 +165,7 @@
     {
      "fuente": "rba('f1', 'FIRMMCRTD')",
      "ok": true,
-     "fecha": "2026-12-04",
+     "fecha": "2026-12-07",
      "valor": 4.85
     },
     {
@@ -176,7 +176,7 @@
     }
    ],
    "tipo_oficial": 4.85,
-   "tipo_fecha": "2026-12-04",
+   "tipo_fecha": "2026-12-07",
    "tipo_fuente": "rba('f1', 'FIRMMCRTD')",
    "bono_2y": 4.668,
    "bono_fecha": "2026-12-02",
