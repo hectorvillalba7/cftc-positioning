@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T08:15Z",
+ "generado": "2026-12-08T20:34Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
@@ -60,6 +60,24 @@
    "anterior": null,
    "pares_con_max_out": [
     "AUDUSD"
+   ],
+   "pasado": true
+  },
+  {
+   "cuando": "2026-12-08T14:30Z",
+   "divisa": "USD",
+   "evento": "Treasury Sec Bessent Speaks",
+   "tipo": "speech",
+   "impacto": "medium",
+   "consenso": null,
+   "anterior": null,
+   "pares_con_max_out": [
+    "AUDUSD",
+    "NZDUSD",
+    "USDCAD",
+    "USDCHF",
+    "USDJPY",
+    "USDMXN"
    ],
    "pasado": true
   },
