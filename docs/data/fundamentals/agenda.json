@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T22:56Z",
+ "generado": "2026-12-08T08:15Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
@@ -35,7 +35,7 @@
    "pares_con_max_out": [
     "AUDUSD"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-08T03:30Z",
@@ -48,7 +48,7 @@
    "pares_con_max_out": [
     "AUDUSD"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-08T04:30Z",
@@ -61,7 +61,7 @@
    "pares_con_max_out": [
     "AUDUSD"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-09T01:00Z",
