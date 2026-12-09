@@ -1,6 +1,125 @@
 {
- "generado": "2026-12-09T05:51Z",
+ "generado": "2026-12-09T16:12Z",
  "datos": [
+  {
+   "event_id": "2026-12-09_USD_existing-home-sales-mom",
+   "divisa": "USD",
+   "tipo": "data",
+   "dato": "Existing Home Sales MoM",
+   "publicado": "2026-12-09T15:00Z",
+   "impacto": "high",
+   "unidad": "%",
+   "real": -6.2,
+   "consenso": 4.0,
+   "anterior": -6.3,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -10.2,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-09_USD_existing-home-sales",
+   "divisa": "USD",
+   "tipo": "data",
+   "dato": "Existing Home Sales",
+   "publicado": "2026-12-09T15:00Z",
+   "impacto": "high",
+   "unidad": "M",
+   "real": 3490000.0,
+   "consenso": 3650000.0,
+   "anterior": 3720000.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -160000.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-09_CAD_boc-interest-rate-decision",
+   "divisa": "CAD",
+   "tipo": "meeting",
+   "dato": "BoC Interest Rate Decision",
+   "publicado": "2026-12-09T14:45Z",
+   "impacto": "high",
+   "unidad": "%",
+   "real": 2.75,
+   "consenso": 2.75,
+   "anterior": 2.5,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 0.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-09_MXN_inflation-rate-mom",
+   "divisa": "MXN",
+   "tipo": "data",
+   "dato": "Inflation Rate MoM",
+   "publicado": "2026-12-09T12:00Z",
+   "impacto": "medium",
+   "unidad": "%",
+   "real": 0.78,
+   "consenso": 0.82,
+   "anterior": 0.65,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -0.04,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-09_MXN_inflation-rate-yoy",
+   "divisa": "MXN",
+   "tipo": "data",
+   "dato": "Inflation Rate YoY",
+   "publicado": "2026-12-09T12:00Z",
+   "impacto": "medium",
+   "unidad": "%",
+   "real": 3.88,
+   "consenso": 3.92,
+   "anterior": 3.75,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -0.04,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-09_EUR_germany-exports-mom",
+   "divisa": "EUR",
+   "tipo": "data",
+   "dato": "Germany Exports MoM",
+   "publicado": "2026-12-09T07:00Z",
+   "impacto": "medium",
+   "unidad": "%",
+   "real": -2.1,
+   "consenso": -0.1,
+   "anterior": 2.2,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -2.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-09_EUR_germany-balance-of-trade",
+   "divisa": "EUR",
+   "tipo": "data",
+   "dato": "Germany Balance of Trade",
+   "publicado": "2026-12-09T07:00Z",
+   "impacto": "high",
+   "unidad": "€ B",
+   "real": 11900000000.0,
+   "consenso": 16399999999.999998,
+   "anterior": 15400000000.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -4499999999.999998,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
   {
    "event_id": "2026-12-09_NZD_rbnz-interest-rate-decision",
    "divisa": "NZD",
@@ -16,7 +135,21 @@
    "sorpresa_bruta": 0.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "NZDUSD",
+     "crowded_side": "short",
+     "newspivot": 0.54201,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      0.54487,
+      0.54233
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    }
+   ]
   },
   {
    "event_id": "2026-12-08_CAD_balance-of-trade",
@@ -41,7 +174,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.42633,
-      1.42484
+      1.42484,
+      1.42513,
+      1.42465,
+      1.42455,
+      1.42543
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -72,11 +209,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.65742,
-      0.65755
+      0.65755,
+      0.65811,
+      0.65998,
+      0.65898,
+      0.65894
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "NZDUSD",
@@ -85,7 +226,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.54057,
-      0.54104
+      0.54104,
+      0.54151,
+      0.54487,
+      0.54233,
+      0.54192
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -98,7 +243,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.42633,
-      1.42484
+      1.42484,
+      1.42513,
+      1.42465,
+      1.42455,
+      1.42543
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -111,10 +260,14 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.85496,
-      0.85553
+      0.85553,
+      0.85559,
+      0.85542,
+      0.85554,
+      0.85478
      ],
-     "moved_with_surprise": false,
-     "recrossed_pivot": false,
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
      "signal": "wait"
     },
     {
@@ -124,7 +277,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       160.64301,
-      160.72501
+      160.72501,
+      160.726,
+      160.89799,
+      161.10899,
+      161.205
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -137,7 +294,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       19.93348,
-      19.91322
+      19.91322,
+      19.848,
+      19.836,
+      19.84205,
+      19.8182
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -168,11 +329,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.65742,
-      0.65755
+      0.65755,
+      0.65811,
+      0.65998,
+      0.65898,
+      0.65894
      ],
-     "moved_with_surprise": false,
+     "moved_with_surprise": true,
      "recrossed_pivot": false,
-     "signal": "wait"
+     "signal": "join_reversal"
     },
     {
      "pair": "NZDUSD",
@@ -181,7 +346,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.54057,
-      0.54104
+      0.54104,
+      0.54151,
+      0.54487,
+      0.54233,
+      0.54192
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -194,7 +363,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.42633,
-      1.42484
+      1.42484,
+      1.42513,
+      1.42465,
+      1.42455,
+      1.42543
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -207,11 +380,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.85496,
-      0.85553
+      0.85553,
+      0.85559,
+      0.85542,
+      0.85554,
+      0.85478
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "USDJPY",
@@ -220,7 +397,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       160.64301,
-      160.72501
+      160.72501,
+      160.726,
+      160.89799,
+      161.10899,
+      161.205
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -233,7 +414,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.93348,
-      19.91322
+      19.91322,
+      19.848,
+      19.836,
+      19.84205,
+      19.8182
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -264,11 +449,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.65742,
-      0.65755
+      0.65755,
+      0.65811,
+      0.65998,
+      0.65898,
+      0.65894
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "NZDUSD",
@@ -277,7 +466,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.54057,
-      0.54104
+      0.54104,
+      0.54151,
+      0.54487,
+      0.54233,
+      0.54192
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -290,7 +483,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.42633,
-      1.42484
+      1.42484,
+      1.42513,
+      1.42465,
+      1.42455,
+      1.42543
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -303,10 +500,14 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.85496,
-      0.85553
+      0.85553,
+      0.85559,
+      0.85542,
+      0.85554,
+      0.85478
      ],
-     "moved_with_surprise": false,
-     "recrossed_pivot": false,
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
      "signal": "wait"
     },
     {
@@ -316,7 +517,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       160.64301,
-      160.72501
+      160.72501,
+      160.726,
+      160.89799,
+      161.10899,
+      161.205
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -329,7 +534,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       19.93348,
-      19.91322
+      19.91322,
+      19.848,
+      19.836,
+      19.84205,
+      19.8182
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
