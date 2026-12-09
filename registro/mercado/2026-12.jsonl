@@ -21,3 +21,8 @@
 {"as_of": "2026-12-08T19:20:56Z", "bank": "BoE", "policy_rate": 4.0, "yield_2y": 4.6596, "gap_bp": 66.0, "observed_on": "2026-12-07", "source": "boe_curve() / boe('IUDBEDR',)"}
 {"as_of": "2026-12-08T19:20:56Z", "bank": "BoJ", "policy_rate": 1.25, "yield_2y": 1.858, "gap_bp": 60.8, "observed_on": "2026-12-07", "source": "mof() / punto de partida: BoJ mantiene alrededor del 1,25 % el 30 oct 2026"}
 {"as_of": "2026-12-08T19:20:56Z", "bank": "BoC", "policy_rate": 2.5, "yield_2y": 3.39, "gap_bp": 89.0, "observed_on": "2026-12-01", "source": "valet('BD.CDN.2YR.DQ.YLD',) / valet('V39079',)"}
+{"as_of": "2026-12-09T16:13:06Z", "bank": "Fed", "policy_rate": 3.875, "yield_2y": 4.79, "gap_bp": 91.5, "observed_on": "2026-12-07", "source": "fred('DGS2',) / fred_mid('DFEDTARL', 'DFEDTARU')"}
+{"as_of": "2026-12-09T16:13:06Z", "bank": "BCE", "policy_rate": 2.5, "yield_2y": 2.9866, "gap_bp": 48.7, "observed_on": "2026-12-08", "source": "ecb('YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y',) / ecb('FM/D.U2.EUR.4F.KR.DFR.LEV',)"}
+{"as_of": "2026-12-09T16:13:06Z", "bank": "BoE", "policy_rate": 4.0, "yield_2y": 4.6674, "gap_bp": 66.7, "observed_on": "2026-12-08", "source": "boe_curve() / boe('IUDBEDR',)"}
+{"as_of": "2026-12-09T16:13:06Z", "bank": "BoJ", "policy_rate": 1.25, "yield_2y": 1.837, "gap_bp": 58.7, "observed_on": "2026-12-08", "source": "mof() / punto de partida: BoJ mantiene alrededor del 1,25 % el 30 oct 2026"}
+{"as_of": "2026-12-09T16:13:06Z", "bank": "BoC", "policy_rate": 2.5, "yield_2y": 3.44, "gap_bp": 94.0, "observed_on": "2026-12-02", "source": "valet('BD.CDN.2YR.DQ.YLD',) / valet('V39079',)"}
