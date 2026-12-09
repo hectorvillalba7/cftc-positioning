@@ -1,6 +1,23 @@
 {
- "generado": "2026-12-09T16:12Z",
+ "generado": "2026-12-09T20:08Z",
  "datos": [
+  {
+   "event_id": "2026-12-09_USD_fed-interest-rate-decision",
+   "divisa": "USD",
+   "tipo": "meeting",
+   "dato": "Fed Interest Rate Decision",
+   "publicado": "2026-12-09T19:00Z",
+   "impacto": "high",
+   "unidad": "%",
+   "real": 4.25,
+   "consenso": 4.25,
+   "anterior": 4.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 0.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
   {
    "event_id": "2026-12-09_USD_existing-home-sales-mom",
    "divisa": "USD",
@@ -67,7 +84,21 @@
    "sorpresa_bruta": -0.04,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.80939,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      19.7885,
+      19.76481
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    }
+   ]
   },
   {
    "event_id": "2026-12-09_MXN_inflation-rate-yoy",
@@ -84,7 +115,21 @@
    "sorpresa_bruta": -0.04,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.80939,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      19.7885,
+      19.76481
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    }
+   ]
   },
   {
    "event_id": "2026-12-09_EUR_germany-exports-mom",
