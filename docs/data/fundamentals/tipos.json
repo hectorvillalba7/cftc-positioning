@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T20:09Z",
+ "generado": "2026-12-09T22:07Z",
  "bancos": [
   {
    "banco": "Fed",
@@ -14,17 +14,17 @@
     {
      "fuente": "fred('DGS2',)",
      "ok": true,
-     "fecha": "2026-12-07",
-     "valor": 4.79
+     "fecha": "2026-12-08",
+     "valor": 4.83
     }
    ],
    "tipo_oficial": 3.875,
    "tipo_fecha": "2026-12-09",
    "tipo_fuente": "fred_mid('DFEDTARL', 'DFEDTARU')",
-   "bono_2y": 4.79,
-   "bono_fecha": "2026-12-07",
+   "bono_2y": 4.83,
+   "bono_fecha": "2026-12-08",
    "bono_fuente": "fred('DGS2',)",
-   "gap_bp": 91.5,
+   "gap_bp": 95.5,
    "estado": "ok"
   },
   {
