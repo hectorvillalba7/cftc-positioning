@@ -1,6 +1,532 @@
 {
- "generado": "2026-12-07T08:20Z",
+ "generado": "2026-12-09T05:51Z",
  "datos": [
+  {
+   "event_id": "2026-12-09_NZD_rbnz-interest-rate-decision",
+   "divisa": "NZD",
+   "tipo": "meeting",
+   "dato": "RBNZ Interest Rate Decision",
+   "publicado": "2026-12-09T01:00Z",
+   "impacto": "medium",
+   "unidad": "%",
+   "real": 3.0,
+   "consenso": 3.0,
+   "anterior": 2.75,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 0.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-08_CAD_balance-of-trade",
+   "divisa": "CAD",
+   "tipo": "data",
+   "dato": "Balance of Trade",
+   "publicado": "2026-12-08T13:30Z",
+   "impacto": "medium",
+   "unidad": "C$ B",
+   "real": 4550000000.0,
+   "consenso": 4950000000.0,
+   "anterior": 5720000000.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -400000000.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": [
+    {
+     "pair": "USDCAD",
+     "crowded_side": "short",
+     "newspivot": 1.4261,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.42633,
+      1.42484
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "wait"
+    }
+   ]
+  },
+  {
+   "event_id": "2026-12-08_USD_imports",
+   "divisa": "USD",
+   "tipo": "data",
+   "dato": "Imports",
+   "publicado": "2026-12-08T13:30Z",
+   "impacto": "medium",
+   "unidad": "$ B",
+   "real": 451600000000.0,
+   "consenso": 447100000000.0,
+   "anterior": 426800000000.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 4500000000.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": [
+    {
+     "pair": "AUDUSD",
+     "crowded_side": "short",
+     "newspivot": 0.65768,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      0.65742,
+      0.65755
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "NZDUSD",
+     "crowded_side": "short",
+     "newspivot": 0.54045,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      0.54057,
+      0.54104
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "short",
+     "newspivot": 1.4261,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.42633,
+      1.42484
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDCHF",
+     "crowded_side": "short",
+     "newspivot": 0.85557,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      0.85496,
+      0.85553
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDJPY",
+     "crowded_side": "short",
+     "newspivot": 160.63901,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      160.64301,
+      160.72501
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.9327,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      19.93348,
+      19.91322
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
+    }
+   ]
+  },
+  {
+   "event_id": "2026-12-08_USD_balance-of-trade",
+   "divisa": "USD",
+   "tipo": "data",
+   "dato": "Balance of Trade",
+   "publicado": "2026-12-08T13:30Z",
+   "impacto": "medium",
+   "unidad": "$ B",
+   "real": -120300000000.0,
+   "consenso": -119300000000.0,
+   "anterior": -104500000000.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -1000000000.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": [
+    {
+     "pair": "AUDUSD",
+     "crowded_side": "short",
+     "newspivot": 0.65768,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      0.65742,
+      0.65755
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "NZDUSD",
+     "crowded_side": "short",
+     "newspivot": 0.54045,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      0.54057,
+      0.54104
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "short",
+     "newspivot": 1.4261,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.42633,
+      1.42484
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDCHF",
+     "crowded_side": "short",
+     "newspivot": 0.85557,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      0.85496,
+      0.85553
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDJPY",
+     "crowded_side": "short",
+     "newspivot": 160.63901,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      160.64301,
+      160.72501
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.9327,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      19.93348,
+      19.91322
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    }
+   ]
+  },
+  {
+   "event_id": "2026-12-08_USD_exports",
+   "divisa": "USD",
+   "tipo": "data",
+   "dato": "Exports",
+   "publicado": "2026-12-08T13:30Z",
+   "impacto": "medium",
+   "unidad": "$ B",
+   "real": 331400000000.0,
+   "consenso": 329100000000.0,
+   "anterior": 322300000000.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 2300000000.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": [
+    {
+     "pair": "AUDUSD",
+     "crowded_side": "short",
+     "newspivot": 0.65768,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      0.65742,
+      0.65755
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "NZDUSD",
+     "crowded_side": "short",
+     "newspivot": 0.54045,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      0.54057,
+      0.54104
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "short",
+     "newspivot": 1.4261,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.42633,
+      1.42484
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDCHF",
+     "crowded_side": "short",
+     "newspivot": 0.85557,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      0.85496,
+      0.85553
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDJPY",
+     "crowded_side": "short",
+     "newspivot": 160.63901,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      160.64301,
+      160.72501
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.9327,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      19.93348,
+      19.91322
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
+    }
+   ]
+  },
+  {
+   "event_id": "2026-12-08_EUR_france-balance-of-trade",
+   "divisa": "EUR",
+   "tipo": "data",
+   "dato": "France Balance of Trade",
+   "publicado": "2026-12-08T07:45Z",
+   "impacto": "medium",
+   "unidad": "€ B",
+   "real": -7700000000.0,
+   "consenso": -6900000000.0,
+   "anterior": -7100000000.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -800000000.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-08_EUR_germany-industrial-production-mom",
+   "divisa": "EUR",
+   "tipo": "data",
+   "dato": "Germany Industrial Production MoM",
+   "publicado": "2026-12-08T07:00Z",
+   "impacto": "medium",
+   "unidad": "%",
+   "real": -2.8,
+   "consenso": -0.2,
+   "anterior": 1.2,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -2.6,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-08_AUD_rba-interest-rate-decision",
+   "divisa": "AUD",
+   "tipo": "meeting",
+   "dato": "RBA Interest Rate Decision",
+   "publicado": "2026-12-08T03:30Z",
+   "impacto": "high",
+   "unidad": "%",
+   "real": 4.85,
+   "consenso": 4.85,
+   "anterior": 4.85,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 0.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": [
+    {
+     "pair": "AUDUSD",
+     "crowded_side": "short",
+     "newspivot": 0.65694,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      0.65751,
+      0.65759,
+      0.65742,
+      0.65755,
+      0.65811,
+      0.65998
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    }
+   ]
+  },
+  {
+   "event_id": "2026-12-08_AUD_nab-business-confidence",
+   "divisa": "AUD",
+   "tipo": "data",
+   "dato": "NAB Business Confidence",
+   "publicado": "2026-12-08T00:30Z",
+   "impacto": "high",
+   "unidad": null,
+   "real": -19.0,
+   "consenso": -14.0,
+   "anterior": -15.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -5.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": [
+    {
+     "pair": "AUDUSD",
+     "crowded_side": "short",
+     "newspivot": 0.65776,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      0.65669,
+      0.65751,
+      0.65759,
+      0.65742,
+      0.65755,
+      0.65811
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
+    }
+   ]
+  },
+  {
+   "event_id": "2026-12-08_GBP_brc-retail-sales-monitor-yoy",
+   "divisa": "GBP",
+   "tipo": "data",
+   "dato": "BRC Retail Sales Monitor YoY",
+   "publicado": "2026-12-08T00:01Z",
+   "impacto": "high",
+   "unidad": "%",
+   "real": 0.2,
+   "consenso": 1.3,
+   "anterior": 1.1,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -1.1,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-07_MXN_consumer-confidence",
+   "divisa": "MXN",
+   "tipo": "data",
+   "dato": "Consumer Confidence",
+   "publicado": "2026-12-07T12:00Z",
+   "impacto": "medium",
+   "unidad": null,
+   "real": 43.5,
+   "consenso": 45.7,
+   "anterior": 44.6,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -2.2,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": [
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.781,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      19.85868,
+      19.8302,
+      19.818,
+      19.8124,
+      19.805,
+      19.83248
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
+  },
+  {
+   "event_id": "2026-12-07_EUR_employment-change-qoq",
+   "divisa": "EUR",
+   "tipo": "data",
+   "dato": "Employment Change QoQ",
+   "publicado": "2026-12-07T10:00Z",
+   "impacto": "high",
+   "unidad": "%",
+   "real": 0.0,
+   "consenso": 0.0,
+   "anterior": 0.1,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 0.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-07_EUR_employment-change-yoy",
+   "divisa": "EUR",
+   "tipo": "data",
+   "dato": "Employment Change YoY",
+   "publicado": "2026-12-07T10:00Z",
+   "impacto": "high",
+   "unidad": "%",
+   "real": 0.4,
+   "consenso": 0.4,
+   "anterior": 0.5,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 0.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
   {
    "event_id": "2026-12-07_CHF_unemployment-rate",
    "divisa": "CHF",
@@ -16,7 +542,25 @@
    "sorpresa_bruta": 0.1,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDCHF",
+     "crowded_side": "short",
+     "newspivot": 0.85322,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      0.85207,
+      0.85259,
+      0.85212,
+      0.85249,
+      0.85247,
+      0.85364
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    }
+   ]
   },
   {
    "event_id": "2026-12-07_GBP_lloyds-house-price-index-yoy",
@@ -92,7 +636,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.42149,
-      1.4231
+      1.4231,
+      1.4234,
+      1.423,
+      1.42316,
+      1.42172
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -123,11 +671,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.65872,
-      0.65859
+      0.65859,
+      0.65859,
+      0.65764,
+      0.65846,
+      0.65998
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "NZDUSD",
@@ -136,11 +688,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.53839,
-      0.5381
+      0.5381,
+      0.5381,
+      0.53758,
+      0.53792,
+      0.54007
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "USDCAD",
@@ -149,7 +705,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.42149,
-      1.4231
+      1.4231,
+      1.4234,
+      1.423,
+      1.42316,
+      1.42172
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -162,7 +722,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.85184,
-      0.8522
+      0.8522,
+      0.85317,
+      0.85347,
+      0.85207,
+      0.85259
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -175,11 +739,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       160.677,
-      160.70599
+      160.70599,
+      160.83501,
+      160.813,
+      160.455,
+      160.41499
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     },
     {
      "pair": "USDMXN",
@@ -188,7 +756,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       19.72702,
-      19.78
+      19.78,
+      19.753,
+      19.79,
+      19.817,
+      19.7677
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -394,7 +966,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.65946,
-      0.65872
+      0.65872,
+      0.65859,
+      0.65859,
+      0.65764,
+      0.65846
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -407,7 +983,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.53897,
-      0.53839
+      0.53839,
+      0.5381,
+      0.5381,
+      0.53758,
+      0.53792
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -420,7 +1000,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.41991,
-      1.42149
+      1.42149,
+      1.4231,
+      1.4234,
+      1.423,
+      1.42316
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -433,10 +1017,14 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.85098,
-      0.85184
+      0.85184,
+      0.8522,
+      0.85317,
+      0.85347,
+      0.85207
      ],
-     "moved_with_surprise": false,
-     "recrossed_pivot": false,
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
      "signal": "wait"
     },
     {
@@ -446,7 +1034,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       160.49899,
-      160.677
+      160.677,
+      160.70599,
+      160.83501,
+      160.813,
+      160.455
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -459,7 +1051,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       19.7955,
-      19.72702
+      19.72702,
+      19.78,
+      19.753,
+      19.79,
+      19.817
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -490,7 +1086,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.65946,
-      0.65872
+      0.65872,
+      0.65859,
+      0.65859,
+      0.65764,
+      0.65846
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -503,7 +1103,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.53897,
-      0.53839
+      0.53839,
+      0.5381,
+      0.5381,
+      0.53758,
+      0.53792
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -516,7 +1120,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.41991,
-      1.42149
+      1.42149,
+      1.4231,
+      1.4234,
+      1.423,
+      1.42316
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -529,11 +1137,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.85098,
-      0.85184
+      0.85184,
+      0.8522,
+      0.85317,
+      0.85347,
+      0.85207
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "USDJPY",
@@ -542,7 +1154,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       160.49899,
-      160.677
+      160.677,
+      160.70599,
+      160.83501,
+      160.813,
+      160.455
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -555,11 +1171,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.7955,
-      19.72702
+      19.72702,
+      19.78,
+      19.753,
+      19.79,
+      19.817
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     }
    ]
   },
@@ -586,7 +1206,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.65946,
-      0.65872
+      0.65872,
+      0.65859,
+      0.65859,
+      0.65764,
+      0.65846
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -599,7 +1223,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.53897,
-      0.53839
+      0.53839,
+      0.5381,
+      0.5381,
+      0.53758,
+      0.53792
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -612,7 +1240,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.41991,
-      1.42149
+      1.42149,
+      1.4231,
+      1.4234,
+      1.423,
+      1.42316
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -625,10 +1257,14 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.85098,
-      0.85184
+      0.85184,
+      0.8522,
+      0.85317,
+      0.85347,
+      0.85207
      ],
-     "moved_with_surprise": false,
-     "recrossed_pivot": false,
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
      "signal": "wait"
     },
     {
@@ -638,7 +1274,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       160.49899,
-      160.677
+      160.677,
+      160.70599,
+      160.83501,
+      160.813,
+      160.455
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -651,7 +1291,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       19.7955,
-      19.72702
+      19.72702,
+      19.78,
+      19.753,
+      19.79,
+      19.817
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -682,7 +1326,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.65946,
-      0.65872
+      0.65872,
+      0.65859,
+      0.65859,
+      0.65764,
+      0.65846
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -695,7 +1343,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.53897,
-      0.53839
+      0.53839,
+      0.5381,
+      0.5381,
+      0.53758,
+      0.53792
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -708,7 +1360,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.41991,
-      1.42149
+      1.42149,
+      1.4231,
+      1.4234,
+      1.423,
+      1.42316
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -721,11 +1377,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.85098,
-      0.85184
+      0.85184,
+      0.8522,
+      0.85317,
+      0.85347,
+      0.85207
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "USDJPY",
@@ -734,7 +1394,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       160.49899,
-      160.677
+      160.677,
+      160.70599,
+      160.83501,
+      160.813,
+      160.455
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -747,11 +1411,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.7955,
-      19.72702
+      19.72702,
+      19.78,
+      19.753,
+      19.79,
+      19.817
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     }
    ]
   },
@@ -778,7 +1446,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.65946,
-      0.65872
+      0.65872,
+      0.65859,
+      0.65859,
+      0.65764,
+      0.65846
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -791,7 +1463,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.53897,
-      0.53839
+      0.53839,
+      0.5381,
+      0.5381,
+      0.53758,
+      0.53792
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -804,7 +1480,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.41991,
-      1.42149
+      1.42149,
+      1.4231,
+      1.4234,
+      1.423,
+      1.42316
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -817,11 +1497,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.85098,
-      0.85184
+      0.85184,
+      0.8522,
+      0.85317,
+      0.85347,
+      0.85207
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "USDJPY",
@@ -830,7 +1514,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       160.49899,
-      160.677
+      160.677,
+      160.70599,
+      160.83501,
+      160.813,
+      160.455
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -843,11 +1531,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.7955,
-      19.72702
+      19.72702,
+      19.78,
+      19.753,
+      19.79,
+      19.817
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     }
    ]
   },
@@ -874,7 +1566,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       0.65946,
-      0.65872
+      0.65872,
+      0.65859,
+      0.65859,
+      0.65764,
+      0.65846
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -887,7 +1583,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       0.53897,
-      0.53839
+      0.53839,
+      0.5381,
+      0.5381,
+      0.53758,
+      0.53792
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -900,7 +1600,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       1.41991,
-      1.42149
+      1.42149,
+      1.4231,
+      1.4234,
+      1.423,
+      1.42316
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -913,7 +1617,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       0.85098,
-      0.85184
+      0.85184,
+      0.8522,
+      0.85317,
+      0.85347,
+      0.85207
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -926,7 +1634,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       160.49899,
-      160.677
+      160.677,
+      160.70599,
+      160.83501,
+      160.813,
+      160.455
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -939,7 +1651,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       19.7955,
-      19.72702
+      19.72702,
+      19.78,
+      19.753,
+      19.79,
+      19.817
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -970,7 +1686,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.65946,
-      0.65872
+      0.65872,
+      0.65859,
+      0.65859,
+      0.65764,
+      0.65846
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -983,7 +1703,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.53897,
-      0.53839
+      0.53839,
+      0.5381,
+      0.5381,
+      0.53758,
+      0.53792
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -996,7 +1720,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.41991,
-      1.42149
+      1.42149,
+      1.4231,
+      1.4234,
+      1.423,
+      1.42316
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -1009,11 +1737,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.85098,
-      0.85184
+      0.85184,
+      0.8522,
+      0.85317,
+      0.85347,
+      0.85207
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "USDJPY",
@@ -1022,7 +1754,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       160.49899,
-      160.677
+      160.677,
+      160.70599,
+      160.83501,
+      160.813,
+      160.455
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -1035,11 +1771,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.7955,
-      19.72702
+      19.72702,
+      19.78,
+      19.753,
+      19.79,
+      19.817
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     }
    ]
   },

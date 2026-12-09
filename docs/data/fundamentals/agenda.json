@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T20:34Z",
+ "generado": "2026-12-09T05:51Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
@@ -92,7 +92,7 @@
    "pares_con_max_out": [
     "NZDUSD"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-09T01:00Z",
@@ -105,7 +105,7 @@
    "pares_con_max_out": [
     "NZDUSD"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-09T01:00Z",
@@ -118,7 +118,7 @@
    "pares_con_max_out": [
     "NZDUSD"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-09T02:00Z",
@@ -131,7 +131,7 @@
    "pares_con_max_out": [
     "NZDUSD"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-09T09:10Z",
