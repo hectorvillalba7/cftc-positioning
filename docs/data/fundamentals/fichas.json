@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-08T19:41Z",
+ "generado": "2026-12-09T16:14Z",
  "fichas": {
   "USD": {
    "schema_version": "0.1",
-   "record_id": "currency_sheet:USD:20261208T1941Z",
-   "as_of": "2026-12-08T19:41:00Z",
+   "record_id": "currency_sheet:USD:20261209T1614Z",
+   "as_of": "2026-12-09T16:14:00Z",
    "model": "claude-sonnet-5-5",
    "prompt_version": "0.2",
    "sources": [
@@ -33,34 +33,50 @@
      "snapshot": null
     },
     {
-     "id": "s17",
-     "kind": "news",
-     "title": "investingLive, noticias: US October trade balance -120.3B vs -119.4B expected",
-     "url": "https://investinglive.com/news/us-october-trade-balance-120-3b-vs-119-4b-expected/",
-     "published_at": "2026-12-08T13:30:11Z",
+     "id": "s5",
+     "kind": "speech",
+     "title": "BIS, discursos: The economic mixdown",
+     "url": "https://www.bis.org/speeches/20261203-economic-mixdown",
+     "published_at": "2026-12-03T00:00:00Z",
      "snapshot": null
     },
     {
-     "id": "s21",
+     "id": "s15",
      "kind": "news",
-     "title": "Investing.com, forex: Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
-     "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440",
-     "published_at": "2026-12-08T10:32:55Z",
+     "title": "investingLive, noticias: US November existing home sales 3.49m vs 3.65m expected",
+     "url": "https://investinglive.com/news/us-november-existing-home-sales-3-49m-vs-3-65m-expected/",
+     "published_at": "2026-12-09T15:00:10Z",
      "snapshot": null
     },
     {
-     "id": "s37",
+     "id": "s20",
      "kind": "news",
-     "title": "investingLive, noticias: NY Fed survey: One-year inflation expectations slide to 3.5% from 3.9%",
-     "url": "https://investinglive.com/news/ny-fed-survey-one-year-inflation-expectations-slide-to-3-5-from-3-9/",
-     "published_at": "2026-12-07T16:03:22Z",
+     "title": "investingLive, bancos centrales: FOMC Preview: Forget the rate hike, this is what the market will focus on",
+     "url": "https://investinglive.com/central-banks/fomc-preview-forget-the-rate-hike-this-is-what-the-market-will-focus-on/",
+     "published_at": "2026-12-09T08:56:03Z",
+     "snapshot": null
+    },
+    {
+     "id": "s23",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
+     "url": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/",
+     "published_at": "2026-12-09T03:06:22Z",
+     "snapshot": null
+    },
+    {
+     "id": "s36",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: FOMC preview: The Fed is about to hike again but eyes are on the forecasts",
+     "url": "https://investinglive.com/central-banks/fomc-preview-the-fed-is-about-to-hike-again-and-markets-may-not-care/",
+     "published_at": "2026-12-08T20:34:33Z",
      "snapshot": null
     }
    ],
    "record_type": "currency_sheet",
    "currency": "USD",
-   "previous_record_id": "currency_sheet:USD:20261207T2057Z",
-   "changes": "Sin cambios de fondo antes de la Fed de mañana: el mercado sigue descontando una subida de 25 pb y el dólar se mantiene cerca de su máximo de 21 meses. La brecha del bono a 2 años baja a 91,5 pb (antes 98,5). El déficit comercial de octubre fue algo peor de lo esperado.",
+   "previous_record_id": "currency_sheet:USD:20261208T1941Z",
+   "changes": "Salieron las ventas de viviendas de segunda mano de noviembre (3,49 M frente a 3,65 M esperados), con una sorpresa muy negativa. La Fed decide hoy y la subida de 25 pb está descontada del todo; las previas avisan de que los dots podrían decepcionar a los alcistas del dólar. Sin cambios en la postura de la Fed.",
    "scores": {
     "economy": 0,
     "surprises": -1,
@@ -72,49 +88,49 @@
      "area": "employment",
      "score": -1,
      "trend": "worsening",
-     "note": "NFP −6K frente a 90K esperados y privados 6K frente a 86K; ADP algo por debajo. La tasa de paro baja a 4,0% y el salario anual es 3,0%, en línea."
+     "note": "El NFP fue −6K frente a +90K esperados y el privado +6K frente a +86K. El paro bajó al 4,0% y el U-6 al 7,5%, pero la participación y los salarios mensuales también se debilitan."
     },
     {
      "area": "inflation",
      "score": 1,
      "trend": "stable",
-     "note": "IPC esperado en 3,7% interanual y subyacente en 2,9%, lejos del objetivo. Las expectativas a un año de la NY Fed bajan a 3,5% desde 3,9%."
+     "note": "Salarios anuales en 3,0%, en línea. Se espera un IPC anual del 3,7% y un subyacente anual del 2,9%, desde el 2,6% anterior. Se publica mañana."
     },
     {
      "area": "growth",
-     "score": 0,
+     "score": 1,
      "trend": "stable",
-     "note": "sin datos recientes"
+     "note": "Williams describe un crecimiento en torno al 2¾% este año, con inversión en IA fuerte y una economía de «dos vías»."
     },
     {
      "area": "consumption",
      "score": 1,
      "trend": "improving",
-     "note": "La confianza de Michigan sube a 55,7 frente a 53,0 esperado y 51,5 anterior."
+     "note": "La confianza de Michigan subió a 55,7, por encima del 53,0 esperado. Williams habla de gasto robusto en hogares de rentas altas."
     },
     {
      "area": "industry",
      "score": 0,
      "trend": "stable",
-     "note": "sin datos recientes"
+     "note": "Los inventarios mayoristas fueron +1,0% frente a +0,9% y las ventas mayoristas +1,1% frente a una estimación mayor. Williams ve la manufactura regional fuerte."
     },
     {
      "area": "housing",
-     "score": 0,
-     "trend": "stable",
-     "note": "sin datos recientes"
+     "score": -2,
+     "trend": "worsening",
+     "note": "Las ventas de viviendas existentes cayeron a 3,49 M frente a 3,65 M esperados, el peor dato desde al menos 2010. Los precios bajan un 0,1% anual y Toll Brothers recortó su previsión de ventas."
     },
     {
      "area": "external",
-     "score": 0,
+     "score": -1,
      "trend": "worsening",
-     "note": "Déficit comercial de octubre de 120,3 mil M$ frente a 119,4 esperados; ligeramente peor, con importaciones al alza."
+     "note": "El déficit comercial de octubre fue de 120,3 mil M, algo mayor que el esperado de 119,3 mil M. Las exportaciones y las importaciones subieron."
     }
    ],
    "inflation_target": {
     "position": "above",
     "measure": "headline",
-    "note": "El IPC general esperado el 10 dic es 3,7% interanual y el subyacente 2,9%, ambos por encima del 2%. El dato publicado aún no está disponible."
+    "note": "El consenso de IPC anual es 3,7% y el subyacente anual 2,9%, ambos sobre el 2%. Son previsiones del IPC de mañana, no datos publicados."
    },
    "surprises": [
     {
@@ -130,6 +146,12 @@
      "surprise_index": null
     },
     {
+     "area": "housing",
+     "direction": "negative",
+     "count": 2,
+     "surprise_index": null
+    },
+    {
      "area": "external",
      "direction": "negative",
      "count": 1,
@@ -140,83 +162,94 @@
     "bank": "Fed",
     "stance": 1,
     "stance_change": "unchanged",
-    "guidance": "La agenda apunta a una subida de 25 pb mañana, de 3,875% hacia 4,125%, con proyecciones y rueda de prensa. El empleo flojo da margen para un tono menos duro, pero la inflación sigue alta.",
+    "guidance": "Hoy se espera una subida de 25 pb (a 4,00-4,25%), ya descontada del todo, con posible disenso de Waller a favor de 50 pb. El foco está en los dots y la rueda de prensa; el mercado descuenta tres subidas hasta fin de 2027, más que los dots de la Fed.",
     "next_meeting": {
      "date": "2026-12-09",
      "options": [
       {
        "option": "hike_25",
-       "p_agent": 0.9,
-       "p_market": null
-      },
-      {
-       "option": "hold",
-       "p_agent": 0.05,
+       "p_agent": 0.93,
        "p_market": null
       },
       {
        "option": "hike_50",
        "p_agent": 0.05,
        "p_market": null
+      },
+      {
+       "option": "hold",
+       "p_agent": 0.02,
+       "p_market": null
       }
      ]
     },
-    "members": [],
+    "members": [
+     {
+      "member": "John C. Williams (NY Fed)",
+      "bias": "centre",
+      "last_comment": "Ve una economía resiliente con crecimiento al alza, mercado laboral equilibrado (poco despido, poca contratación) y debilidad en vivienda y estructuras no ligadas a IA.",
+      "comment_date": "2026-12-03",
+      "is_new": false,
+      "source_id": "s5"
+     },
+     {
+      "member": "Christopher Waller",
+      "bias": "hawk",
+      "last_comment": "Según las previas, podría disentir hoy a favor de una subida de 50 pb. Habla el 11 de diciembre.",
+      "comment_date": "2026-12-09",
+      "is_new": true,
+      "source_id": "s20"
+     }
+    ],
     "market_gauge": {
      "bank": "Fed",
      "policy_rate": 3.875,
      "yield_2y": 4.79,
      "gap_bp": 91.5,
-     "observed_on": "2026-12-04",
+     "observed_on": "2026-12-07",
      "source": "docs/data/fundamentals/tipos.json"
     }
    },
    "narrative": {
-    "theme": "Dólar cerca de máximos de 21 meses por el diferencial de tipos y la subida de la Fed, con el empleo débil como contrapeso antes del FOMC.",
+    "theme": "El dólar está cerca de máximos de 21 meses por el diferencial de tipos y las subidas de la Fed. Hoy hay riesgo de «vender el hecho» si los dots quedan por debajo de lo que descuenta el mercado.",
     "effect": "neutral",
     "wear": "mature",
     "risks": [
-     "Tono menos duro tras el NFP negativo",
-     "Subida de 50 pb o mensaje muy halcón",
+     "Dots por debajo del mercado y venta del hecho",
+     "Disenso de Waller o subida de 50 pb",
      "IPC del 10 dic distinto del consenso",
-     "Corrección bursátil con flujos de refugio"
+     "Intervención japonesa con USD/JPY cerca de 161",
+     "Debilidad del empleo y de la vivienda"
     ]
    },
    "outlook": [
     {
      "date": "2026-12-09",
      "kind": "meeting",
-     "name": "Decisión de tipos, proyecciones y comunicado del FOMC",
+     "name": "Decisión de la Fed, proyecciones y rueda de prensa",
      "event_id": null,
-     "expectation": "Se espera una subida de 25 pb hasta cerca de 4,125%; el mercado vigilará los puntos y el tono."
-    },
-    {
-     "date": "2026-12-09",
-     "kind": "speech",
-     "name": "Rueda de prensa del FOMC",
-     "event_id": null,
-     "expectation": "Clave para saber si el empleo débil suaviza el mensaje."
+     "expectation": "Subida de 25 pb a 4,00-4,25% descontada del todo. Los dots y el tono de Warsh son lo que moverá el mercado."
     },
     {
      "date": "2026-12-10",
      "kind": "data",
-     "name": "IPC de EE. UU.",
+     "name": "IPC de noviembre",
      "event_id": null,
-     "expectation": "General 3,7% interanual y −0,1% mensual; subyacente 2,9% interanual y 0,2% mensual."
+     "expectation": "IPC anual 3,7% y mensual −0,1%. Subyacente anual 2,9% y mensual 0,2%."
     },
     {
      "date": "2026-12-11",
      "kind": "speech",
-     "name": "Waller (Fed)",
+     "name": "Discurso de Waller",
      "event_id": null,
-     "expectation": "Discurso de impacto medio tras la reunión."
+     "expectation": "Posible explicación de su disenso a favor de 50 pb."
     }
    ]
   },
   "EUR": {
    "schema_version": "0.1",
-   "record_id": "currency_sheet:EUR:20261208T1941Z",
-   "as_of": "2026-12-08T19:41:00Z",
+   "record_id": "currency_sheet:EUR:20261209T1614Z",
+   "as_of": "2026-12-09T16:14:00Z",
    "model": "claude-sonnet-5-5",
    "prompt_version": "0.2",
    "sources": [
@@ -230,14 +263,6 @@
     },
     {
      "id": "s2",
-     "kind": "calendar",
-     "title": "Agenda Forex Factory de EUR",
-     "url": "https://www.forexfactory.com/calendar",
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "s3",
      "kind": "market_data",
      "title": "Bono a 2 años frente al tipo oficial (BCE)",
      "url": null,
@@ -245,7 +270,7 @@
      "snapshot": null
     },
     {
-     "id": "s4",
+     "id": "s3",
      "kind": "statement",
      "title": "BCE, prensa: Philip R. Lane: Interview with Le Monde",
      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
@@ -253,7 +278,7 @@
      "snapshot": null
     },
     {
-     "id": "s5",
+     "id": "s4",
      "kind": "speech",
      "title": "BIS, discursos: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
      "url": "https://www.bis.org/speeches/20261208-hearing-committee-economic-and-monetary-affairs-european-parliament",
@@ -263,56 +288,24 @@
     {
      "id": "s18",
      "kind": "news",
-     "title": "investingLive, bancos centrales: ECB’s Brunnermeier says inflation must return to 2% in a timely manner",
-     "url": "https://investinglive.com/central-banks/ecb-s-brunnermeier-says-inflation-must-return-to-2-in-a-timely-manner/",
-     "published_at": "2026-12-07T17:50:33Z",
+     "title": "investingLive, noticias: Germany's trade surplus takes a hit as exports stumble in October",
+     "url": "https://investinglive.com/news/germany-s-trade-surplus-takes-a-hit-as-exports-stumble-in-october/",
+     "published_at": "2026-12-09T07:02:24Z",
      "snapshot": null
     },
     {
-     "id": "s20",
-     "kind": "news",
-     "title": "investingLive, noticias: Eurozone Q3 GDP holds up but the ECB has little to cheer about going into 2027",
-     "url": "https://investinglive.com/news/eurozone-q3-gdp-holds-up-but-the-ecb-has-little-to-cheer-about-going-into-2027/",
-     "published_at": "2026-12-07T10:16:50Z",
-     "snapshot": null
-    },
-    {
-     "id": "s16",
+     "id": "s19",
      "kind": "news",
      "title": "investingLive, noticias: German industry struggles to turn the corner as output slumps in October",
      "url": "https://investinglive.com/news/german-industry-struggles-to-turn-the-corner-as-output-slumps-in-october/",
      "published_at": "2026-12-08T07:02:33Z",
      "snapshot": null
-    },
-    {
-     "id": "s22",
-     "kind": "news",
-     "title": "investingLive, noticias: German factory orders come crashing back down to earth in October",
-     "url": "https://investinglive.com/news/german-factory-orders-come-crashing-back-down-to-earth-in-october/",
-     "published_at": "2026-12-07T07:00:10Z",
-     "snapshot": null
-    },
-    {
-     "id": "s23",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: ECB hike probably necessary in December with inflation at 3.7%, says Moulin",
-     "url": "https://investinglive.com/central-banks/ecb-hike-probably-necessary-in-december-with-inflation-at-3-7-says-moulin/",
-     "published_at": "2026-12-06T22:14:52Z",
-     "snapshot": null
-    },
-    {
-     "id": "s21",
-     "kind": "news",
-     "title": "investingLive, noticias: What are the main events for today?",
-     "url": "https://investinglive.com/news/what-are-the-main-events-for-today-101/",
-     "published_at": "2026-12-07T07:34:12Z",
-     "snapshot": null
     }
    ],
    "record_type": "currency_sheet",
    "currency": "EUR",
-   "previous_record_id": "currency_sheet:EUR:20261207T2057Z",
-   "changes": "La subida de 25 pb del 17-dic sigue descontada y la postura halcona no cambia. Llegan más datos industriales flojos (producción alemana -2,8% frente a -0,2% esperado) y Lane confirma la intención de subir tras la inflación de noviembre (3,7%). La brecha del bono a 2 años baja a 50,4 pb desde 51,4.",
+   "previous_record_id": "currency_sheet:EUR:20261208T1941Z",
+   "changes": "La subida de 25 pb del 17-dic sigue descontada y la postura halcona no cambia. Se suman más datos alemanes flojos (exportaciones -2,1% y superávit comercial de 11.900 M€ frente a 16.400 M€ esperado). La brecha del bono a 2 años baja a 48,7 pb desde 50,4.",
    "scores": {
     "economy": -1,
     "surprises": -1,
@@ -324,31 +317,31 @@
      "area": "employment",
      "score": 0,
      "trend": "stable",
-     "note": "Paro 6,6% frente a 6,5% esperado, ligeramente peor. Empleo T3 plano (0,0% t/t), en línea. Paro en España mejor de lo esperado."
+     "note": "Paro eurozona 6,6% frente a 6,5% esperado; empleo trimestral plano (0,0%) en línea con lo esperado. Paro de Italia algo peor; el de España mejor que lo previsto."
     },
     {
      "area": "inflation",
      "score": 1,
      "trend": "stable",
-     "note": "IPC de noviembre en 3,7% desde 4,0%, mejor de lo esperado, pero aún muy por encima del objetivo. Mantiene al BCE en modo subida."
+     "note": "IPC de noviembre 3,7% (desde 4,0%), mejor de lo esperado según Lane, pero aún muy por encima del objetivo. Lagarde ve riesgos al alza."
     },
     {
      "area": "growth",
      "score": 0,
      "trend": "stable",
-     "note": "PIB T3 final +0,4% t/q y +1,3% interanual, sin cambios frente a la segunda estimación. Lane espera un crecimiento bajo pero estable."
+     "note": "PIB del 3T +0,4% trimestral; Lagarde ve 2026 por encima de lo proyectado en septiembre. Lane espera crecimiento bajo pero resistente. Francia débil."
     },
     {
      "area": "consumption",
      "score": -1,
      "trend": "worsening",
-     "note": "Ventas minoristas interanuales 0,1% frente a 0,4% esperado; mensual en línea. Italia flojea. Ahorro alto en Francia frena el consumo."
+     "note": "Ventas minoristas anuales 0,1% frente a 0,4% esperado; las de Italia, claramente por debajo (0,9% anual frente a 1,9%). La mensual de la eurozona coincide con lo esperado."
     },
     {
      "area": "industry",
      "score": -2,
      "trend": "worsening",
-     "note": "Producción alemana -2,8% m/m frente a -0,2% esperado y pedidos de fábrica -3,1% frente a +1,0%. Francia rebota +1,7% pero no compensa."
+     "note": "Producción alemana -2,8% mensual frente a -0,2% esperado y pedidos alemanes -3,1% frente a +1,0%. La producción francesa (+1,7%) sorprende al alza, pero no compensa."
     },
     {
      "area": "housing",
@@ -359,14 +352,14 @@
     {
      "area": "external",
      "score": -1,
-     "trend": "stable",
-     "note": "Balanza comercial francesa de -7,7 mil millones, peor que los -6,9 esperados. Los aranceles y la geopolítica siguen pesando."
+     "trend": "worsening",
+     "note": "Exportaciones alemanas -2,1% mensual frente a -0,1% esperado; superávit alemán 11.900 M€ frente a 16.400 M€ esperado. Déficit comercial francés mayor de lo previsto."
     }
    ],
    "inflation_target": {
     "position": "above",
     "measure": "headline",
-    "note": "IPC general de noviembre en 3,7% (4,0% en octubre); subyacente 2,6% en octubre. Ambos por encima del 2%."
+    "note": "IPC general 3,7% en noviembre (4,0% en octubre) y subyacente 2,6% en octubre, ambos por encima del 2%."
    },
    "surprises": [
     {
@@ -376,15 +369,21 @@
      "surprise_index": null
     },
     {
+     "area": "external",
+     "direction": "negative",
+     "count": 3,
+     "surprise_index": null
+    },
+    {
      "area": "consumption",
      "direction": "negative",
-     "count": 2,
+     "count": 3,
      "surprise_index": null
     },
     {
      "area": "employment",
-     "direction": "negative",
-     "count": 1,
+     "direction": "neutral",
+     "count": 2,
      "surprise_index": null
     }
    ],
@@ -392,18 +391,18 @@
     "bank": "BCE",
     "stance": 1,
     "stance_change": "unchanged",
-    "guidance": "El BCE se prepara para subir 25 pb el 17-dic y el mercado lo da por hecho. Lane señala que el IPC de noviembre fue mejor de lo esperado. Lagarde ve riesgos al alza para la inflación y a la baja para el crecimiento. Sigue el debate sobre más subidas en 2027.",
+    "guidance": "El BCE se prepara para subir 25 pb el 17-dic, del 2,50% al 2,75%, y el mercado lo da por hecho. Lane admite que el IPC de noviembre fue mejor de lo esperado. Lagarde ve riesgos al alza para la inflación y a la baja para el crecimiento, y costes de financiación que pesarán.",
     "next_meeting": {
      "date": "2026-12-17",
      "options": [
       {
        "option": "hike_25",
-       "p_agent": 0.93,
+       "p_agent": 0.92,
        "p_market": null
       },
       {
        "option": "hold",
-       "p_agent": 0.07,
+       "p_agent": 0.08,
        "p_market": null
       }
      ]
@@ -412,77 +411,54 @@
      {
       "member": "Philip R. Lane",
       "bias": "hawk",
-      "last_comment": "Admite que la inflación de noviembre salió mejor de lo esperado tras haber apuntado a subir en diciembre. Ve crecimiento bajo pero resistente y rechaza intervenir por el diferencial francés si no hay desorden.",
+      "last_comment": "Había señalado que quería subir en diciembre salvo sorpresas en los datos. Reconoce que la inflación de noviembre salió mejor de lo esperado. Descarta intervenir por el diferencial francés si no hay desorden.",
       "comment_date": "2026-12-08",
-      "is_new": true,
-      "source_id": "s4"
+      "is_new": false,
+      "source_id": "s3"
      },
      {
       "member": "Christine Lagarde",
       "bias": "centre",
-      "last_comment": "Ve crecimiento por encima de lo proyectado en septiembre, con riesgos al alza para la inflación y a la baja para el crecimiento. Los mayores costes de financiación pesarán.",
+      "last_comment": "Ve crecimiento por encima de lo proyectado en septiembre. Mantiene riesgos al alza para la inflación y a la baja para el crecimiento. Los mayores costes de financiación pesarán.",
       "comment_date": "2026-12-08",
       "is_new": false,
-      "source_id": "s5"
-     },
-     {
-      "member": "Moulin",
-      "bias": "hawk",
-      "last_comment": "Ve probablemente necesaria una subida en diciembre con la inflación en el 3,7%.",
-      "comment_date": "2026-12-06",
-      "is_new": false,
-      "source_id": "s23"
-     },
-     {
-      "member": "Markus Brunnermeier (candidato a director ejecutivo)",
-      "bias": "hawk",
-      "last_comment": "Pide devolver la inflación al 2% a tiempo y lograr una inflación sin preocupaciones.",
-      "comment_date": "2026-12-07",
-      "is_new": false,
-      "source_id": "s18"
+      "source_id": "s4"
      }
     ],
     "market_gauge": {
      "bank": "BCE",
      "policy_rate": 2.5,
-     "yield_2y": 3.0037,
-     "gap_bp": 50.4,
-     "observed_on": "2026-12-07",
+     "yield_2y": 2.9866,
+     "gap_bp": 48.7,
+     "observed_on": "2026-12-08",
      "source": "docs/data/fundamentals/tipos.json"
     }
    },
    "narrative": {
-    "theme": "Ciclo de subidas del BCE: la de diciembre está descontada y el debate pasa a 2027. Con el tipo oficial en 2,5% y el bono a 2 años en 3,00%, el mercado descuenta más subidas. Los datos industriales flojos contrastan con el tono halcón.",
+    "theme": "Ciclo de subidas del BCE: la de diciembre está descontada. Con el tipo oficial en 2,5% y el bono a 2 años en 2,99%, el mercado descuenta más subidas. Los datos industriales y comerciales flojos contrastan con el tono halcón.",
     "effect": "supports",
     "wear": "mature",
     "risks": [
-     "La industria y el consumo flojos pueden enfriar las apuestas de más subidas en 2027.",
+     "La industria y el comercio exterior débiles pueden enfriar las apuestas de más subidas en 2027.",
      "La subida de diciembre ya está en precio, con poco margen de sorpresa al alza.",
-     "Una caída del petróleo favorecería un ciclo corto y limitaría el euro.",
+     "La inflación a la baja (3,7%) limita la necesidad de un ciclo largo.",
      "El diferencial francés y la incertidumbre política pueden generar tensión."
     ]
    },
    "outlook": [
     {
-     "date": "2026-12-09",
-     "kind": "speech",
-     "name": "Discurso de la presidenta del BCE, Lagarde",
-     "event_id": null,
-     "expectation": "Probable repetición del mensaje: riesgos al alza para la inflación y a la baja para el crecimiento. Sin consenso."
-    },
-    {
      "date": "2026-12-17",
      "kind": "meeting",
-     "name": "Reunión del BCE",
+     "name": "Reunión de política monetaria del BCE",
      "event_id": null,
-     "expectation": "Subida de 25 pb totalmente descontada, de 2,50% a 2,75%. Atención a las nuevas proyecciones y a la guía para 2027."
+     "expectation": "Subida de 25 pb al 2,75%, ampliamente descontada. Importa la guidance sobre 2027 y las nuevas proyecciones."
     }
    ]
   },
   "GBP": {
    "schema_version": "0.1",
-   "record_id": "currency_sheet:GBP:20261208T1941Z",
-   "as_of": "2026-12-08T19:41:00Z",
+   "record_id": "currency_sheet:GBP:20261209T1614Z",
+   "as_of": "2026-12-09T16:14:00Z",
    "model": "claude-sonnet-5-5",
    "prompt_version": "0.2",
    "sources": [
@@ -511,7 +487,7 @@
      "snapshot": null
     },
     {
-     "id": "s4",
+     "id": "s5",
      "kind": "speech",
      "title": "BIS, discursos: Sparks catching and damp squibs - where could we be really wrong?",
      "url": "https://www.bis.org/speeches/20261208-sparks-catching-and-damp-squibs-where-could-we-be-really-wrong",
@@ -521,40 +497,24 @@
     {
      "id": "s15",
      "kind": "news",
-     "title": "investingLive, noticias: UK card spending rises 2.6% in November but trails 3.6% inflation as shoppers retreat",
-     "url": "https://investinglive.com/news/uk-card-spending-rises-2-6-in-november-but-trails-3-6-inflation-as-shoppers-retreat/",
-     "published_at": "2026-12-08T00:07:45Z",
+     "title": "Investing.com, forex: Nomura raises Bank of England rate hike forecast to three",
+     "url": "https://www.investing.com/news/forex-news/nomura-raises-bank-of-england-rate-hike-forecast-to-three-93CH-5074505",
+     "published_at": "2026-12-08T19:50:45Z",
      "snapshot": null
     },
     {
      "id": "s16",
      "kind": "news",
-     "title": "investingLive, noticias: UK house prices snap four-month losing streak in November but outlook remains subdued",
-     "url": "https://investinglive.com/news/uk-house-prices-snap-four-month-losing-streak-in-november-but-outlook-remains-subdued/",
-     "published_at": "2026-12-07T06:59:51Z",
-     "snapshot": null
-    },
-    {
-     "id": "s18",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: Markets price a December BoE hike, economists don't: can Bailey settle it?",
-     "url": "https://investinglive.com/central-banks/markets-price-a-december-boe-hike-economists-don-t-can-bailey-settle-it/",
-     "published_at": "2026-12-07T02:36:35Z",
-     "snapshot": null
-    },
-    {
-     "id": "s19",
-     "kind": "news",
-     "title": "investingLive, noticias: UK Christmas spending seen flat at £22.7bn as hiring weakens for a second month",
-     "url": "https://investinglive.com/news/uk-christmas-spending-seen-flat-at-22-7bn-as-hiring-weakens-for-a-second-month/",
-     "published_at": "2026-12-07T00:45:51Z",
+     "title": "investingLive, noticias: UK card spending rises 2.6% in November but trails 3.6% inflation as shoppers retreat",
+     "url": "https://investinglive.com/news/uk-card-spending-rises-2-6-in-november-but-trails-3-6-inflation-as-shoppers-retreat/",
+     "published_at": "2026-12-08T00:07:45Z",
      "snapshot": null
     }
    ],
    "record_type": "currency_sheet",
    "currency": "GBP",
-   "previous_record_id": "currency_sheet:GBP:20261207T2057Z",
-   "changes": "La brecha del 2 años baja a 66 pb (antes 69,3) pero sigue descontando subidas del BoE. Entran datos de consumo débiles (ventas BRC +0,2% frente a +1,3% esperado y gasto con tarjeta por debajo de la inflación). Los textos del BoE siguen sin guidance monetaria nueva.",
+   "previous_record_id": "currency_sheet:GBP:20261208T1941Z",
+   "changes": "La brecha del 2 años sube a 66,7 pb (antes 66,0) y sigue descontando subidas del BoE. Entran expectativas de inflación DMP más altas (3,7%) y el titular de Nomura, que espera tres subidas. Los textos del BoE no aportan guidance monetaria nueva.",
    "scores": {
     "economy": -1,
     "surprises": -1,
@@ -564,51 +524,51 @@
    "economy": [
     {
      "area": "employment",
-     "score": -1,
-     "trend": "worsening",
-     "note": "La contratación se debilita por segundo mes y el crecimiento salarial es más lento (s19)."
+     "score": 0,
+     "trend": "stable",
+     "note": "sin datos recientes"
     },
     {
      "area": "inflation",
      "score": 1,
      "trend": "worsening",
-     "note": "Expectativas DMP a 1 año en 3,7% frente a 3,5% esperado; la inflación ronda el 3,6% (s15)."
+     "note": "Expectativas DMP a 1 año 3,7% frente a 3,5% esperado; inflación citada en 3,6% por la prensa. Presiona al BoE a endurecer."
     },
     {
      "area": "growth",
      "score": 0,
      "trend": "stable",
-     "note": "Sin datos recientes. El PIB m/m sale el 11-dic, con consenso 0,1% y anterior 0,2%."
+     "note": "sin datos recientes; PIB m/m el 11-dic, consenso 0,1% (anterior 0,2%)."
     },
     {
      "area": "consumption",
      "score": -1,
      "trend": "worsening",
-     "note": "Ventas BRC +0,2% a/a frente a +1,3% esperado. El gasto con tarjeta sube 2,6%, por debajo de la inflación (s15)."
+     "note": "Ventas BRC +0,2% a/a frente a +1,3% esperado; gasto con tarjeta +2,6%, por debajo de la inflación."
     },
     {
      "area": "industry",
      "score": 0,
      "trend": "stable",
-     "note": "Sin datos recientes."
+     "note": "sin datos recientes"
     },
     {
      "area": "housing",
      "score": 0,
      "trend": "improving",
-     "note": "Lloyds a/a -0,7% frente a -1,5% esperado y m/m +0,2% en línea. Primer avance mensual desde junio, con perspectiva floja (s16)."
+     "note": "Lloyds a/a −0,7% frente a −1,5% esperado; m/m 0,2% en línea. Sigue negativo, mejora marginal."
     },
     {
      "area": "external",
      "score": 0,
      "trend": "stable",
-     "note": "Sin datos recientes."
+     "note": "sin datos recientes"
     }
    ],
    "inflation_target": {
     "position": "above",
     "measure": "headline",
-    "note": "Las noticias citan una inflación de 3,6%, por encima del objetivo del 2%. Es un dato de prensa, sin publicación oficial en las fuentes."
+    "note": "Inflación citada en 3,6% por la prensa (s16), por encima del objetivo del 2%. Sin dato oficial en las fuentes."
    },
    "surprises": [
     {
@@ -618,13 +578,13 @@
      "surprise_index": null
     },
     {
-     "area": "housing",
+     "area": "inflation",
      "direction": "positive",
      "count": 1,
      "surprise_index": null
     },
     {
-     "area": "inflation",
+     "area": "housing",
      "direction": "positive",
      "count": 1,
      "surprise_index": null
@@ -634,34 +594,34 @@
     "bank": "BoE",
     "stance": 0,
     "stance_change": "unchanged",
-    "guidance": "Sin guidance monetaria nueva. El discurso de Breeden trata de escenarios alternativos y no da señales de política. El mercado descuenta una subida en diciembre y la mayoría de economistas espera mantener.",
+    "guidance": "Sin guidance monetaria nueva: los textos recientes tratan de resiliencia, tokenización y escenarios alternativos. El mercado descuenta subidas (2 años +66,7 pb sobre el 4,0%) y Nomura espera tres subidas.",
     "next_meeting": null,
     "members": [
      {
       "member": "Sarah Breeden",
       "bias": "centre",
-      "last_comment": "Defiende apoyarse menos en el escenario central y usar escenarios alternativos para pensar la respuesta de política. No da señal sobre tipos.",
+      "last_comment": "Defiende apoyarse menos en el escenario central y usar escenarios alternativos para pensar la política. No da señal sobre tipos.",
       "comment_date": "2026-12-08",
-      "is_new": true,
-      "source_id": "s4"
+      "is_new": false,
+      "source_id": "s5"
      }
     ],
     "market_gauge": {
      "bank": "BoE",
      "policy_rate": 4.0,
-     "yield_2y": 4.6596,
-     "gap_bp": 66.0,
-     "observed_on": "2026-12-07",
+     "yield_2y": 4.6674,
+     "gap_bp": 66.7,
+     "observed_on": "2026-12-08",
      "source": "docs/data/fundamentals/tipos.json"
     }
    },
    "narrative": {
-    "theme": "El mercado descuenta una subida del BoE en diciembre (2 años +66 pb sobre el tipo oficial) que los economistas no esperan. El consumo y el empleo débiles pueden suavizar al BoE.",
+    "theme": "El mercado descuenta subidas del BoE (2 años +66,7 pb sobre el tipo oficial) mientras el consumo flojea y la inflación sigue alta. Tensión entre ambos factores.",
     "effect": "neutral",
     "wear": "fresh",
     "risks": [
-     "Bailey, Breeden o Ramsden suenan tranquilos ante esperar y reducen el precio de la subida de diciembre",
-     "Consumo y empleo débiles refuerzan un BoE más suave",
+     "Bailey, Breeden o Ramsden suenan tranquilos y reducen el precio de subidas",
+     "Consumo débil refuerza un BoE más suave",
      "PIB flojo el 11-dic"
     ]
    },
@@ -671,14 +631,14 @@
      "kind": "data",
      "name": "GDP m/m",
      "event_id": null,
-     "expectation": "Consenso 0,1% frente a 0,2% anterior. Un dato flojo reforzaría la visión de un BoE más suave."
+     "expectation": "Consenso 0,1% (anterior 0,2%). Un dato flojo reforzaría la tesis de BoE más suave."
     }
    ]
   },
   "JPY": {
    "schema_version": "0.1",
-   "record_id": "currency_sheet:JPY:20261208T1941Z",
-   "as_of": "2026-12-08T19:41:00Z",
+   "record_id": "currency_sheet:JPY:20261209T1614Z",
+   "as_of": "2026-12-09T16:14:00Z",
    "model": "claude-sonnet-5-5",
    "prompt_version": "0.2",
    "sources": [
@@ -701,40 +661,48 @@
     {
      "id": "s15",
      "kind": "news",
+     "title": "investingLive, bancos centrales: Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
+     "url": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/",
+     "published_at": "2026-12-09T03:06:22Z",
+     "snapshot": null
+    },
+    {
+     "id": "s16",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Japan steps up yen warnings with USD/JPY near 161, inside the 2024 intervention zone",
+     "url": "https://investinglive.com/central-banks/japan-steps-up-yen-warnings-with-usd-jpy-near-161-inside-the-2024-intervention-zone/",
+     "published_at": "2026-12-09T01:42:00Z",
+     "snapshot": null
+    },
+    {
+     "id": "s17",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Japan factory mood slips from 5-year high in Reuters Tankan, a warning for the BOJ survey",
+     "url": "https://investinglive.com/central-banks/japan-factory-mood-slips-from-5-year-high-in-reuters-tankan-a-warning-for-the-boj-survey/",
+     "published_at": "2026-12-08T23:14:04Z",
+     "snapshot": null
+    },
+    {
+     "id": "s18",
+     "kind": "news",
      "title": "investingLive, noticias: Japan Q3 GDP revised to -0.8% annualised as exports drag, but BOJ hike stays on track",
      "url": "https://investinglive.com/news/japan-q3-gdp-revised-to-0-8-annualised-as-exports-drag-but-boj-hike-stays-on-track/",
      "published_at": "2026-12-08T00:30:21Z",
      "snapshot": null
     },
     {
-     "id": "s16",
+     "id": "s19",
      "kind": "news",
      "title": "investingLive, noticias: Japan real wage growth slows to 9-month low of 0.9% as inflation picks up before BOJ",
      "url": "https://investinglive.com/news/japan-real-wage-growth-slows-to-9-month-low-of-0-9-as-inflation-picks-up-before-boj/",
      "published_at": "2026-12-07T23:55:11Z",
      "snapshot": null
-    },
-    {
-     "id": "s20",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: Daiwa: BOJ hike to 1.75% could come as soon as March, and markets are not ready",
-     "url": "https://investinglive.com/central-banks/daiwa-boj-hike-to-1-75-could-come-as-soon-as-march-and-markets-are-not-ready/",
-     "published_at": "2026-12-07T04:13:29Z",
-     "snapshot": null
-    },
-    {
-     "id": "s21",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: BOJ tells Tokyo it will lift rates to 1.5% next week, with 2% in sight by June",
-     "url": "https://investinglive.com/central-banks/boj-tells-tokyo-it-will-lift-rates-to-1-5-next-week-with-2-in-sight-by-june/",
-     "published_at": "2026-12-06T22:02:51Z",
-     "snapshot": null
     }
    ],
    "record_type": "currency_sheet",
    "currency": "JPY",
-   "previous_record_id": "currency_sheet:JPY:20261207T2057Z",
-   "changes": "Sin cambios de fondo desde la ficha anterior: sigue descontada la subida del BoJ al 1,5% la semana próxima. Llegan datos locales flojos (PIB del 3T revisado a −0,8% anualizado, salarios reales +0,9%, el menor en nueve meses). La confianza del consumidor quedó algo por debajo de lo esperado. La brecha del bono a 2 años sube ligeramente a 60,8 pb.",
+   "previous_record_id": "currency_sheet:JPY:20261208T1941Z",
+   "changes": "Sin cambios de fondo: sigue descontada la subida del BoJ al 1,5% la próxima semana. Japón endurece las advertencias sobre el yen con USD/JPY cerca de 161, dentro de la zona de intervención de 2024. El Reuters Tankan se debilita desde máximos de cinco años y la brecha del bono a 2 años baja a 58,7 pb.",
    "scores": {
     "economy": -1,
     "surprises": -1,
@@ -745,50 +713,50 @@
     {
      "area": "employment",
      "score": 0,
-     "trend": "worsening",
-     "note": "Salarios reales +0,9%, mínimo de nueve meses, aunque el salario base se mantiene firme (s16)."
+     "trend": "stable",
+     "note": "Sin datos recientes de empleo."
     },
     {
      "area": "inflation",
      "score": 1,
      "trend": "improving",
-     "note": "La prensa habla de inflación al alza antes de la reunión del BoJ; no hay cifra en las fuentes (s16)."
+     "note": "La prensa habla de inflación al alza antes de la reunión del BoJ. No hay cifra en las fuentes."
     },
     {
      "area": "growth",
      "score": -1,
      "trend": "worsening",
-     "note": "PIB del 3T revisado a la baja a −0,8% anualizado por el lastre de las exportaciones (s15)."
+     "note": "PIB del 3T revisado a −0,8% anualizado por el lastre de las exportaciones."
     },
     {
      "area": "consumption",
      "score": 0,
      "trend": "stable",
-     "note": "Confianza del consumidor 34,5 frente a 34,7 esperado y 35,0 anterior; la prensa menciona una sorpresa positiva en gasto (s1, s16)."
+     "note": "Los salarios reales suben un 0,9%, el menor ritmo en nueve meses. El gasto sorprendió al alza y la confianza del consumidor quedó algo por debajo de lo esperado."
     },
     {
      "area": "industry",
-     "score": 0,
-     "trend": "stable",
-     "note": "sin datos recientes"
+     "score": -1,
+     "trend": "worsening",
+     "note": "El ánimo industrial del Reuters Tankan se aleja de máximos de cinco años y se espera que siga cayendo hasta marzo."
     },
     {
      "area": "housing",
      "score": 0,
      "trend": "stable",
-     "note": "sin datos recientes"
+     "note": "Sin datos recientes."
     },
     {
      "area": "external",
      "score": -1,
      "trend": "worsening",
-     "note": "Las exportaciones restan al PIB del 3T (s15)."
+     "note": "Las exportaciones lastran el PIB del 3T."
     }
    ],
    "inflation_target": {
     "position": "no_data",
     "measure": "other",
-    "note": "Las fuentes no dan ninguna cifra de inflación, solo que 'repunta'."
+    "note": "Las fuentes no dan una cifra de inflación."
    },
    "surprises": [
     {
@@ -802,43 +770,50 @@
     "bank": "BoJ",
     "stance": 1,
     "stance_change": "unchanged",
-    "guidance": "Según la prensa, el BoJ subirá al 1,5% la semana próxima y ve el 2% en junio. Daiwa ve otra subida al 1,75% ya en marzo. Otra información habla de reticencia a seguir en enero. No hay comunicado oficial de política en las fuentes.",
+    "guidance": "Según la prensa, el BoJ subirá al 1,5% la semana próxima. Hay reticencia a seguir en enero, y el Reuters Tankan sugiere cautela ante una tercera subida este año. Las publicaciones del BoJ de estos días son técnicas y no traen guidance de política.",
     "next_meeting": null,
     "members": [],
     "market_gauge": {
      "bank": "BoJ",
      "policy_rate": 1.25,
-     "yield_2y": 1.858,
-     "gap_bp": 60.8,
-     "observed_on": "2026-12-07",
+     "yield_2y": 1.837,
+     "gap_bp": 58.7,
+     "observed_on": "2026-12-08",
      "source": "docs/data/fundamentals/tipos.json"
     }
    },
    "narrative": {
-    "theme": "La subida del BoJ al 1,5% ya está descontada. El yen depende de la guidance para 2027 y de la Fed: con la brecha de tipos con EEUU amplia y USD/JPY cerca de 159, sigue débil.",
+    "theme": "La subida del BoJ al 1,5% ya está descontada. El yen sigue débil por la brecha de tipos con EEUU y USD/JPY cerca de 161. Las advertencias de intervención y una Fed que podría decepcionar a los alcistas del dólar son el contrapeso.",
     "effect": "hurts",
     "wear": "mature",
     "risks": [
-     "Guidance del BoJ para 2027 tras la subida de diciembre",
-     "Subida en marzo al 1,75% que el mercado no descuenta",
-     "Un parón del BoJ tras el 1,5%",
-     "Una Fed más halcón esta semana"
+     "Intervención en el yen en la zona de 161",
+     "Fed con puntos menos halcones de lo descontado",
+     "Guidance del BoJ para 2027 tras la subida",
+     "Parón del BoJ en enero"
     ]
    },
    "outlook": [
     {
-     "date": "2026-12-15",
+     "date": "2026-12-09",
      "kind": "meeting",
-     "name": "Reunión del BoJ (semana próxima, fecha exacta no confirmada)",
+     "name": "Reunión de la Fed",
      "event_id": null,
-     "expectation": "Subida de 25 pb al 1,5% casi descontada. Lo clave es la guidance sobre 2027 y el camino hacia el 2%."
+     "expectation": "Se espera una subida de 25 pb. El gráfico de puntos podría decepcionar a los alcistas del dólar, lo que favorecería al yen."
+    },
+    {
+     "date": "2026-12-16",
+     "kind": "meeting",
+     "name": "Reunión del BoJ (fecha según la prensa: «la próxima semana»)",
+     "event_id": null,
+     "expectation": "Se espera una subida al 1,5%, ya descontada. La atención se centra en la guidance posterior."
     }
    ]
   },
   "CHF": {
    "schema_version": "0.1",
-   "record_id": "currency_sheet:CHF:20261208T1941Z",
-   "as_of": "2026-12-08T19:41:00Z",
+   "record_id": "currency_sheet:CHF:20261209T1614Z",
+   "as_of": "2026-12-09T16:14:00Z",
    "model": "claude-sonnet-5-5",
    "prompt_version": "0.2",
    "sources": [
@@ -877,8 +852,8 @@
    ],
    "record_type": "currency_sheet",
    "currency": "CHF",
-   "previous_record_id": "currency_sheet:CHF:20261207T2057Z",
-   "changes": "Sin cambios relevantes desde la ficha anterior: no hay datos nuevos ni guidance del SNB. La reunión del 10 de diciembre sigue con consenso de mantener el tipo en 0,00%. El bono a 2 años sigue 45 pb por encima del tipo oficial.",
+   "previous_record_id": "currency_sheet:CHF:20261208T1941Z",
+   "changes": "Sin cambios de fondo desde la ficha anterior: no hay guidance nueva del SNB y las fuentes del banco siguen siendo solo publicaciones estadísticas. Ya constan los datos de inflación (1,4%, +0,1 sobre lo esperado) y paro (3,1%, +0,1 peor). Mañana, 10 de diciembre, hay reunión con consenso de mantener el tipo en 0,00%.",
    "scores": {
     "economy": 0,
     "surprises": 0,
@@ -890,13 +865,13 @@
      "area": "employment",
      "score": -1,
      "trend": "worsening",
-     "note": "Paro de noviembre en 3,1% frente a 3,0% esperado y anterior. Es una décima peor de lo previsto."
+     "note": "Paro en 3,1% frente a 3,0% esperado y anterior; sorpresa ligeramente negativa."
     },
     {
      "area": "inflation",
      "score": 0,
      "trend": "stable",
-     "note": "IPC interanual en 1,4% frente a 1,3% esperado y 1,5% anterior. Es una sorpresa mínima y la inflación sigue baja."
+     "note": "IPC 1,4% interanual, una décima sobre el 1,3% esperado pero por debajo del 1,5% anterior. Dentro del rango de estabilidad de precios."
     },
     {
      "area": "growth",
@@ -932,7 +907,7 @@
    "inflation_target": {
     "position": "within",
     "measure": "headline",
-    "note": "El IPC interanual de 1,4% está dentro del rango de estabilidad de precios del SNB (0-2%). Ese rango no figura en las fuentes, así que es conocimiento general."
+    "note": "IPC general 1,4% interanual, dentro del rango de estabilidad de precios del SNB (0–2%), según mi lectura del objetivo."
    },
    "surprises": [
     {
@@ -952,7 +927,7 @@
     "bank": "SNB",
     "stance": 0,
     "stance_change": "unchanged",
-    "guidance": "Las fuentes del SNB son solo publicaciones estadísticas y notas técnicas, sin guidance nueva. El tipo está en 0% y se espera que siga igual el 10 de diciembre. El bono a 2 años está 45 pb por encima del tipo oficial, es decir, el mercado descuenta subidas. Con inflación baja, el SNB difícilmente lo confirmará.",
+    "guidance": "Las fuentes del SNB son solo publicaciones estadísticas y notas técnicas, sin guidance nueva. El tipo está en 0,00% y se espera que siga igual mañana. El bono a 2 años está 45 pb por encima del tipo oficial: el mercado descuenta subidas, algo que con inflación en 1,4% el SNB difícilmente confirmará.",
     "next_meeting": {
      "date": "2026-12-10",
      "options": [
@@ -984,7 +959,7 @@
     }
    },
    "narrative": {
-    "theme": "Atención a la reunión del SNB del 10 de diciembre. El mercado descuenta subidas (brecha +45 pb) con tipo en 0% e inflación baja.",
+    "theme": "Reunión del SNB del 10 de diciembre. El mercado descuenta subidas (brecha +45 pb) con el tipo en 0% e inflación baja; riesgo de decepción si el SNB no da sesgo alcista.",
     "effect": "neutral",
     "wear": "mature",
     "risks": [
@@ -999,21 +974,21 @@
      "kind": "meeting",
      "name": "SNB Policy Rate y Monetary Policy Assessment",
      "event_id": null,
-     "expectation": "Consenso de mantener el tipo en 0,00%."
+     "expectation": "Consenso: mantener en 0,00%."
     },
     {
      "date": "2026-12-10",
      "kind": "speech",
      "name": "Rueda de prensa del SNB",
      "event_id": null,
-     "expectation": "Hay que vigilar si hay sesgo alcista, dado que el mercado descuenta subidas."
+     "expectation": "Atención a si hay sesgo alcista o a menciones de intervención en divisas; el mercado descuenta subidas."
     }
    ]
   },
   "CAD": {
    "schema_version": "0.1",
-   "record_id": "currency_sheet:CAD:20261208T1941Z",
-   "as_of": "2026-12-08T19:41:00Z",
+   "record_id": "currency_sheet:CAD:20261209T1614Z",
+   "as_of": "2026-12-09T16:14:00Z",
    "model": "claude-sonnet-5-5",
    "prompt_version": "0.2",
    "sources": [
@@ -1027,18 +1002,18 @@
     },
     {
      "id": "s2",
-     "kind": "calendar",
-     "title": "Agenda Forex Factory de CAD",
-     "url": "https://www.forexfactory.com/calendar",
+     "kind": "market_data",
+     "title": "Bono a 2 años frente al tipo oficial (BoC)",
+     "url": null,
      "published_at": null,
      "snapshot": null
     },
     {
      "id": "s3",
-     "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial (BoC)",
-     "url": null,
-     "published_at": null,
+     "kind": "statement",
+     "title": "BoC, comunicados: Bank of Canada raises the policy rate by 25 basis points to 2¾%",
+     "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/",
+     "published_at": "2026-12-09T09:47:11Z",
      "snapshot": null
     },
     {
@@ -1058,34 +1033,26 @@
      "snapshot": null
     },
     {
-     "id": "s7",
+     "id": "s8",
      "kind": "news",
-     "title": "Investing.com, forex: Canadian dollar steadies as oil weighs, traders await central bank rate decisions",
-     "url": "https://www.investing.com/news/forex-news/canadian-dollar-steadies-as-oil-weighs-traders-await-central-bank-rate-decisions-5073860",
-     "published_at": "2026-12-08T14:04:08Z",
+     "title": "investingLive, bancos centrales: Bank of Canada hike rates by 25 basis points, as expected",
+     "url": "https://investinglive.com/central-banks/bank-of-canada-hike-rates-by-25-basis-points-as-expected/",
+     "published_at": "2026-12-09T14:45:03Z",
      "snapshot": null
     },
     {
-     "id": "s8",
+     "id": "s12",
      "kind": "news",
      "title": "investingLive, noticias: Canada Trade Balance ($C) for October +4.55B vs +4.95B estimate",
      "url": "https://investinglive.com/news/canada-trade-balance-c-for-october-4-55b-vs-4-95b-estimate/",
      "published_at": "2026-12-08T13:30:29Z",
      "snapshot": null
-    },
-    {
-     "id": "s10",
-     "kind": "news",
-     "title": "investingLive, noticias: investingLive Americas market news wrap: Non-farm payrolls miss estimates",
-     "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-non-farm-payrolls-miss-estimates/",
-     "published_at": "2026-12-04T20:56:35Z",
-     "snapshot": null
     }
    ],
    "record_type": "currency_sheet",
    "currency": "CAD",
-   "previous_record_id": "currency_sheet:CAD:20261207T2057Z",
-   "changes": "Sin datos nuevos relevantes desde la ficha anterior: el empleo de noviembre sigue siendo la sorpresa positiva y el Ivey PMI la negativa. Llegó la balanza comercial de octubre, algo peor de lo esperado (4,55B vs 4,95B). La brecha del bono a 2 años sube a 89 pb y la subida del BoC de mañana (2,75%) es el consenso.",
+   "previous_record_id": "currency_sheet:CAD:20261208T1941Z",
+   "changes": "El BoC subió 25 pb a 2,75% el 9-dic, como esperaba el consenso. Destaca una economía resiliente, menos holgura tras revisar el PIB al alza y presiones de costes, y no se compromete a más subidas: dependerá de los datos. El CAD sufre frente a un USD fuerte.",
    "scores": {
     "economy": 1,
     "surprises": 1,
@@ -1097,55 +1064,55 @@
      "area": "employment",
      "score": 1,
      "trend": "improving",
-     "note": "Paro 6,4% vs 6,6% esperado (antes 6,7%). Empleo +23,9K vs +20K y a tiempo completo +47,2K. Cae el tiempo parcial y baja algo la participación."
+     "note": "Noviembre: empleo +23,9K vs +20K, paro 6,4% vs 6,6% esperado, tiempo completo +47,2K. Cae el tiempo parcial y baja algo la participación."
     },
     {
      "area": "inflation",
-     "score": 0,
+     "score": 1,
      "trend": "stable",
-     "note": "sin datos recientes"
+     "note": "IPC de octubre 3,1%; sin gasolina 2,2%. La subyacente apenas cambia. Precios de producción e importación elevados presionan al alza."
     },
     {
      "area": "growth",
-     "score": 0,
-     "trend": "stable",
-     "note": "sin datos recientes"
+     "score": 1,
+     "trend": "improving",
+     "note": "PIB 3T +2,2%, en línea. Revisión al alza: 2,4% en los tres primeros trimestres, con menos holgura. Se espera frenazo en el 4T por aranceles de EE. UU."
     },
     {
      "area": "consumption",
-     "score": 0,
+     "score": 1,
      "trend": "stable",
-     "note": "sin datos recientes"
+     "note": "Demanda interna sólida con consumo sano, según el comunicado del BoC."
     },
     {
      "area": "industry",
      "score": -1,
      "trend": "worsening",
-     "note": "Ivey PMI 55,8 vs 58,0 esperado y 58,3 anterior. Sigue en zona de expansión pero pierde impulso."
+     "note": "Ivey PMI 55,8 vs 58,0 esperado y 58,3 anterior. Sigue en expansión, pero pierde impulso."
     },
     {
      "area": "housing",
      "score": 0,
      "trend": "stable",
-     "note": "sin datos recientes"
+     "note": "La inversión residencial repunta, pero la actividad inmobiliaria sigue débil."
     },
     {
      "area": "external",
      "score": -1,
      "trend": "worsening",
-     "note": "Superávit comercial de octubre 4,55B vs 4,95B esperado. Exportaciones -1,6% mensual, con volúmenes -2,0%."
+     "note": "Balanza comercial de octubre 4,55B vs 4,95B esperado. Exportaciones -1,6% mensual y nuevos aranceles de EE. UU. Petróleo flojo pesa sobre el CAD."
     }
    ],
    "inflation_target": {
-    "position": "no_data",
-    "measure": "core",
-    "note": "Las fuentes no dan datos de inflación. El objetivo es el 2%, en un rango de control del 1% al 3%."
+    "position": "above",
+    "measure": "headline",
+    "note": "IPC de octubre 3,1%, por encima del límite superior del rango 1-3%. Sin gasolina, 2,2%, cerca del objetivo del 2%."
    },
    "surprises": [
     {
      "area": "employment",
      "direction": "positive",
-     "count": 3,
+     "count": 1,
      "surprise_index": null
     },
     {
@@ -1165,18 +1132,18 @@
     "bank": "BoC",
     "stance": 1,
     "stance_change": "unchanged",
-    "guidance": "Los miembros no dan señales nuevas sobre tipos. La agenda apunta a una subida de 25 pb a 2,75% mañana, y el bono a 2 años está 89 pb sobre el tipo oficial: el mercado descuenta subidas. Lo clave será el tono de la rueda de prensa.",
+    "guidance": "Subida de 25 pb a 2,75%, descontada. Retira el estímulo y busca evitar que los costes se vuelvan inflación persistente. La senda futura dependerá de los datos y los riesgos, sin compromiso de nuevas subidas. El bono a 2 años sigue por encima del tipo oficial.",
     "next_meeting": {
-     "date": "2026-12-09",
+     "date": "2027-01-27",
      "options": [
       {
        "option": "hold",
-       "p_agent": 0.2,
+       "p_agent": 0.65,
        "p_market": null
       },
       {
        "option": "hike_25",
-       "p_agent": 0.8,
+       "p_agent": 0.35,
        "p_market": null
       }
      ]
@@ -1202,45 +1169,37 @@
     "market_gauge": {
      "bank": "BoC",
      "policy_rate": 2.5,
-     "yield_2y": 3.39,
-     "gap_bp": 89.0,
-     "observed_on": "2026-12-01",
+     "yield_2y": 3.44,
+     "gap_bp": 94.0,
+     "observed_on": "2026-12-02",
      "source": "docs/data/fundamentals/tipos.json"
     }
    },
    "narrative": {
-    "theme": "Mercado laboral firme y subida del BoC esperada el 9-dic, frente a un Ivey PMI y un comercio exterior más flojos. Lo que importa es si la subida ya está descontada.",
+    "theme": "Segunda subida del BoC, ya descontada, con economía resiliente y menos holgura; frenan el petróleo débil, los aranceles de EE. UU. y un USD fuerte.",
     "effect": "neutral",
-    "wear": "fresh",
+    "wear": "mature",
     "risks": [
-     "Una subida ya descontada deja poco recorrido al alza",
-     "Composición del empleo mixta: cae el tiempo parcial y baja la participación",
-     "Ivey PMI y exportaciones a la baja indican pérdida de impulso",
-     "Petróleo débil presiona al CAD",
-     "Tono de la rueda de prensa del 9-dic"
+     "Subida descontada: poco recorrido al alza",
+     "Aranceles de EE. UU. pesan sobre exportaciones en el 4T",
+     "Petróleo débil y USD fuerte presionan al CAD",
+     "Guidance dependiente de datos, sin compromiso de más subidas"
     ]
    },
    "outlook": [
     {
-     "date": "2026-12-09",
-     "kind": "data",
-     "name": "Overnight Rate / BOC Rate Statement",
+     "date": "2027-01-27",
+     "kind": "meeting",
+     "name": "Decisión de tipos del BoC e Informe de Política Monetaria",
      "event_id": null,
-     "expectation": "Consenso: subida de 25 pb a 2,75% desde 2,50%."
-    },
-    {
-     "date": "2026-12-09",
-     "kind": "speech",
-     "name": "BOC Press Conference",
-     "event_id": null,
-     "expectation": "Se espera tono y guía sobre próximos movimientos; puede mover más que la decisión si la subida ya está descontada."
+     "expectation": "Probable pausa tras dos subidas, con riesgo de otra si la inflación y el empleo sorprenden al alza."
     }
    ]
   },
   "AUD": {
    "schema_version": "0.1",
-   "record_id": "currency_sheet:AUD:20261208T1941Z",
-   "as_of": "2026-12-08T19:41:00Z",
+   "record_id": "currency_sheet:AUD:20261209T1614Z",
+   "as_of": "2026-12-09T16:14:00Z",
    "model": "claude-sonnet-5-5",
    "prompt_version": "0.2",
    "sources": [
@@ -1261,14 +1220,6 @@
      "snapshot": null
     },
     {
-     "id": "s3",
-     "kind": "statement",
-     "title": "RBA, comunicados: Statement by the Monetary Policy Board: Monetary Policy Decision",
-     "url": "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
-     "published_at": "2026-12-08T14:30:00+10:00",
-     "snapshot": null
-    },
-    {
      "id": "s4",
      "kind": "speech",
      "title": "RBA, discursos: Speech: Operational Risk and Financial Stability",
@@ -1279,13 +1230,13 @@
     {
      "id": "s5",
      "kind": "news",
-     "title": "Investing.com, forex: Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
-     "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440",
-     "published_at": "2026-12-08T10:32:55Z",
+     "title": "investingLive, bancos centrales: Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
+     "url": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/",
+     "published_at": "2026-12-09T03:06:22Z",
      "snapshot": null
     },
     {
-     "id": "s7",
+     "id": "s15",
      "kind": "news",
      "title": "investingLive, bancos centrales: Bullock says RBA's job not done, unsure if 4.85% is restrictive enough",
      "url": "https://investinglive.com/central-banks/bullock-says-rba-s-job-not-done-unsure-if-4-85-is-restrictive-enough/",
@@ -1293,18 +1244,42 @@
      "snapshot": null
     },
     {
-     "id": "s10",
+     "id": "s17",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: RBA leaves cash rate unchanged at 4.85%, as widely expected",
+     "url": "https://investinglive.com/central-banks/rba-leaves-cash-rate-unchanged-at-4-85-as-widely-expected/",
+     "published_at": "2026-12-08T03:30:09Z",
+     "snapshot": null
+    },
+    {
+     "id": "s18",
      "kind": "news",
      "title": "investingLive, bancos centrales: Goldman brings first RBA cut forward to August 2027 as business conditions slump",
      "url": "https://investinglive.com/central-banks/goldman-brings-first-rba-cut-forward-to-august-2027-as-business-conditions-slump/",
      "published_at": "2026-12-08T03:19:37Z",
      "snapshot": null
+    },
+    {
+     "id": "s20",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Australian business conditions plunge to -11, weakest outside pandemic since 2009",
+     "url": "https://investinglive.com/central-banks/australian-business-conditions-plunge-to-11-weakest-outside-pandemic-since-2009/",
+     "published_at": "2026-12-08T00:38:01Z",
+     "snapshot": null
+    },
+    {
+     "id": "s10",
+     "kind": "news",
+     "title": "Investing.com, forex: Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
+     "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440",
+     "published_at": "2026-12-08T22:32:05Z",
+     "snapshot": null
     }
    ],
    "record_type": "currency_sheet",
    "currency": "AUD",
-   "previous_record_id": "currency_sheet:AUD:20261207T2057Z",
-   "changes": "El RBA mantuvo el tipo en 4,85% por unanimidad, como se esperaba, con un tono algo halcón: inflación elevada y generalizada, condiciones restrictivas «por un tiempo». Bullock dijo que no está segura de que 4,85% sea suficientemente restrictivo, aunque el mercado sigue descontando recortes. Los datos empeoran: la confianza NAB cae a −19 y el AUD está cerca de mínimos de un año.",
+   "previous_record_id": "currency_sheet:AUD:20261208T1941Z",
+   "changes": "Sin cambios relevantes desde la ficha anterior: el RBA mantiene 4,85% con tono algo halcón (Bullock no descarta subir), mientras los datos siguen débiles (PIB por debajo de lo esperado, confianza NAB −19). El AUD sigue cerca de mínimos de un año con USD fuerte antes de la Fed. Hoy solo hubo un comunicado del RBA sobre regulación de pagos, irrelevante para la política monetaria.",
    "scores": {
     "economy": -1,
     "surprises": -1,
@@ -1314,51 +1289,51 @@
    "economy": [
     {
      "area": "employment",
-     "score": -1,
-     "trend": "worsening",
-     "note": "El RBA dice que la demanda de empleo sigue cediendo y que el paro ha subido más de lo esperado y subirá más."
+     "score": 0,
+     "trend": "stable",
+     "note": "sin datos recientes"
     },
     {
      "area": "inflation",
-     "score": 1,
+     "score": 0,
      "trend": "stable",
-     "note": "El RBA la ve elevada y generalizada (combustibles, costes laborales); volvería a la banda en el 4T 2027. Favorece tipos altos."
+     "note": "Sin dato nuevo; el RBA habla de inflación elevada y generalizada (ficha anterior)."
     },
     {
      "area": "growth",
      "score": -1,
      "trend": "worsening",
-     "note": "PIB QoQ 0,3% vs 0,5% esperado; YoY 1,9% vs 2,1%. El RBA prevé demanda por debajo de tendencia."
+     "note": "PIB trimestral 0,3% frente a 0,5% esperado; anual 1,9% frente a 2,1%."
     },
     {
      "area": "consumption",
-     "score": -1,
+     "score": 0,
      "trend": "stable",
-     "note": "Sin datos recientes de consumo; el RBA dice que las condiciones restrictivas pesan sobre la actividad."
+     "note": "sin datos recientes"
     },
     {
      "area": "industry",
      "score": -1,
      "trend": "worsening",
-     "note": "Confianza empresarial NAB −19 vs −14 esperado. La inversión empresarial sigue fuerte según el RBA."
+     "note": "Confianza NAB −19 frente a −14 esperado; condiciones empresariales en −11, lo más débil fuera de la pandemia desde 2009."
     },
     {
      "area": "housing",
-     "score": -1,
-     "trend": "worsening",
-     "note": "El RBA señala que el mercado de vivienda y su actividad se han debilitado de forma significativa."
+     "score": 0,
+     "trend": "stable",
+     "note": "Los precios de la vivienda han caído, según el RBA; sin dato reciente de actividad."
     },
     {
      "area": "external",
      "score": 0,
      "trend": "stable",
-     "note": "Socios comerciales más fuertes de lo esperado por la IA y exportaciones chinas al alza, pero con incertidumbre."
+     "note": "Exportaciones e importaciones de China fuertes; sin dato australiano directo."
     }
    ],
    "inflation_target": {
-    "position": "above",
-    "measure": "headline",
-    "note": "El RBA dice que la inflación sigue elevada y que estará por encima del 3% casi todo 2027. No hay cifra concreta en las fuentes."
+    "position": "no_data",
+    "measure": "other",
+    "note": "Las fuentes no dan cifra de inflación; solo se menciona inflación elevada."
    },
    "surprises": [
     {
@@ -1377,22 +1352,22 @@
    "central_bank": {
     "bank": "RBA",
     "stance": 1,
-    "stance_change": "more_hawkish",
-    "guidance": "Mantiene 4,85% por unanimidad. Condiciones financieras restrictivas «por un tiempo», atento a datos, y hará lo necesario para devolver la inflación al objetivo. Bullock duda de que el tipo sea suficientemente restrictivo y se inclina contra recortes pronto.",
+    "stance_change": "unchanged",
+    "guidance": "Mantiene 4,85% como se esperaba. Tono algo halcón: Bullock dice que el trabajo no está hecho y duda de que el tipo sea suficientemente restrictivo. El mercado descuenta recortes desde mediados de 2027.",
     "next_meeting": null,
     "members": [
      {
       "member": "Michele Bullock, Governor",
       "bias": "hawk",
-      "last_comment": "Dice que el trabajo no está hecho y que no está segura de que 4,85% sea suficientemente restrictivo; mantiene vivo un pequeño riesgo de subida.",
+      "last_comment": "Dice que el trabajo no está hecho y que no está segura de que 4,85% sea suficientemente restrictivo; deja un pequeño riesgo de subida y se inclina contra recortes pronto.",
       "comment_date": "2026-12-08",
-      "is_new": true,
-      "source_id": "s7"
+      "is_new": false,
+      "source_id": "s15"
      },
      {
       "member": "Clare Noone, Deputy Head of Financial Stability",
       "bias": "centre",
-      "last_comment": "Insiste en el riesgo operativo y ve el sistema financiero resiliente; vulnerabilidad en los mercados globales.",
+      "last_comment": "Destaca el riesgo operativo y ve el sistema financiero resiliente; señala vulnerabilidad en los mercados globales.",
       "comment_date": "2026-11-30",
       "is_new": false,
       "source_id": "s4"
@@ -1408,71 +1383,86 @@
     }
    },
    "narrative": {
-    "theme": "Tono algo halcón del RBA frente a datos débiles y un mercado que descuenta recortes (−18 pb); el AUD cerca de mínimos de un año con un USD fuerte antes de la Fed.",
+    "theme": "RBA algo halcón frente a datos débiles y un mercado que descuenta recortes (−18 pb); AUD cerca de mínimos de un año con USD fuerte antes de la Fed.",
     "effect": "hurts",
     "wear": "mature",
     "risks": [
      "Bullock halcón puede frenar las caídas del AUD",
-     "Fed halcón mantiene el USD fuerte",
-     "RBNZ halcón presiona al AUD/NZD",
-     "Petróleo y conflicto en Oriente Medio podrían alimentar la inflación",
-     "Recortes más tempranos (Goldman: agosto 2027)"
+     "Un dot plot de la Fed menos halcón de lo esperado podría aliviar al AUD",
+     "Recortes más tempranos (Goldman: agosto 2027)",
+     "RBNZ con tono prudente tras subir a 3%"
     ]
    },
    "outlook": []
   },
   "NZD": {
    "schema_version": "0.1",
-   "record_id": "currency_sheet:NZD:20261208T1941Z",
-   "as_of": "2026-12-08T19:41:00Z",
+   "record_id": "currency_sheet:NZD:20261209T1614Z",
+   "as_of": "2026-12-09T16:14:00Z",
    "model": "claude-sonnet-5-5",
    "prompt_version": "0.2",
    "sources": [
     {
      "id": "s1",
      "kind": "calendar",
-     "title": "Agenda Forex Factory de NZD",
-     "url": "https://www.forexfactory.com/calendar",
+     "title": "Calendario Myfxbook: datos publicados de NZD",
+     "url": "https://www.myfxbook.com/forex-economic-calendar",
      "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "s3",
+     "kind": "statement",
+     "title": "RBNZ, noticias: OCR increased by 25 basis points to 3%",
+     "url": "https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent",
+     "published_at": "2026-12-09T00:00:00+13:00",
+     "snapshot": null
+    },
+    {
+     "id": "s4",
+     "kind": "news",
+     "title": "Investing.com, forex: Dollar clings near 21-month peak before Fed reckoning; hawkish RBNZ lifts kiwi",
+     "url": "https://www.investing.com/news/forex-news/asian-currencies-hold-steady-kiwi-gains-after-rbnz-hike-5075297",
+     "published_at": "2026-12-09T10:48:23Z",
      "snapshot": null
     },
     {
      "id": "s6",
      "kind": "news",
-     "title": "Investing.com, forex: BofA recommends selling AUD/NZD ahead of central bank meetings",
-     "url": "https://www.investing.com/news/forex-news/bofa-recommends-selling-audnzd-ahead-of-central-bank-meetings-93CH-5071381",
-     "published_at": "2026-12-07T15:19:53Z",
+     "title": "investingLive, bancos centrales: Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
+     "url": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/",
+     "published_at": "2026-12-09T03:06:22Z",
+     "snapshot": null
+    },
+    {
+     "id": "s7",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: RBNZ's Conway calls hike 'calibrated', not a strong cycle; Silk rules out NZ$ intervention",
+     "url": "https://investinglive.com/central-banks/rbnz-s-conway-calls-hike-calibrated-not-a-strong-cycle-silk-rules-out-nz-intervention/",
+     "published_at": "2026-12-09T02:42:42Z",
      "snapshot": null
     },
     {
      "id": "s8",
      "kind": "news",
-     "title": "investingLive, bancos centrales: RBA to hold at 4.85%, RBNZ to hike to 3%: UOB previews a trans-Tasman policy split",
-     "url": "https://investinglive.com/central-banks/rba-to-hold-at-4-85-rbnz-to-hike-to-3-uob-previews-a-trans-tasman-policy-split/",
-     "published_at": "2026-12-07T03:16:37Z",
+     "title": "investingLive, bancos centrales: RBNZ's Silk says higher rate track is a projection, not a promise, as NZD gives back gains",
+     "url": "https://investinglive.com/central-banks/rbnz-s-silk-says-higher-rate-track-is-a-projection-not-a-promise-as-nzd-gives-back-gains/",
+     "published_at": "2026-12-09T02:23:23Z",
      "snapshot": null
     },
     {
      "id": "s9",
      "kind": "news",
-     "title": "investingLive, bancos centrales: RBNZ set to hike to 3% on Wednesday, 25 of 27 economists say, with more to come by March",
-     "url": "https://investinglive.com/central-banks/rbnz-set-to-hike-to-3-on-wednesday-25-of-27-economists-say-with-more-to-come-by-march/",
-     "published_at": "2026-12-06T23:23:47Z",
-     "snapshot": null
-    },
-    {
-     "id": "s10",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: NZIER Shadow Board backs a 25bp OCR hike as weak kiwi and sticky inflation bite",
-     "url": "https://investinglive.com/central-banks/nzier-shadow-board-backs-a-25bp-ocr-hike-as-weak-kiwi-and-sticky-inflation-bite/",
-     "published_at": "2026-12-06T23:13:42Z",
+     "title": "investingLive, bancos centrales: NZD: RBNZ raises its cash rate target by 25bp to 3%, as expected",
+     "url": "https://investinglive.com/central-banks/nzd-rbnz-raises-its-cash-rate-target-by-25bp-to-3-as-expected/",
+     "published_at": "2026-12-09T01:00:13Z",
      "snapshot": null
     }
    ],
    "record_type": "currency_sheet",
    "currency": "NZD",
-   "previous_record_id": "currency_sheet:NZD:20261207T2057Z",
-   "changes": "Sin cambios sustanciales desde la ficha anterior: la reunión del RBNZ del 9-dic sigue con subida de 25 pb a 3,00% como consenso (25 de 27 economistas). Se añaden el respaldo del NZIER Shadow Board y la recomendación de BofA de vender AUD/NZD antes de las reuniones. Lo decisivo sigue siendo la guidance; no hay datos nuevos ni bono a 2 años.",
+   "previous_record_id": "currency_sheet:NZD:20261208T1941Z",
+   "changes": "El RBNZ subió el OCR 25 pb a 3,00%, como esperaba el consenso, con decisión unánime y una senda algo más alta. La rueda de prensa fue más paloma: Conway habló de subida «calibrada» y Silk dijo que la senda es una proyección, no una promesa. El NZD devolvió parte de las ganancias. Sigue sin haber bono a 2 años.",
    "scores": {
     "economy": 0,
     "surprises": 0,
@@ -1490,7 +1480,7 @@
      "area": "inflation",
      "score": 0,
      "trend": "stable",
-     "note": "La prensa habla de inflación persistente y kiwi débil como riesgo, pero sin cifras; no hay dato publicado."
+     "note": "sin datos recientes"
     },
     {
      "area": "growth",
@@ -1520,81 +1510,72 @@
      "area": "external",
      "score": 0,
      "trend": "stable",
-     "note": "sin datos recientes; el kiwi cotiza cerca de mínimos de 18 años según la prensa."
+     "note": "sin datos recientes"
     }
    ],
    "inflation_target": {
     "position": "no_data",
     "measure": "other",
-    "note": "Las fuentes no dan cifra de inflación; solo mencionan inflación persistente de forma cualitativa."
+    "note": "Las fuentes no dan ningún dato de inflación de Nueva Zelanda."
    },
-   "surprises": [],
+   "surprises": [
+    {
+     "area": "external",
+     "direction": "neutral",
+     "count": 0,
+     "surprise_index": null
+    }
+   ],
    "central_bank": {
     "bank": "RBNZ",
     "stance": 1,
     "stance_change": "unchanged",
-    "guidance": "El OCR está en 2,75% y el consenso espera 3,00% el 9-dic. Los economistas ven más subidas hasta 3,25% en marzo y los grandes bancos 3,5%–4%. Sin textos oficiales de política monetaria; lectura basada en prensa. Falta el bono a 2 años.",
-    "next_meeting": {
-     "date": "2026-12-09",
-     "options": [
-      {
-       "option": "hike_25",
-       "p_agent": 0.92,
-       "p_market": null
-      },
-      {
-       "option": "hold",
-       "p_agent": 0.07,
-       "p_market": null
-      },
-      {
-       "option": "hike_50",
-       "p_agent": 0.01,
-       "p_market": null
-      }
-     ]
-    },
-    "members": [],
+    "guidance": "El OCR sube a 3,00% (+25 pb), por unanimidad y como se esperaba. La senda tiene subidas más tempranas y un pico algo mayor (una fuente cita 3,25%). La rueda de prensa fue más suave: subida «calibrada», no un ciclo fuerte, y senda condicionada con capacidad ociosa. El mercado tenía unos 80 pb descontados hasta septiembre y podría recortarlos. Silk descarta intervenir en el NZD.",
+    "next_meeting": null,
+    "members": [
+     {
+      "member": "Conway (RBNZ)",
+      "bias": "centre",
+      "last_comment": "Calificó la subida de «calibrada» y dijo que no marca un ciclo de subidas fuerte.",
+      "comment_date": "2026-12-09",
+      "is_new": true,
+      "source_id": "s7"
+     },
+     {
+      "member": "Silk (RBNZ)",
+      "bias": "dove",
+      "last_comment": "Dijo que la senda más alta es una proyección condicionada, no una promesa, y subrayó la capacidad ociosa. Descartó por ahora intervenir en el NZD.",
+      "comment_date": "2026-12-09",
+      "is_new": true,
+      "source_id": "s8"
+     }
+    ],
     "market_gauge": null
    },
    "narrative": {
-    "theme": "Subida del RBNZ casi descontada con el kiwi cerca de mínimos de 18 años. Una subida halcona con más por venir daría apoyo; una «dovish» alargaría la caída. Divergencia con el RBA, que mantiene.",
+    "theme": "Subida «dovish» del RBNZ: decisión unánime y senda algo más alta, pero mensaje cauto que recorta las apuestas de ~80 pb hasta septiembre. Limita el rebote del NZD/USD, con el dólar cerca de máximos de 21 meses antes de la Fed.",
     "effect": "neutral",
     "wear": "fresh",
     "risks": [
-     "Subida con guidance dovish: más debilidad del NZD",
-     "Guidance hacia 3,25% en marzo o más: rebote del kiwi",
-     "Presión sobre AUD/NZD por la divergencia RBA–RBNZ"
+     "Si los dots de la Fed decepcionan, el dólar podría corregir y ayudar al NZD",
+     "Recorte de las apuestas de subidas del RBNZ: más debilidad del kiwi",
+     "Dólar fuerte cerca de máximos de 21 meses"
     ]
    },
    "outlook": [
     {
      "date": "2026-12-09",
      "kind": "meeting",
-     "name": "RBNZ Official Cash Rate",
+     "name": "Decisión de la Fed",
      "event_id": null,
-     "expectation": "Consenso 3,00% (anterior 2,75%); subida de 25 pb casi totalmente esperada."
-    },
-    {
-     "date": "2026-12-09",
-     "kind": "meeting",
-     "name": "RBNZ Monetary Policy Statement",
-     "event_id": null,
-     "expectation": "Clave: trayectoria del OCR; señal hacia 3,25% en marzo o más sería de apoyo."
-    },
-    {
-     "date": "2026-12-09",
-     "kind": "speech",
-     "name": "RBNZ Press Conference",
-     "event_id": null,
-     "expectation": "El tono sobre futuras subidas decidirá la reacción del kiwi."
+     "expectation": "Se espera una subida de 25 pb; los dots pueden decepcionar a los alcistas del dólar, lo que ayudaría al NZD."
     }
    ]
   },
   "MXN": {
    "schema_version": "0.1",
-   "record_id": "currency_sheet:MXN:20261208T1941Z",
-   "as_of": "2026-12-08T19:41:00Z",
+   "record_id": "currency_sheet:MXN:20261209T1614Z",
+   "as_of": "2026-12-09T16:14:00Z",
    "model": "claude-sonnet-5-5",
    "prompt_version": "0.2",
    "sources": [
@@ -1609,8 +1590,8 @@
    ],
    "record_type": "currency_sheet",
    "currency": "MXN",
-   "previous_record_id": "currency_sheet:MXN:20261207T2057Z",
-   "changes": "Único dato nuevo: la confianza del consumidor de México (7 dic) salió en 43,5 frente a 45,7 esperado y 44,6 anterior, una sorpresa negativa. Sigue sin haber textos de Banxico, agenda, noticias ni bono a 2 años. Postura y narrativa no cambian.",
+   "previous_record_id": "currency_sheet:MXN:20261208T1941Z",
+   "changes": "Nuevos datos de inflación de México (9 dic): la mensual salió en 0,78 % frente a 0,82 % esperado y la anual en 3,88 % frente a 3,92 %. Son sorpresas bajistas leves, aunque la inflación sube respecto al dato anterior. Siguen sin textos de Banxico, agenda ni bono a 2 años, así que la postura no cambia.",
    "scores": {
     "economy": 0,
     "surprises": -1,
@@ -1627,8 +1608,8 @@
     {
      "area": "inflation",
      "score": 0,
-     "trend": "stable",
-     "note": "Sin datos recientes."
+     "trend": "worsening",
+     "note": "Anual 3,88 % (anterior 3,75 %) y mensual 0,78 %. Algo por debajo del consenso, pero con tendencia al alza. Efecto neto neutral."
     },
     {
      "area": "growth",
@@ -1640,7 +1621,7 @@
      "area": "consumption",
      "score": -1,
      "trend": "worsening",
-     "note": "La confianza del consumidor cae a 43,5 desde 44,6 y queda por debajo del consenso de 45,7. Es una señal débil para el consumo."
+     "note": "Confianza del consumidor en 43,5 frente a 45,7 esperado y 44,6 anterior."
     },
     {
      "area": "industry",
@@ -1663,14 +1644,20 @@
    ],
    "inflation_target": {
     "position": "no_data",
-    "measure": "other",
-    "note": "Las fuentes no dan ningún dato de inflación."
+    "measure": "headline",
+    "note": "La inflación anual es del 3,88 %, pero las fuentes no dan el objetivo de Banxico ni el rango, así que no se puede situar frente a él."
    },
    "surprises": [
     {
      "area": "consumption",
      "direction": "negative",
      "count": 1,
+     "surprise_index": null
+    },
+    {
+     "area": "inflation",
+     "direction": "negative",
+     "count": 2,
      "surprise_index": null
     }
    ],
@@ -1684,12 +1671,13 @@
     "market_gauge": null
    },
    "narrative": {
-    "theme": "No hay noticias que sostengan una narrativa definida para el peso. Solo la confianza del consumidor, algo más débil de lo esperado, aporta un matiz menor.",
+    "theme": "Sin noticias que sostengan una narrativa definida para el peso. La confianza del consumidor, más débil de lo esperado, y una inflación que sube pero sorprende algo a la baja se compensan.",
     "effect": "neutral",
     "wear": "fresh",
     "risks": [
      "Falta de datos: la ficha es provisional hasta tener agenda, textos de Banxico y bono a 2 años.",
-     "Si siguen las sorpresas negativas de consumo, podrían alimentar expectativas de recortes."
+     "Si siguen las sorpresas negativas de consumo, podrían alimentar expectativas de recortes.",
+     "Si la inflación sigue subiendo, Banxico podría ser más cauto con los recortes."
     ]
    },
    "outlook": []
