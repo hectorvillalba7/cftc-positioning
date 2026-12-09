@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T16:18Z",
+ "generado": "2026-12-09T20:14Z",
  "pares_con_max_out": [
   "AUDUSD",
   "NZDUSD",
@@ -12,8 +12,8 @@
  "veredictos": {
   "AUDUSD": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:AUDUSD:20261209T1618Z",
-   "as_of": "2026-12-09T16:18:00Z",
+   "record_id": "pair_verdict:AUDUSD:20261209T2014Z",
+   "as_of": "2026-12-09T20:14:00Z",
    "model": "claude-sonnet-5-5",
    "prompt_version": "0.2",
    "sources": [
@@ -34,14 +34,6 @@
      "snapshot": null
     },
     {
-     "id": "AUD-s2",
-     "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial (RBA)",
-     "url": null,
-     "published_at": null,
-     "snapshot": null
-    },
-    {
      "id": "AUD-s5",
      "kind": "news",
      "title": "investingLive, bancos centrales: Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
@@ -50,43 +42,59 @@
      "snapshot": null
     },
     {
-     "id": "AUD-s15",
+     "id": "AUD-s14",
      "kind": "news",
-     "title": "investingLive, bancos centrales: Bullock says RBA's job not done, unsure if 4.85% is restrictive enough",
-     "url": "https://investinglive.com/central-banks/bullock-says-rba-s-job-not-done-unsure-if-4-85-is-restrictive-enough/",
-     "published_at": "2026-12-08T04:47:50Z",
+     "title": "Investing.com, forex: Aussie dollar near 1-yr low after RBA hold; ANZ flags earlier easing risks",
+     "url": "https://www.investing.com/news/forex-news/aussie-dollar-near-1yr-low-after-rba-hold-anz-flags-earlier-easing-risks-5072488",
+     "published_at": "2026-12-08T04:59:25Z",
      "snapshot": null
     },
     {
-     "id": "AUD-s20",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: Australian business conditions plunge to -11, weakest outside pandemic since 2009",
-     "url": "https://investinglive.com/central-banks/australian-business-conditions-plunge-to-11-weakest-outside-pandemic-since-2009/",
-     "published_at": "2026-12-08T00:38:01Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s3",
-     "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial (Fed)",
-     "url": null,
+     "id": "USD-s1",
+     "kind": "calendar",
+     "title": "Calendario Myfxbook: datos publicados de USD",
+     "url": "https://www.myfxbook.com/forex-economic-calendar",
      "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "USD-s4",
+     "kind": "statement",
+     "title": "Fed, política monetaria: Federal Reserve issues FOMC statement",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "published_at": "2026-12-09T19:00:00Z",
      "snapshot": null
     },
     {
      "id": "USD-s15",
      "kind": "news",
-     "title": "investingLive, noticias: US November existing home sales 3.49m vs 3.65m expected",
-     "url": "https://investinglive.com/news/us-november-existing-home-sales-3-49m-vs-3-65m-expected/",
-     "published_at": "2026-12-09T15:00:10Z",
+     "title": "investingLive, bancos centrales: Fed's Warsh: Business fixed investment is expanding at a remarkable pace",
+     "url": "https://investinglive.com/central-banks/fed-s-warsh-business-fixed-investment-is-expanding-at-a-remarkable-pace/",
+     "published_at": "2026-12-09T19:37:41Z",
      "snapshot": null
     },
     {
-     "id": "USD-s20",
+     "id": "USD-s17",
      "kind": "news",
-     "title": "investingLive, bancos centrales: FOMC Preview: Forget the rate hike, this is what the market will focus on",
-     "url": "https://investinglive.com/central-banks/fomc-preview-forget-the-rate-hike-this-is-what-the-market-will-focus-on/",
-     "published_at": "2026-12-09T08:56:03Z",
+     "title": "investingLive, bancos centrales: FOMC dot plot and economic projections for December 2026",
+     "url": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/",
+     "published_at": "2026-12-09T19:05:59Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s19",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Federal Reserve rate decision: A 25 basis point rate hike and hawkish forecasts",
+     "url": "https://investinglive.com/central-banks/federal-reserve-rate-decision/",
+     "published_at": "2026-12-09T19:00:15Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s24",
+     "kind": "news",
+     "title": "investingLive, noticias: US November existing home sales 3.49m vs 3.65m expected",
+     "url": "https://investinglive.com/news/us-november-existing-home-sales-3-49m-vs-3-65m-expected/",
+     "published_at": "2026-12-09T15:00:10Z",
      "snapshot": null
     },
     {
@@ -98,18 +106,26 @@
      "snapshot": null
     },
     {
-     "id": "reacciones",
-     "kind": "market_data",
-     "title": "Reacción de AUDUSD tras los datos (regla del NewsPivot)",
-     "url": null,
-     "published_at": null,
-     "snapshot": null
-    },
-    {
      "id": "agenda",
      "kind": "calendar",
      "title": "Agenda Forex Factory de AUD y USD",
      "url": "https://www.forexfactory.com/calendar",
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "precio",
+     "kind": "market_data",
+     "title": "Cierres diarios de AUDUSD (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/quote/AUDUSD=X",
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "reacciones",
+     "kind": "market_data",
+     "title": "Reacción de AUDUSD tras los datos (regla del NewsPivot)",
+     "url": null,
      "published_at": null,
      "snapshot": null
     }
@@ -200,63 +216,49 @@
     }
    ],
    "crowded_side": "short",
-   "motive": "Diferencial de tipos favorable al USD (Fed subiendo, RBA con recortes descontados), economía australiana débil (PIB, confianza empresarial) y dólar cerca de máximos de 21 meses.",
+   "motive": "Diferencial de tipos favorable al USD (Fed subiendo, RBA con recortes descontados), datos australianos flojos (PIB, confianza NAB) y USD cerca de máximos de 21 meses.",
    "motive_state": "stalling",
    "evidence": [
     {
-     "block": "data",
-     "text": "Los datos de AUD siguen débiles (PIB 0,3% frente a 0,5%, NAB −19). Pero el empleo de EEUU sorprendió a la baja (NFP −6K) y la vivienda cayó; las reacciones mezclan reversal_signal y join_reversal.",
-     "source_ids": [
-      "AUD-s1",
-      "AUD-s20",
-      "USD-s15",
-      "reacciones"
-     ]
-    },
-    {
      "block": "central_bank",
-     "text": "La Fed sube 25 pb hoy, descontado del todo, con la brecha del bono en +91,5 pb. El RBA mantiene 4,85% con Bullock algo halcón y la brecha en −18 pb: hay recortes descontados.",
+     "text": "La Fed subió 25 pb por unanimidad y los dots llevan 2027 a 4,6%: más halcona. Pero el dólar devolvió rápido parte de las ganancias tras el salto inicial. El RBA mantiene el 4,85% con la brecha del 2 años en −18 pb.",
      "source_ids": [
-      "AUD-s15",
-      "AUD-s2",
-      "USD-s3",
+      "USD-s4",
+      "USD-s17",
+      "USD-s19",
+      "USD-s15",
+      "AUD-s14",
       "tipos"
      ]
     },
     {
-     "block": "narrative",
-     "text": "Las previas avisan de que los dots pueden decepcionar a los alcistas del dólar (riesgo de vender el hecho). El mercado descuenta más subidas que los dots de la Fed.",
+     "block": "data",
+     "text": "En EE. UU. las nóminas salen en −6K frente a +90K y la vivienda marca mínimos. En Australia el PIB y la confianza NAB sorprenden a la baja. El motivo sigue en pie, pero el USD acumula datos flojos.",
      "source_ids": [
-      "USD-s20",
-      "AUD-s5"
+      "USD-s1",
+      "USD-s24",
+      "AUD-s1"
+     ]
+    },
+    {
+     "block": "data",
+     "text": "La NAB (−19 frente a −14) da reversal_signal: mal dato del AUD y el par no lo siguió. Las nóminas y el saldo comercial dan join_reversal. Las señales están mezcladas, con 6 cierres H4 (definitivas).",
+     "source_ids": [
+      "reacciones"
+     ]
+    },
+    {
+     "block": "narrative",
+     "text": "Narrativa madura: USD fuerte y AUD cerca de mínimos de un año. La subida de la Fed ya estaba descontada y el mercado ve el riesgo de venta del hecho.",
+     "source_ids": [
+      "AUD-s5",
+      "AUD-s14"
      ]
     }
    ],
    "priced_in": {
     "level": "fully",
-    "rates": [
-     {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hike_25",
-      "p_agent": 0.93,
-      "p_market": null
-     },
-     {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hike_50",
-      "p_agent": 0.05,
-      "p_market": null
-     },
-     {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hold",
-      "p_agent": 0.02,
-      "p_market": null
-     }
-    ],
+    "rates": [],
     "gauges": [
      {
       "bank": "RBA",
@@ -276,42 +278,42 @@
      }
     ],
     "price_already_moved": true,
-    "price_note": "AUDUSD cierra en 0,6604, cerca del mínimo de 52 semanas (−3,9% en 4 semanas, −8,5% en 13). La brecha del bono ya recoge subidas de la Fed y recortes del RBA."
+    "price_note": "AUDUSD cierra en 0,6589, en el 1,4% inferior del rango de 52 semanas (−4,1% en 4 semanas, −8,7% en 13). La brecha del 2 años (Fed +91 pb, RBA −18 pb) ya recoge subidas de la Fed y recortes del RBA."
    },
    "catalyst": {
-    "event_id": "2026-12-09_USD_federal-funds-rate",
-    "date": "2026-12-09",
+    "event_id": "2026-12-10_USD_cpi-y-y",
+    "date": "2026-12-10",
     "currency": "USD",
-    "name": "Federal Funds Rate",
+    "name": "CPI y/y",
     "outcomes": [
      {
-      "case": "Subida de 25 pb en línea o halcona y AUDUSD no extiende la caída",
+      "case": "IPC en línea (3,7%) o por encima y AUDUSD no extiende la caída",
       "reading": "Buena noticia para el USD con mal precio: rumor y hecho, el motivo está agotado.",
       "action": "enter_after_event"
      },
      {
-      "case": "Subida de 25 pb con dots por debajo del mercado o tono prudente por el empleo débil",
-      "reading": "La prima de subidas de la Fed se desinfla y el motivo del corto se gira.",
+      "case": "IPC por debajo del consenso y AUDUSD rebota",
+      "reading": "Se desinfla la prima de subidas de la Fed, que ya llevaba datos de empleo y vivienda flojos. El motivo del corto se gira.",
       "action": "join_reversal"
      },
      {
-      "case": "Subida de 50 pb o mensaje muy halcón y AUDUSD sigue cayendo con fuerza",
+      "case": "IPC claramente por encima y AUDUSD sigue cayendo con fuerza",
       "reading": "El mercado aún absorbe el motivo; no toca ir contra el corto.",
       "action": "wait"
      }
     ]
    },
    "scenario": 2,
-   "scenario_reason": "El motivo está totalmente descontado (par cerca de mínimos y brecha de bonos) y se estanca. La Fed de hoy es un catalizador inmediato: si sale en línea y el par no se extiende, es el giro.",
+   "scenario_reason": "El motivo está totalmente descontado (par cerca de mínimos, brecha del bono) y se estanca, porque el USD devolvió ganancias tras una Fed halcona. El IPC de mañana es un catalizador cercano: si sale en línea o alto y el par no se extiende, es el giro.",
    "sheet_ids": [
-    "currency_sheet:AUD:20261209T1614Z",
-    "currency_sheet:USD:20261209T1614Z"
+    "currency_sheet:AUD:20261209T2011Z",
+    "currency_sheet:USD:20261209T2011Z"
    ]
   },
   "NZDUSD": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:NZDUSD:20261209T1618Z",
-   "as_of": "2026-12-09T16:18:00Z",
+   "record_id": "pair_verdict:NZDUSD:20261209T2014Z",
+   "as_of": "2026-12-09T20:14:00Z",
    "model": "claude-sonnet-5-5",
    "prompt_version": "0.2",
    "sources": [
@@ -334,25 +336,25 @@
     {
      "id": "NZD-s6",
      "kind": "news",
-     "title": "investingLive, bancos centrales: Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
-     "url": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/",
-     "published_at": "2026-12-09T03:06:22Z",
-     "snapshot": null
-    },
-    {
-     "id": "NZD-s7",
-     "kind": "news",
      "title": "investingLive, bancos centrales: RBNZ's Conway calls hike 'calibrated', not a strong cycle; Silk rules out NZ$ intervention",
      "url": "https://investinglive.com/central-banks/rbnz-s-conway-calls-hike-calibrated-not-a-strong-cycle-silk-rules-out-nz-intervention/",
      "published_at": "2026-12-09T02:42:42Z",
      "snapshot": null
     },
     {
-     "id": "NZD-s8",
+     "id": "NZD-s7",
      "kind": "news",
      "title": "investingLive, bancos centrales: RBNZ's Silk says higher rate track is a projection, not a promise, as NZD gives back gains",
      "url": "https://investinglive.com/central-banks/rbnz-s-silk-says-higher-rate-track-is-a-projection-not-a-promise-as-nzd-gives-back-gains/",
      "published_at": "2026-12-09T02:23:23Z",
+     "snapshot": null
+    },
+    {
+     "id": "NZD-s5",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
+     "url": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/",
+     "published_at": "2026-12-09T03:06:22Z",
      "snapshot": null
     },
     {
@@ -364,51 +366,35 @@
      "snapshot": null
     },
     {
+     "id": "USD-s4",
+     "kind": "statement",
+     "title": "Fed, política monetaria: Federal Reserve issues FOMC statement",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "published_at": "2026-12-09T19:00:00Z",
+     "snapshot": null
+    },
+    {
      "id": "USD-s15",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Fed's Warsh: Business fixed investment is expanding at a remarkable pace",
+     "url": "https://investinglive.com/central-banks/fed-s-warsh-business-fixed-investment-is-expanding-at-a-remarkable-pace/",
+     "published_at": "2026-12-09T19:37:41Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s17",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: FOMC dot plot and economic projections for December 2026",
+     "url": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/",
+     "published_at": "2026-12-09T19:05:59Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s24",
      "kind": "news",
      "title": "investingLive, noticias: US November existing home sales 3.49m vs 3.65m expected",
      "url": "https://investinglive.com/news/us-november-existing-home-sales-3-49m-vs-3-65m-expected/",
      "published_at": "2026-12-09T15:00:10Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s20",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: FOMC Preview: Forget the rate hike, this is what the market will focus on",
-     "url": "https://investinglive.com/central-banks/fomc-preview-forget-the-rate-hike-this-is-what-the-market-will-focus-on/",
-     "published_at": "2026-12-09T08:56:03Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s23",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
-     "url": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/",
-     "published_at": "2026-12-09T03:06:22Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s36",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: FOMC preview: The Fed is about to hike again but eyes are on the forecasts",
-     "url": "https://investinglive.com/central-banks/fomc-preview-the-fed-is-about-to-hike-again-and-markets-may-not-care/",
-     "published_at": "2026-12-08T20:34:33Z",
-     "snapshot": null
-    },
-    {
-     "id": "tipos",
-     "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial",
-     "url": null,
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "precio",
-     "kind": "market_data",
-     "title": "Cierres diarios de NZDUSD (Yahoo Finance)",
-     "url": "https://finance.yahoo.com/quote/NZDUSD=X",
-     "published_at": null,
      "snapshot": null
     },
     {
@@ -424,6 +410,22 @@
      "kind": "calendar",
      "title": "Agenda Forex Factory de NZD y USD",
      "url": "https://www.forexfactory.com/calendar",
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "precio",
+     "kind": "market_data",
+     "title": "Cierres diarios de NZDUSD (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/quote/NZDUSD=X",
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "tipos",
+     "kind": "market_data",
+     "title": "Bono a 2 años frente al tipo oficial",
+     "url": null,
      "published_at": null,
      "snapshot": null
     }
@@ -523,63 +525,41 @@
     }
    ],
    "crowded_side": "short",
-   "motive": "Corto en NZD por el diferencial de tipos favorable al USD (Fed subiendo, bono a 2 años muy por encima del tipo oficial) y un dólar fuerte, cerca de máximos de 21 meses.",
+   "motive": "Corto en NZD por el diferencial de tipos a favor del USD (Fed subiendo, 2 años muy por encima del tipo oficial) y un RBNZ más cauto que el mercado.",
    "motive_state": "stalling",
    "evidence": [
     {
      "block": "central_bank",
-     "text": "El RBNZ subió 25 pb a 3,00%, en línea, con tono dovish (Conway: «calibrada»; Silk: proyección, no promesa). Limita al NZD, pero la noticia ya no es nueva para el corto. La Fed sube hoy 25 pb, descontado.",
+     "text": "La Fed subió 25 pb por unanimidad y los dots de 2027 pasan a 4,6%: más halcona. El RBNZ subió 25 pb a 3,00% con tono cauto («calibrada», senda condicionada), pero el dólar devolvió parte de las ganancias.",
      "source_ids": [
+      "USD-s4",
+      "USD-s17",
       "NZD-s3",
-      "NZD-s7",
-      "NZD-s8",
-      "USD-s20"
+      "NZD-s6",
+      "NZD-s7"
      ]
     },
     {
      "block": "data",
-     "text": "El empleo de EE. UU. sorprendió a la baja (NFP −6K frente a +90K) y la vivienda cayó a 3,49 M frente a 3,65 M. Pero el paro bajó al 4,0% y Michigan superó el consenso. Señales mixtas, sin giro claro. La reacción del RBNZ (2 cierres H4) es provisional.",
+     "text": "El empleo de EE. UU. se debilita (nóminas −6K frente a +90K) y la vivienda cae. Las señales tras los datos están mezcladas: varias de join_reversal y otras de reversal_signal, ya con 6 cierres H4. Es un apoyo parcial al giro.",
      "source_ids": [
       "reacciones",
       "USD-s1",
-      "USD-s15"
+      "USD-s24"
      ]
     },
     {
      "block": "narrative",
-     "text": "Previas de JPMorgan y BNY avisan de que los dots podrían decepcionar a los alcistas del dólar. El mercado descuenta más subidas que la Fed, así que hay riesgo de vender el hecho en el USD.",
+     "text": "El dólar está cerca de máximos de 21 meses y la subida ya estaba descontada. Tras la Fed devuelve ganancias rápido (señal de rumor y hecho), y el RBNZ dovish limita al kiwi. El motivo no se refuerza, pero tampoco se gira.",
      "source_ids": [
-      "NZD-s6",
-      "USD-s23",
-      "USD-s36"
+      "NZD-s5",
+      "USD-s15"
      ]
     }
    ],
    "priced_in": {
     "level": "partly",
-    "rates": [
-     {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hike_25",
-      "p_agent": 0.93,
-      "p_market": null
-     },
-     {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hike_50",
-      "p_agent": 0.05,
-      "p_market": null
-     },
-     {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hold",
-      "p_agent": 0.02,
-      "p_market": null
-     }
-    ],
+    "rates": [],
     "gauges": [
      {
       "bank": "Fed",
@@ -591,42 +571,42 @@
      }
     ],
     "price_already_moved": true,
-    "price_note": "NZDUSD está en 0,5434, en el 7,9% del rango de 52 semanas y con −7,3% en 13 semanas: el precio ya se movió a favor del corto. La brecha de la Fed (+91,5 pb) muestra subidas descontadas, pero no hay bono a 2 años del NZD, así que no se puede dar por totalmente descontado."
+    "price_note": "NZDUSD cierra en 0,5426, en el 6,8% del rango de 52 semanas y con −7,4% en 13 semanas: el precio ya se movió a favor del corto. La brecha de la Fed (+91,5 pb) muestra subidas descontadas, pero no hay bono a 2 años del NZD, así que no se puede dar por totalmente descontado."
    },
    "catalyst": {
-    "event_id": "2026-12-09_USD_fomc-economic-projections",
-    "date": "2026-12-09",
+    "event_id": "2026-12-10_USD_cpi-y-y",
+    "date": "2026-12-10",
     "currency": "USD",
-    "name": "FOMC Economic Projections",
+    "name": "CPI y/y",
     "outcomes": [
      {
-      "case": "Dots por debajo de lo que descuenta el mercado, o tono de Warsh más suave",
-      "reading": "El diferencial de tipos a favor del USD se recorta y el motivo del corto se gira. Si el kiwi sube, apoya sumarse al giro.",
+      "case": "IPC por debajo del 3,7% y el kiwi sube",
+      "reading": "Se recorta el diferencial a favor del USD y el motivo del corto se gira. Apoya sumarse al giro.",
       "action": "join_reversal"
      },
      {
-      "case": "Subida de 25 pb con dots en línea con el mercado y el par no cae más",
+      "case": "IPC en línea o por encima del consenso y el par no cae más",
       "reading": "El dato favorece al dólar y el precio no se extiende. Sería compra el rumor, vende el hecho.",
       "action": "enter_after_event"
      },
      {
-      "case": "Dots halcones, disenso de Waller o 50 pb, y el NZDUSD cae",
+      "case": "IPC alto y el NZDUSD cae a nuevos mínimos",
       "reading": "El motivo del corto se refuerza y todavía no toca ir contra el lado saturado.",
       "action": "wait"
      }
     ]
    },
    "scenario": 1,
-   "scenario_reason": "El motivo se estanca, pero sin la brecha del bono del NZD no se puede dar por totalmente descontado. Esperamos a los dots de la Fed de hoy para ver si el dólar pierde fuerza.",
+   "scenario_reason": "El motivo se estanca: la Fed halcona ya está en el precio y el dólar devuelve ganancias. Sin la brecha del bono del NZD no se puede dar por totalmente descontado, así que esperamos al IPC de EE. UU. de mañana.",
    "sheet_ids": [
-    "currency_sheet:NZD:20261209T1614Z",
-    "currency_sheet:USD:20261209T1614Z"
+    "currency_sheet:NZD:20261209T2011Z",
+    "currency_sheet:USD:20261209T2011Z"
    ]
   },
   "USDCAD": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:USDCAD:20261209T1618Z",
-   "as_of": "2026-12-09T16:18:00Z",
+   "record_id": "pair_verdict:USDCAD:20261209T2014Z",
+   "as_of": "2026-12-09T20:14:00Z",
    "model": "claude-sonnet-5-5",
    "prompt_version": "0.2",
    "sources": [
@@ -655,35 +635,35 @@
      "snapshot": null
     },
     {
+     "id": "USD-s4",
+     "kind": "statement",
+     "title": "Fed, política monetaria: Federal Reserve issues FOMC statement",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "published_at": "2026-12-09T19:00:00Z",
+     "snapshot": null
+    },
+    {
      "id": "USD-s15",
      "kind": "news",
-     "title": "investingLive, noticias: US November existing home sales 3.49m vs 3.65m expected",
-     "url": "https://investinglive.com/news/us-november-existing-home-sales-3-49m-vs-3-65m-expected/",
-     "published_at": "2026-12-09T15:00:10Z",
+     "title": "investingLive, bancos centrales: Fed's Warsh: Business fixed investment is expanding at a remarkable pace",
+     "url": "https://investinglive.com/central-banks/fed-s-warsh-business-fixed-investment-is-expanding-at-a-remarkable-pace/",
+     "published_at": "2026-12-09T19:37:41Z",
      "snapshot": null
     },
     {
-     "id": "USD-s20",
+     "id": "USD-s17",
      "kind": "news",
-     "title": "investingLive, bancos centrales: FOMC Preview: Forget the rate hike, this is what the market will focus on",
-     "url": "https://investinglive.com/central-banks/fomc-preview-forget-the-rate-hike-this-is-what-the-market-will-focus-on/",
-     "published_at": "2026-12-09T08:56:03Z",
+     "title": "investingLive, bancos centrales: FOMC dot plot and economic projections for December 2026",
+     "url": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/",
+     "published_at": "2026-12-09T19:05:59Z",
      "snapshot": null
     },
     {
-     "id": "USD-s23",
+     "id": "USD-s19",
      "kind": "news",
-     "title": "investingLive, bancos centrales: Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
-     "url": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/",
-     "published_at": "2026-12-09T03:06:22Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s36",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: FOMC preview: The Fed is about to hike again but eyes are on the forecasts",
-     "url": "https://investinglive.com/central-banks/fomc-preview-the-fed-is-about-to-hike-again-and-markets-may-not-care/",
-     "published_at": "2026-12-08T20:34:33Z",
+     "title": "investingLive, bancos centrales: Federal Reserve rate decision: A 25 basis point rate hike and hawkish forecasts",
+     "url": "https://investinglive.com/central-banks/federal-reserve-rate-decision/",
+     "published_at": "2026-12-09T19:00:15Z",
      "snapshot": null
     },
     {
@@ -711,19 +691,11 @@
      "snapshot": null
     },
     {
-     "id": "CAD-s8",
+     "id": "CAD-s7",
      "kind": "news",
-     "title": "investingLive, bancos centrales: Bank of Canada hike rates by 25 basis points, as expected",
-     "url": "https://investinglive.com/central-banks/bank-of-canada-hike-rates-by-25-basis-points-as-expected/",
-     "published_at": "2026-12-09T14:45:03Z",
-     "snapshot": null
-    },
-    {
-     "id": "CAD-s12",
-     "kind": "news",
-     "title": "investingLive, noticias: Canada Trade Balance ($C) for October +4.55B vs +4.95B estimate",
-     "url": "https://investinglive.com/news/canada-trade-balance-c-for-october-4-55b-vs-4-95b-estimate/",
-     "published_at": "2026-12-08T13:30:29Z",
+     "title": "investingLive, bancos centrales: Final thoughts before the FOMC decision at 2 pm ET",
+     "url": "https://investinglive.com/central-banks/final-thoughts-before-the-fomc-decision-at-2-pm-et/",
+     "published_at": "2026-12-09T18:25:06Z",
      "snapshot": null
     },
     {
@@ -735,18 +707,26 @@
      "snapshot": null
     },
     {
-     "id": "reacciones",
-     "kind": "market_data",
-     "title": "Reacción de USDCAD tras los datos (regla del NewsPivot)",
-     "url": null,
-     "published_at": null,
-     "snapshot": null
-    },
-    {
      "id": "agenda",
      "kind": "calendar",
      "title": "Agenda Forex Factory de USD y CAD",
      "url": "https://www.forexfactory.com/calendar",
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "precio",
+     "kind": "market_data",
+     "title": "Cierres diarios de USDCAD (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/quote/USDCAD=X",
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "reacciones",
+     "kind": "market_data",
+     "title": "Reacción de USDCAD tras los datos (regla del NewsPivot)",
+     "url": null,
      "published_at": null,
      "snapshot": null
     }
@@ -784,76 +764,61 @@
    ],
    "crowded_side": "short",
    "motive": "Corto en USDCAD por un dólar que pierde apoyo (empleo débil, NFP negativo, vivienda floja) frente a un CAD con empleo firme y un BoC que sube tipos.",
-   "motive_state": "stalling",
+   "motive_state": "reversing",
    "evidence": [
     {
-     "block": "data",
-     "text": "EE. UU. sigue débil en empleo (NFP −6K vs +90K) y vivienda (3,49 M vs 3,65 M), pero Michigan sorprendió al alza. En Canadá, empleo y paro mejores, con Ivey y comercio flojos. Mixto: el motivo se estanca.",
+     "block": "central_bank",
+     "text": "La Fed subió 25 pb por unanimidad y los dots llevan la mediana de 2027 a 4,6% desde 4,1%. El BoC subió a 2,75% pero con tono neutral y sin compromiso de más subidas.",
      "source_ids": [
-      "USD-s1",
-      "USD-s15",
-      "CAD-s1",
-      "CAD-s12",
-      "reacciones"
+      "USD-s4",
+      "USD-s17",
+      "USD-s19",
+      "CAD-s3",
+      "CAD-s7"
      ]
     },
     {
-     "block": "central_bank",
-     "text": "La Fed sube 25 pb hoy, descontado del todo, y el mercado ve tres subidas más hasta 2027, más que los dots. El BoC subió a 2,75% sin comprometer más subidas. Las brechas del 2 años son casi iguales (91,5 pb y 94 pb).",
+     "block": "data",
+     "text": "Tras los datos del 4 dic, Ivey PMI (55,8 frente a 58,0) y Michigan (55,7 frente a 53,0) dan join_reversal con 6 cierres H4: el par siguió el dato en contra del corto. Los datos débiles de empleo de EE. UU. no frenaron el alza.",
      "source_ids": [
+      "reacciones",
+      "USD-s1",
+      "CAD-s1"
+     ]
+    },
+    {
+     "block": "data",
+     "text": "La brecha del 2 años es casi igual en la Fed (+91,5 pb) y el BoC (+94 pb). La ventaja de tipos del CAD en la que se apoyaba el corto ya no se ve en el mercado.",
+     "source_ids": [
+      "tipos",
       "USD-s3",
-      "USD-s20",
-      "CAD-s3",
-      "CAD-s2",
-      "tipos"
+      "CAD-s2"
      ]
     },
     {
      "block": "narrative",
-     "text": "Las previas avisan de que los dots pueden decepcionar a los alcistas del dólar, con riesgo de vender el hecho. El CAD sufre por USD fuerte, petróleo flojo y aranceles.",
+     "text": "En CAD pesan el petróleo débil, los aranceles de EE. UU. y la subida ya descontada. En EE. UU., Warsh ve la inflación demasiado alta y la inversión en expansión notable.",
      "source_ids": [
-      "USD-s23",
-      "USD-s36",
-      "CAD-s8"
+      "CAD-s7",
+      "USD-s15"
      ]
     }
    ],
    "priced_in": {
-    "level": "partly",
+    "level": "not_priced",
     "rates": [
      {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hike_25",
-      "p_agent": 0.93,
-      "p_market": null
-     },
-     {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hike_50",
-      "p_agent": 0.05,
-      "p_market": null
-     },
-     {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hold",
-      "p_agent": 0.02,
-      "p_market": null
-     },
-     {
       "bank": "BoC",
       "meeting_date": "2027-01-27",
       "option": "hold",
-      "p_agent": 0.65,
+      "p_agent": 0.7,
       "p_market": null
      },
      {
       "bank": "BoC",
       "meeting_date": "2027-01-27",
       "option": "hike_25",
-      "p_agent": 0.35,
+      "p_agent": 0.3,
       "p_market": null
      }
     ],
@@ -876,42 +841,42 @@
      }
     ],
     "price_already_moved": false,
-    "price_note": "USDCAD cierra en 1,4297, +1,26% desde el primer max out y +3,77% en 13 semanas, al 92% del rango anual: el precio va contra el corto. Las brechas de la Fed y del BoC casi se igualan, así que el motivo del corto no está descontado."
+    "price_note": "USDCAD cierra en 1,4318, +1,41% desde el primer max out y +3,92% en 13 semanas, al 94,5% del rango anual: el precio va contra el corto. Las brechas de Fed y BoC casi se igualan, así que el motivo del corto no está en el precio."
    },
    "catalyst": {
-    "event_id": "2026-12-09_USD_fomc-economic-projections",
-    "date": "2026-12-09",
+    "event_id": "2026-12-10_USD_cpi-y-y",
+    "date": "2026-12-10",
     "currency": "USD",
-    "name": "FOMC Economic Projections",
+    "name": "CPI y/y",
     "outcomes": [
      {
-      "case": "Dots por debajo de lo que descuenta el mercado",
-      "reading": "Decepciona a los alcistas del dólar y el motivo del corto se refuerza; el giro se acelera si USDCAD cae.",
+      "case": "IPC a/a igual o por encima del 3,7% esperado",
+      "reading": "Refuerza la Fed halcona y el dólar; el motivo del corto se debilita más y el giro alcista se acelera.",
       "action": "join_reversal"
      },
      {
-      "case": "Dots halcones, en línea o por encima del mercado",
-      "reading": "El dólar se apoya y el motivo del corto se debilita; no toca ir contra el lado saturado.",
+      "case": "IPC a/a por debajo del consenso y USDCAD cae",
+      "reading": "Alivia la presión sobre el dólar y el motivo del corto se recupera; no toca sumarse al giro.",
       "action": "wait"
      },
      {
-      "case": "Subida de 25 pb en línea y USDCAD sin extenderse al alza",
-      "reading": "Buena noticia para el dólar sin reacción del par: posible rumor y hecho.",
-      "action": "enter_after_event"
+      "case": "IPC en línea y USDCAD sin extenderse al alza",
+      "reading": "Dato en línea sin reacción del par: posible toma de beneficios del dólar.",
+      "action": "wait"
      }
     ]
    },
-   "scenario": 1,
-   "scenario_reason": "El precio sube contra el corto y el motivo se estanca, sin giro claro. Los dots de hoy pueden girar el dólar, pero hasta verlos toca esperar.",
+   "scenario": 3,
+   "scenario_reason": "El motivo del corto se gira: la Fed endurece el mensaje, el BoC suena neutral y las brechas de tipos se igualan. Las señales join_reversal lo apoyan y el IPC de EE. UU. de mañana puede acelerar el giro.",
    "sheet_ids": [
-    "currency_sheet:USD:20261209T1614Z",
-    "currency_sheet:CAD:20261209T1614Z"
+    "currency_sheet:USD:20261209T2011Z",
+    "currency_sheet:CAD:20261209T2011Z"
    ]
   },
   "USDCHF": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:USDCHF:20261209T1618Z",
-   "as_of": "2026-12-09T16:18:00Z",
+   "record_id": "pair_verdict:USDCHF:20261209T2014Z",
+   "as_of": "2026-12-09T20:14:00Z",
    "model": "claude-sonnet-5-5",
    "prompt_version": "0.2",
    "sources": [
@@ -924,59 +889,11 @@
      "snapshot": null
     },
     {
-     "id": "USD-s1",
-     "kind": "calendar",
-     "title": "Calendario Myfxbook: datos publicados de USD",
-     "url": "https://www.myfxbook.com/forex-economic-calendar",
+     "id": "reacciones",
+     "kind": "market_data",
+     "title": "Reacción de USDCHF tras los datos (regla del NewsPivot)",
+     "url": null,
      "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "USD-s15",
-     "kind": "news",
-     "title": "investingLive, noticias: US November existing home sales 3.49m vs 3.65m expected",
-     "url": "https://investinglive.com/news/us-november-existing-home-sales-3-49m-vs-3-65m-expected/",
-     "published_at": "2026-12-09T15:00:10Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s20",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: FOMC Preview: Forget the rate hike, this is what the market will focus on",
-     "url": "https://investinglive.com/central-banks/fomc-preview-forget-the-rate-hike-this-is-what-the-market-will-focus-on/",
-     "published_at": "2026-12-09T08:56:03Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s23",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
-     "url": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/",
-     "published_at": "2026-12-09T03:06:22Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s36",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: FOMC preview: The Fed is about to hike again but eyes are on the forecasts",
-     "url": "https://investinglive.com/central-banks/fomc-preview-the-fed-is-about-to-hike-again-and-markets-may-not-care/",
-     "published_at": "2026-12-08T20:34:33Z",
-     "snapshot": null
-    },
-    {
-     "id": "CHF-s1",
-     "kind": "calendar",
-     "title": "Calendario Myfxbook: datos publicados de CHF",
-     "url": "https://www.myfxbook.com/forex-economic-calendar",
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "CHF-s4",
-     "kind": "statement",
-     "title": "SNB, noticias: 2026-12-07 - Data portal - Important monetary policy data, 7 December 2026",
-     "url": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261207_gwd",
-     "published_at": "2026-12-07T09:00:00Z",
      "snapshot": null
     },
     {
@@ -996,19 +913,99 @@
      "snapshot": null
     },
     {
-     "id": "reacciones",
-     "kind": "market_data",
-     "title": "Reacción de USDCHF tras los datos (regla del NewsPivot)",
-     "url": null,
-     "published_at": null,
-     "snapshot": null
-    },
-    {
      "id": "agenda",
      "kind": "calendar",
      "title": "Agenda Forex Factory de USD y CHF",
      "url": "https://www.forexfactory.com/calendar",
      "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "USD-s1",
+     "kind": "calendar",
+     "title": "Calendario Myfxbook: datos publicados de USD",
+     "url": "https://www.myfxbook.com/forex-economic-calendar",
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "USD-s3",
+     "kind": "market_data",
+     "title": "Bono a 2 años frente al tipo oficial (Fed)",
+     "url": null,
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "USD-s4",
+     "kind": "statement",
+     "title": "Fed, política monetaria: Federal Reserve issues FOMC statement",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "published_at": "2026-12-09T19:00:00Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s15",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Fed's Warsh: Business fixed investment is expanding at a remarkable pace",
+     "url": "https://investinglive.com/central-banks/fed-s-warsh-business-fixed-investment-is-expanding-at-a-remarkable-pace/",
+     "published_at": "2026-12-09T19:37:41Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s17",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: FOMC dot plot and economic projections for December 2026",
+     "url": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/",
+     "published_at": "2026-12-09T19:05:59Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s19",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Federal Reserve rate decision: A 25 basis point rate hike and hawkish forecasts",
+     "url": "https://investinglive.com/central-banks/federal-reserve-rate-decision/",
+     "published_at": "2026-12-09T19:00:15Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s22",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Atlanta Fed GDPNow falls to 1.6% from 3.1% for the fourth quarter",
+     "url": "https://investinglive.com/central-banks/atlanta-fed-gdpnow-falls-to-1-6-from-3-1-for-the-fourth-quarter/",
+     "published_at": "2026-12-09T16:54:25Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s24",
+     "kind": "news",
+     "title": "investingLive, noticias: US November existing home sales 3.49m vs 3.65m expected",
+     "url": "https://investinglive.com/news/us-november-existing-home-sales-3-49m-vs-3-65m-expected/",
+     "published_at": "2026-12-09T15:00:10Z",
+     "snapshot": null
+    },
+    {
+     "id": "CHF-s1",
+     "kind": "calendar",
+     "title": "Calendario Myfxbook: datos publicados de CHF",
+     "url": "https://www.myfxbook.com/forex-economic-calendar",
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "CHF-s3",
+     "kind": "market_data",
+     "title": "Bono a 2 años frente al tipo oficial (SNB)",
+     "url": null,
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "CHF-s4",
+     "kind": "statement",
+     "title": "SNB, noticias: 2026-12-07 - Data portal - Important monetary policy data, 7 December 2026",
+     "url": "https://www.snb.ch/en/publications/statistical-publications/data-portal/2026/12/statpub_news_20261207_gwd",
+     "published_at": "2026-12-07T09:00:00Z",
      "snapshot": null
     }
    ],
@@ -1048,8 +1045,18 @@
    "motive_state": "reversing",
    "evidence": [
     {
+     "block": "central_bank",
+     "text": "La Fed subió 25 pb a 4,00-4,25% por unanimidad, con dots más altos (mediana 2027 en 4,6%) y Warsh diciendo que la inflación es demasiado alta. Postura más halcona, contraria al corto.",
+     "source_ids": [
+      "USD-s4",
+      "USD-s17",
+      "USD-s19",
+      "USD-s15"
+     ]
+    },
+    {
      "block": "data",
-     "text": "Tras las nóminas (−6K frente a +90K) el precio no siguió al dato débil, sino que subió: reversal_signal. Michigan (55,7 frente a 53,0) y el paro suizo (3,1% frente a 3,0%) dieron join_reversal, con 6 cierres H4 (definitivas).",
+     "text": "Tras los datos, USDCHF siguió el rumbo contrario al corto: join_reversal con Michigan y con el paro suizo (3,1% frente a 3,0%), definitivas con 6 cierres H4. Las nóminas flojas dieron reversal_signal, pero el par no cedió.",
      "source_ids": [
       "reacciones",
       "USD-s1",
@@ -1057,48 +1064,27 @@
      ]
     },
     {
-     "block": "central_bank",
-     "text": "La Fed sube hoy 25 pb, ya descontados del todo, y el mercado descuenta más subidas que los dots. El SNB mantiene el 0,00% y con IPC en 1,4% difícilmente confirmará las subidas que descuenta el 2 años (+45 pb).",
+     "block": "data",
+     "text": "La brecha del 2 años es +91,5 pb en la Fed y +45 pb en el SNB: el mercado descuenta más subidas en EE. UU. y también algo en Suiza. El SNB, con inflación en 1,4%, difícilmente las confirmará.",
      "source_ids": [
-      "USD-s20",
-      "USD-s23",
-      "CHF-s4",
-      "tipos"
+      "tipos",
+      "USD-s3",
+      "CHF-s3"
      ]
     },
     {
      "block": "narrative",
-     "text": "El dólar está cerca de máximos de 21 meses por el diferencial de tipos, pero hay riesgo de vender el hecho si los dots decepcionan. El empleo y la vivienda de EE. UU. se debilitan.",
+     "text": "En EE. UU. el empleo y la vivienda se debilitan y el dólar devolvió parte de las ganancias tras la Fed. La subida ya estaba muy descontada, pero el franco no aporta un motivo nuevo.",
      "source_ids": [
-      "USD-s15",
-      "USD-s36"
+      "USD-s22",
+      "USD-s24",
+      "CHF-s4"
      ]
     }
    ],
    "priced_in": {
     "level": "not_priced",
     "rates": [
-     {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hike_25",
-      "p_agent": 0.93,
-      "p_market": null
-     },
-     {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hike_50",
-      "p_agent": 0.05,
-      "p_market": null
-     },
-     {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hold",
-      "p_agent": 0.02,
-      "p_market": null
-     },
      {
       "bank": "SNB",
       "meeting_date": "2026-12-10",
@@ -1140,42 +1126,42 @@
      }
     ],
     "price_already_moved": false,
-    "price_note": "USDCHF cierra en 0,8542, en máximos de 52 semanas y con +3,55% en 4 semanas, es decir, en contra del corto. La brecha del 2 años (+91,5 pb Fed, +45 pb SNB) favorece al dólar, así que el motivo del corto no está descontado."
+    "price_note": "USDCHF cierra en 0,8549, en máximos de 52 semanas y +4,3% desde el primer max out: el precio va en contra del corto. La brecha del 2 años (+91,5 pb Fed, +45 pb SNB) favorece al dólar, así que el motivo del corto no está descontado."
    },
    "catalyst": {
-    "event_id": "2026-12-09_USD_federal-funds-rate",
-    "date": "2026-12-09",
-    "currency": "USD",
-    "name": "Federal Funds Rate",
+    "event_id": "2026-12-10_CHF_snb-policy-rate",
+    "date": "2026-12-10",
+    "currency": "CHF",
+    "name": "SNB Policy Rate",
     "outcomes": [
      {
-      "case": "Subida de 50 pb o de 25 pb con tono y dots halcones",
-      "reading": "Refuerza al dólar y acelera la pérdida de sentido del corto en USDCHF.",
+      "case": "Mantiene 0,00% sin sesgo alcista y la brecha del 2 años se corrige",
+      "reading": "El franco pierde el apoyo de unas subidas que el mercado descuenta. Acelera la ruptura contra el corto.",
       "action": "join_reversal"
      },
      {
-      "case": "Subida de 25 pb en línea y el par sigue subiendo",
-      "reading": "La ruptura contra el corto continúa; el dólar sigue al alza pese a estar descontado.",
+      "case": "Mantiene 0,00% en línea y USDCHF sigue subiendo",
+      "reading": "El corto sigue sin motivo y el par confirma la tendencia contra él.",
       "action": "join_reversal"
      },
      {
-      "case": "Subida de 25 pb con dots por debajo del mercado y el par cae",
-      "reading": "El dólar cede por vender el hecho y el corto recupera algo de sentido. Mejor esperar a ver la reacción.",
+      "case": "Tono alcista del SNB o subida inesperada y USDCHF cae",
+      "reading": "El franco se aprecia y el corto recupera sentido. Mejor esperar a ver si el movimiento aguanta.",
       "action": "wait"
      }
     ]
    },
    "scenario": 3,
-   "scenario_reason": "El motivo del corto (dólar débil, franco fuerte) se está girando: el precio está en máximos y los datos recientes dieron reversal_signal y join_reversal. La Fed de hoy y el SNB de mañana pueden acelerar el giro.",
+   "scenario_reason": "El motivo del corto (dólar débil, franco fuerte) se gira en contra: la Fed fue más halcona y los datos dieron join_reversal. El SNB de mañana puede acelerar el giro si no confirma las subidas que descuenta el 2 años.",
    "sheet_ids": [
-    "currency_sheet:USD:20261209T1614Z",
-    "currency_sheet:CHF:20261209T1614Z"
+    "currency_sheet:USD:20261209T2011Z",
+    "currency_sheet:CHF:20261209T2011Z"
    ]
   },
   "USDJPY": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:USDJPY:20261209T1618Z",
-   "as_of": "2026-12-09T16:18:00Z",
+   "record_id": "pair_verdict:USDJPY:20261209T2014Z",
+   "as_of": "2026-12-09T20:14:00Z",
    "model": "claude-sonnet-5-5",
    "prompt_version": "0.2",
    "sources": [
@@ -1188,27 +1174,59 @@
      "snapshot": null
     },
     {
+     "id": "USD-s1",
+     "kind": "calendar",
+     "title": "Calendario Myfxbook: datos publicados de USD",
+     "url": "https://www.myfxbook.com/forex-economic-calendar",
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "USD-s4",
+     "kind": "statement",
+     "title": "Fed, política monetaria: Federal Reserve issues FOMC statement",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "published_at": "2026-12-09T19:00:00Z",
+     "snapshot": null
+    },
+    {
      "id": "USD-s15",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Fed's Warsh: Business fixed investment is expanding at a remarkable pace",
+     "url": "https://investinglive.com/central-banks/fed-s-warsh-business-fixed-investment-is-expanding-at-a-remarkable-pace/",
+     "published_at": "2026-12-09T19:37:41Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s17",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: FOMC dot plot and economic projections for December 2026",
+     "url": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/",
+     "published_at": "2026-12-09T19:05:59Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s19",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Federal Reserve rate decision: A 25 basis point rate hike and hawkish forecasts",
+     "url": "https://investinglive.com/central-banks/federal-reserve-rate-decision/",
+     "published_at": "2026-12-09T19:00:15Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s22",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Atlanta Fed GDPNow falls to 1.6% from 3.1% for the fourth quarter",
+     "url": "https://investinglive.com/central-banks/atlanta-fed-gdpnow-falls-to-1-6-from-3-1-for-the-fourth-quarter/",
+     "published_at": "2026-12-09T16:54:25Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s24",
      "kind": "news",
      "title": "investingLive, noticias: US November existing home sales 3.49m vs 3.65m expected",
      "url": "https://investinglive.com/news/us-november-existing-home-sales-3-49m-vs-3-65m-expected/",
      "published_at": "2026-12-09T15:00:10Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s20",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: FOMC Preview: Forget the rate hike, this is what the market will focus on",
-     "url": "https://investinglive.com/central-banks/fomc-preview-forget-the-rate-hike-this-is-what-the-market-will-focus-on/",
-     "published_at": "2026-12-09T08:56:03Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s23",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
-     "url": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/",
-     "published_at": "2026-12-09T03:06:22Z",
      "snapshot": null
     },
     {
@@ -1228,27 +1246,11 @@
      "snapshot": null
     },
     {
-     "id": "JPY-s17",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: Japan factory mood slips from 5-year high in Reuters Tankan, a warning for the BOJ survey",
-     "url": "https://investinglive.com/central-banks/japan-factory-mood-slips-from-5-year-high-in-reuters-tankan-a-warning-for-the-boj-survey/",
-     "published_at": "2026-12-08T23:14:04Z",
-     "snapshot": null
-    },
-    {
      "id": "JPY-s18",
      "kind": "news",
      "title": "investingLive, noticias: Japan Q3 GDP revised to -0.8% annualised as exports drag, but BOJ hike stays on track",
      "url": "https://investinglive.com/news/japan-q3-gdp-revised-to-0-8-annualised-as-exports-drag-but-boj-hike-stays-on-track/",
      "published_at": "2026-12-08T00:30:21Z",
-     "snapshot": null
-    },
-    {
-     "id": "reacciones",
-     "kind": "market_data",
-     "title": "Reacción de USDJPY tras los datos (regla del NewsPivot)",
-     "url": null,
-     "published_at": null,
      "snapshot": null
     },
     {
@@ -1264,6 +1266,14 @@
      "kind": "market_data",
      "title": "Cierres diarios de USDJPY (Yahoo Finance)",
      "url": "https://finance.yahoo.com/quote/USDJPY=X",
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "reacciones",
+     "kind": "market_data",
+     "title": "Reacción de USDJPY tras los datos (regla del NewsPivot)",
+     "url": null,
      "published_at": null,
      "snapshot": null
     },
@@ -1326,61 +1336,42 @@
     }
    ],
    "crowded_side": "short",
-   "motive": "Los cortos apuestan a la recuperación del yen: subida del BoJ al 1,5%, advertencias de intervención con USDJPY cerca de 161 y un dólar que puede perder fuelle si la Fed decepciona.",
+   "motive": "Los cortos apuestan a la recuperación del yen: subida del BoJ al 1,5%, advertencias de intervención con USDJPY cerca de 161 y un dólar que pierda fuelle tras la Fed.",
    "motive_state": "stalling",
    "evidence": [
     {
      "block": "central_bank",
-     "text": "La Fed sube 25 pb hoy, descontado del todo. El mercado descuenta más subidas que los dots y JPMorgan y BNY avisan de que pueden decepcionar al dólar. El BoJ subiría al 1,5% el 16 dic, ya descontado.",
+     "text": "La Fed subió 25 pb por unanimidad y los dots de 2027 pasan a 4,6% desde 4,1%: mensaje más halcón, contrario al motivo de los cortos. El dólar devolvió rápido parte de las ganancias.",
      "source_ids": [
-      "USD-s20",
-      "USD-s23",
-      "JPY-s15"
+      "USD-s4",
+      "USD-s17",
+      "USD-s19",
+      "USD-s15"
      ]
     },
     {
      "block": "data",
-     "text": "El empleo de EEUU se debilita (NFP −6K) y la vivienda cae, pero el precio no siguió a los datos flojos. Japón también flojea: PIB del 3T −0,8% y Tankan a la baja. Ninguno de los dos lados gira de forma clara.",
+     "text": "EEUU se debilita (nóminas −6K frente a +90K, vivienda de segunda mano mínima desde 2010, GDPNow 4T a 1,6%). Las señales de reacción tras los datos son mixtas, sobre todo «wait», con solo una reversal_signal (balanza comercial).",
      "source_ids": [
-      "USD-s15",
-      "JPY-s18",
-      "JPY-s17",
+      "USD-s1",
+      "USD-s24",
+      "USD-s22",
       "reacciones"
      ]
     },
     {
      "block": "narrative",
-     "text": "Japón endurece las advertencias sobre el yen con USDJPY cerca de 161, dentro de la zona de intervención de 2024. El riesgo de intervención es el contrapeso de la brecha de tipos.",
+     "text": "Japón advierte de intervención con USDJPY cerca de 161 y la subida del BoJ ya está descontada. El PIB del 3T se revisa a −0,8% y la guidance para 2027 es incierta.",
      "source_ids": [
-      "JPY-s16"
+      "JPY-s16",
+      "JPY-s18",
+      "JPY-s15"
      ]
     }
    ],
    "priced_in": {
     "level": "partly",
-    "rates": [
-     {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hike_25",
-      "p_agent": 0.93,
-      "p_market": null
-     },
-     {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hike_50",
-      "p_agent": 0.05,
-      "p_market": null
-     },
-     {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hold",
-      "p_agent": 0.02,
-      "p_market": null
-     }
-    ],
+    "rates": [],
     "gauges": [
      {
       "bank": "Fed",
@@ -1400,37 +1391,37 @@
      }
     ],
     "price_already_moved": false,
-    "price_note": "USDJPY cierra en 161,18, un 2,02% por encima del primer max out: el precio no ha ido a favor de los cortos. La brecha de la Fed (+91,5 pb) sigue por encima de la del BoJ (+58,7 pb), así que la recuperación del yen no está en el precio."
+    "price_note": "USDJPY cierra en 161,18, un 2,02% por encima del primer max out: el precio no ha ido a favor de los cortos. La brecha de la Fed (+91,5 pb) supera a la del BoJ (+58,7 pb), así que la recuperación del yen no está en el precio."
    },
    "catalyst": {
-    "event_id": "2026-12-09_USD_fomc-economic-projections",
-    "date": "2026-12-09",
+    "event_id": "2026-12-10_USD_core-cpi-y-y",
+    "date": "2026-12-10",
     "currency": "USD",
-    "name": "FOMC Economic Projections",
+    "name": "Core CPI y/y",
     "outcomes": [
      {
-      "case": "Dots por debajo de lo que descuenta el mercado",
-      "reading": "El diferencial deja de ampliarse a favor del dólar y el yen puede recuperarse. Se confirmaría el motivo de los cortos.",
-      "action": "enter_after_event"
+      "case": "IPC subyacente por encima del 2,9% esperado",
+      "reading": "Refuerza a la Fed halcona y al dólar, y debilita el motivo de los cortos.",
+      "action": "wait"
      },
      {
-      "case": "Dots en línea o más halcones que el mercado",
-      "reading": "El dólar se apoya y el motivo de los cortos pierde fuerza. USDJPY seguiría cerca de 161.",
-      "action": "wait"
+      "case": "IPC subyacente en línea o por debajo del consenso",
+      "reading": "Resta apoyo al dólar tras una Fed que ya cedió ganancias. Si USDJPY no sube, el yen puede recuperarse.",
+      "action": "enter_after_event"
      }
     ]
    },
    "scenario": 1,
-   "scenario_reason": "El motivo se estanca y el precio sigue contra los cortos, con la brecha favoreciendo al dólar. Todavía no toca ir contra el lado saturado: hay que ver los dots del FOMC de hoy.",
+   "scenario_reason": "El motivo se estanca y no está descontado: el precio sigue contra los cortos y la brecha favorece al dólar. Los dots halcones empujan a favor del dólar. Todavía no toca ir contra el lado saturado; hay que ver el IPC de mañana.",
    "sheet_ids": [
-    "currency_sheet:USD:20261209T1614Z",
-    "currency_sheet:JPY:20261209T1614Z"
+    "currency_sheet:USD:20261209T2011Z",
+    "currency_sheet:JPY:20261209T2011Z"
    ]
   },
   "USDMXN": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:USDMXN:20261209T1618Z",
-   "as_of": "2026-12-09T16:18:00Z",
+   "record_id": "pair_verdict:USDMXN:20261209T2014Z",
+   "as_of": "2026-12-09T20:14:00Z",
    "model": "claude-sonnet-5-5",
    "prompt_version": "0.2",
    "sources": [
@@ -1451,59 +1442,51 @@
      "snapshot": null
     },
     {
-     "id": "USD-s3",
-     "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial (Fed)",
-     "url": null,
-     "published_at": null,
+     "id": "USD-s4",
+     "kind": "statement",
+     "title": "Fed, política monetaria: Federal Reserve issues FOMC statement",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "published_at": "2026-12-09T19:00:00Z",
      "snapshot": null
     },
     {
      "id": "USD-s15",
      "kind": "news",
+     "title": "investingLive, bancos centrales: Fed's Warsh: Business fixed investment is expanding at a remarkable pace",
+     "url": "https://investinglive.com/central-banks/fed-s-warsh-business-fixed-investment-is-expanding-at-a-remarkable-pace/",
+     "published_at": "2026-12-09T19:37:41Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s17",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: FOMC dot plot and economic projections for December 2026",
+     "url": "https://investinglive.com/central-banks/fomc-dot-plot-and-economic-projections-for-december-2026/",
+     "published_at": "2026-12-09T19:05:59Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s19",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Federal Reserve rate decision: A 25 basis point rate hike and hawkish forecasts",
+     "url": "https://investinglive.com/central-banks/federal-reserve-rate-decision/",
+     "published_at": "2026-12-09T19:00:15Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s22",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Atlanta Fed GDPNow falls to 1.6% from 3.1% for the fourth quarter",
+     "url": "https://investinglive.com/central-banks/atlanta-fed-gdpnow-falls-to-1-6-from-3-1-for-the-fourth-quarter/",
+     "published_at": "2026-12-09T16:54:25Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s24",
+     "kind": "news",
      "title": "investingLive, noticias: US November existing home sales 3.49m vs 3.65m expected",
      "url": "https://investinglive.com/news/us-november-existing-home-sales-3-49m-vs-3-65m-expected/",
      "published_at": "2026-12-09T15:00:10Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s20",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: FOMC Preview: Forget the rate hike, this is what the market will focus on",
-     "url": "https://investinglive.com/central-banks/fomc-preview-forget-the-rate-hike-this-is-what-the-market-will-focus-on/",
-     "published_at": "2026-12-09T08:56:03Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s23",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: Fed set to hike 25bp, but JPMorgan, BNY warn the dot plot may disappoint dollar bulls",
-     "url": "https://investinglive.com/central-banks/fed-set-to-hike-25bp-but-jpmorgan-bny-warn-the-dot-plot-may-disappoint-dollar-bulls/",
-     "published_at": "2026-12-09T03:06:22Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s36",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: FOMC preview: The Fed is about to hike again but eyes are on the forecasts",
-     "url": "https://investinglive.com/central-banks/fomc-preview-the-fed-is-about-to-hike-again-and-markets-may-not-care/",
-     "published_at": "2026-12-08T20:34:33Z",
-     "snapshot": null
-    },
-    {
-     "id": "MXN-s1",
-     "kind": "calendar",
-     "title": "Calendario Myfxbook: datos publicados de MXN",
-     "url": "https://www.myfxbook.com/forex-economic-calendar",
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "tipos",
-     "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial",
-     "url": null,
-     "published_at": null,
      "snapshot": null
     },
     {
@@ -1587,58 +1570,34 @@
    "evidence": [
     {
      "block": "central_bank",
-     "text": "La Fed sube 25 pb hoy, descontado del todo (93%). El mercado descuenta tres subidas hasta 2027, más que los dots. Las previas avisan de que los dots pueden decepcionar a los alcistas del dólar. Sin cambio de postura.",
+     "text": "La Fed subió 25 pb por unanimidad y los dots llevan 2027 a 4,6%. Es el mensaje halcón esperado, y el dólar devolvió parte de las ganancias tras el salto inicial.",
      "source_ids": [
-      "USD-s3",
-      "USD-s20",
-      "USD-s23",
-      "USD-s36"
+      "USD-s4",
+      "USD-s17",
+      "USD-s19",
+      "USD-s15"
      ]
     },
     {
      "block": "data",
-     "text": "El empleo de EE. UU. se debilita (NFP −6K frente a +90K) y la vivienda cae al peor dato en años. El par aguantó el NFP malo, y el déficit comercial peor de lo esperado dio join_reversal. Las señales son mixtas y el motivo se estanca.",
+     "text": "Empleo y vivienda de EE. UU. se debilitan (nóminas −6K, ventas de viviendas de segunda mano en mínimos) y el GDPNow cae a 1,6%. La inflación sigue alta (3,7%), así que el motivo se estanca.",
      "source_ids": [
       "USD-s1",
-      "USD-s15",
-      "reacciones"
+      "USD-s22",
+      "USD-s24"
      ]
     },
     {
-     "block": "narrative",
-     "text": "Narrativa del dólar madura: hay riesgo de «vender el hecho» si los dots quedan por debajo del mercado. El peso no aporta narrativa propia: consumo débil e inflación en línea. Falta la brecha de Banxico.",
+     "block": "data",
+     "text": "Tras las nóminas, el paro y el U-6 salieron mejor de lo esperado y el precio no siguió: señal de giro con 6 cierres H4. Las nóminas y el saldo comercial apuntan en sentido contrario, y la inflación de México, con 2 cierres, es provisional.",
      "source_ids": [
-      "USD-s20",
-      "MXN-s1",
-      "tipos"
+      "reacciones"
      ]
     }
    ],
    "priced_in": {
     "level": "fully",
-    "rates": [
-     {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hike_25",
-      "p_agent": 0.93,
-      "p_market": null
-     },
-     {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hike_50",
-      "p_agent": 0.05,
-      "p_market": null
-     },
-     {
-      "bank": "Fed",
-      "meeting_date": "2026-12-09",
-      "option": "hold",
-      "p_agent": 0.02,
-      "p_market": null
-     }
-    ],
+    "rates": [],
     "gauges": [
      {
       "bank": "Fed",
@@ -1650,36 +1609,36 @@
      }
     ],
     "price_already_moved": true,
-    "price_note": "USDMXN cierra en 19,76, al 97,6% del rango de 52 semanas (+16,9% en 13 semanas, +6,6% desde el primer max out). La brecha de la Fed (+91,5 pb) y la subida de hoy ya están en el precio. No hay brecha de Banxico, pero el motivo es la prima del dólar."
+    "price_note": "USDMXN cierra en 19,80, en el 98,8% del rango de 52 semanas (+17,1% en 13 semanas, +6,8% desde el primer max out). La brecha de la Fed (+91,5 pb) y la subida ya están en el precio. No hay brecha de Banxico."
    },
    "catalyst": {
-    "event_id": "2026-12-09_USD_federal-funds-rate",
-    "date": "2026-12-09",
+    "event_id": "2026-12-10_USD_cpi-y-y",
+    "date": "2026-12-10",
     "currency": "USD",
-    "name": "Federal Funds Rate",
+    "name": "CPI y/y",
     "outcomes": [
      {
-      "case": "Subida de 25 pb en línea y dots en línea con el mercado, pero el par no se extiende",
-      "reading": "Rumor y hecho: buena noticia con mal precio, señal de giro contra el lado largo.",
+      "case": "IPC en línea (3,7%) o superior y el par no se extiende",
+      "reading": "Rumor y hecho: buena noticia para el dólar con mal precio, señal de giro contra el lado largo.",
       "action": "enter_after_event"
      },
      {
-      "case": "Subida de 25 pb con dots o tono por debajo de lo descontado",
-      "reading": "La prima de subidas se recorta y el motivo se gira contra el lado largo.",
+      "case": "IPC por debajo del consenso y el par cae",
+      "reading": "La prima de subidas de la Fed se recorta y el motivo se gira contra el lado largo.",
       "action": "join_reversal"
      },
      {
-      "case": "Subida de 50 pb o tono muy halcón y el par se extiende",
+      "case": "IPC muy por encima del consenso y el par se extiende",
       "reading": "Refuerza el motivo del dólar. Aún no toca ir contra el lado largo.",
       "action": "wait"
      }
     ]
    },
    "scenario": 2,
-   "scenario_reason": "El motivo (prima de subidas de la Fed) está totalmente descontado y el par está en máximos. El FOMC de hoy es un catalizador inmediato. Si sale en línea y el par no se extiende, sería el giro.",
+   "scenario_reason": "El motivo (prima de subidas de la Fed) está totalmente descontado y el par está en máximos. El IPC de EE. UU. de mañana es el catalizador cercano: si sale en línea o al alza y el par no se extiende, sería el giro.",
    "sheet_ids": [
-    "currency_sheet:USD:20261209T1614Z",
-    "currency_sheet:MXN:20261209T1614Z"
+    "currency_sheet:USD:20261209T2011Z",
+    "currency_sheet:MXN:20261209T2011Z"
    ]
   }
  }
