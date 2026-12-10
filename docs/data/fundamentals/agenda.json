@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T21:07Z",
+ "generado": "2026-12-10T09:43Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
@@ -266,7 +266,7 @@
    "pares_con_max_out": [
     "USDCHF"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-10T08:30Z",
@@ -279,7 +279,7 @@
    "pares_con_max_out": [
     "USDCHF"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-10T09:00Z",
@@ -292,7 +292,7 @@
    "pares_con_max_out": [
     "USDCHF"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-10T13:30Z",

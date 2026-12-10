@@ -1,6 +1,40 @@
 {
- "generado": "2026-12-09T21:07Z",
+ "generado": "2026-12-10T09:43Z",
  "datos": [
+  {
+   "event_id": "2026-12-10_CHF_snb-interest-rate-decision",
+   "divisa": "CHF",
+   "tipo": "meeting",
+   "dato": "SNB Interest Rate Decision",
+   "publicado": "2026-12-10T08:30Z",
+   "impacto": "high",
+   "unidad": "%",
+   "real": 0.0,
+   "consenso": 0.0,
+   "anterior": 0.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 0.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-10_GBP_rics-house-price-balance",
+   "divisa": "GBP",
+   "tipo": "data",
+   "dato": "RICS House Price Balance",
+   "publicado": "2026-12-10T00:01Z",
+   "impacto": "medium",
+   "unidad": "%",
+   "real": -41.0,
+   "consenso": -38.0,
+   "anterior": -37.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -3.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
   {
    "event_id": "2026-12-09_USD_fed-interest-rate-decision",
    "divisa": "USD",
@@ -16,7 +50,86 @@
    "sorpresa_bruta": 0.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "AUDUSD",
+     "crowded_side": "short",
+     "newspivot": 0.66002,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      0.6605,
+      0.65867
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "NZDUSD",
+     "crowded_side": "short",
+     "newspivot": 0.54292,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      0.5438,
+      0.5428
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "short",
+     "newspivot": 1.42941,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      1.42932,
+      1.42937
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "USDCHF",
+     "crowded_side": "short",
+     "newspivot": 0.85455,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      0.85298,
+      0.8526
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "USDJPY",
+     "crowded_side": "short",
+     "newspivot": 161.224,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      161.049,
+      160.877
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.7497,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      19.753,
+      19.8159
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    }
+   ]
   },
   {
    "event_id": "2026-12-09_USD_existing-home-sales-mom",
@@ -33,7 +146,86 @@
    "sorpresa_bruta": -10.2,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "AUDUSD",
+     "crowded_side": "short",
+     "newspivot": 0.66011,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      0.66024,
+      0.6605
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "NZDUSD",
+     "crowded_side": "short",
+     "newspivot": 0.54339,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      0.54324,
+      0.5438
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "short",
+     "newspivot": 1.42848,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.42987,
+      1.42932
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDCHF",
+     "crowded_side": "short",
+     "newspivot": 0.85484,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      0.85439,
+      0.85298
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDJPY",
+     "crowded_side": "short",
+     "newspivot": 161.233,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      161.187,
+      161.049
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.794,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      19.76481,
+      19.753
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    }
+   ]
   },
   {
    "event_id": "2026-12-09_USD_existing-home-sales",
@@ -50,7 +242,86 @@
    "sorpresa_bruta": -160000.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "AUDUSD",
+     "crowded_side": "short",
+     "newspivot": 0.66011,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      0.66024,
+      0.6605
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "NZDUSD",
+     "crowded_side": "short",
+     "newspivot": 0.54339,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      0.54324,
+      0.5438
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "short",
+     "newspivot": 1.42848,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.42987,
+      1.42932
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDCHF",
+     "crowded_side": "short",
+     "newspivot": 0.85484,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      0.85439,
+      0.85298
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDJPY",
+     "crowded_side": "short",
+     "newspivot": 161.233,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      161.187,
+      161.049
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.794,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      19.76481,
+      19.753
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    }
+   ]
   },
   {
    "event_id": "2026-12-09_CAD_boc-interest-rate-decision",
@@ -67,7 +338,21 @@
    "sorpresa_bruta": 0.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDCAD",
+     "crowded_side": "short",
+     "newspivot": 1.42238,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      1.42987,
+      1.42932
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    }
+   ]
   },
   {
    "event_id": "2026-12-09_MXN_inflation-rate-mom",
@@ -188,7 +473,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       0.54487,
-      0.54233
+      0.54233,
+      0.54192,
+      0.54351,
+      0.54324,
+      0.5438
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
