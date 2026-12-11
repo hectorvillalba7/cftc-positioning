@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T09:43Z",
+ "generado": "2026-12-11T03:34Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
@@ -310,7 +310,7 @@
     "USDJPY",
     "USDMXN"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-10T13:30Z",
@@ -328,7 +328,7 @@
     "USDJPY",
     "USDMXN"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-10T13:30Z",
@@ -346,7 +346,7 @@
     "USDJPY",
     "USDMXN"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-10T13:30Z",
@@ -364,7 +364,7 @@
     "USDJPY",
     "USDMXN"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-11T07:00Z",

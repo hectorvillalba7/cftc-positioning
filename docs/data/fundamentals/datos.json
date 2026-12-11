@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T09:43Z",
+ "generado": "2026-12-11T03:34Z",
  "datos": [
   {
    "event_id": "2026-12-10_CHF_snb-interest-rate-decision",
@@ -16,7 +16,21 @@
    "sorpresa_bruta": 0.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDCHF",
+     "crowded_side": "short",
+     "newspivot": 0.85432,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      0.85832,
+      0.85994
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    }
+   ]
   },
   {
    "event_id": "2026-12-10_GBP_rics-house-price-balance",
@@ -58,7 +72,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       0.6605,
-      0.65867
+      0.65867,
+      0.65967,
+      0.65837,
+      0.65772,
+      0.65206
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -71,7 +89,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       0.5438,
-      0.5428
+      0.5428,
+      0.54256,
+      0.54142,
+      0.54054,
+      0.53645
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -84,7 +106,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       1.42932,
-      1.42937
+      1.42937,
+      1.42984,
+      1.43147,
+      1.43265,
+      1.43981
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -96,8 +122,12 @@
      "newspivot": 0.85455,
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
-      0.85298,
-      0.8526
+      0.85297,
+      0.8526,
+      0.85236,
+      0.85832,
+      0.85994,
+      0.86394
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -110,7 +140,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       161.049,
-      160.877
+      160.877,
+      160.993,
+      161.049,
+      161.274,
+      161.532
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -123,7 +157,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       19.753,
-      19.8159
+      19.8159,
+      19.809,
+      19.792,
+      19.7669,
+      19.97128
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -154,11 +192,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.66024,
-      0.6605
+      0.6605,
+      0.65867,
+      0.65967,
+      0.65837,
+      0.65772
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     },
     {
      "pair": "NZDUSD",
@@ -167,11 +209,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.54324,
-      0.5438
+      0.5438,
+      0.5428,
+      0.54256,
+      0.54142,
+      0.54054
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     },
     {
      "pair": "USDCAD",
@@ -180,7 +226,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.42987,
-      1.42932
+      1.42932,
+      1.42937,
+      1.42984,
+      1.43147,
+      1.43265
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -193,11 +243,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.85439,
-      0.85298
+      0.85297,
+      0.8526,
+      0.85236,
+      0.85832,
+      0.85994
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "USDJPY",
@@ -206,11 +260,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       161.187,
-      161.049
+      161.049,
+      160.877,
+      160.993,
+      161.049,
+      161.274
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "USDMXN",
@@ -219,11 +277,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.76481,
-      19.753
+      19.753,
+      19.8159,
+      19.809,
+      19.792,
+      19.7669
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     }
    ]
   },
@@ -250,11 +312,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.66024,
-      0.6605
+      0.6605,
+      0.65867,
+      0.65967,
+      0.65837,
+      0.65772
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     },
     {
      "pair": "NZDUSD",
@@ -263,11 +329,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.54324,
-      0.5438
+      0.5438,
+      0.5428,
+      0.54256,
+      0.54142,
+      0.54054
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     },
     {
      "pair": "USDCAD",
@@ -276,7 +346,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.42987,
-      1.42932
+      1.42932,
+      1.42937,
+      1.42984,
+      1.43147,
+      1.43265
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -289,11 +363,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.85439,
-      0.85298
+      0.85297,
+      0.8526,
+      0.85236,
+      0.85832,
+      0.85994
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "USDJPY",
@@ -302,11 +380,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       161.187,
-      161.049
+      161.049,
+      160.877,
+      160.993,
+      161.049,
+      161.274
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "USDMXN",
@@ -315,11 +397,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.76481,
-      19.753
+      19.753,
+      19.8159,
+      19.809,
+      19.792,
+      19.7669
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     }
    ]
   },
@@ -346,7 +432,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       1.42987,
-      1.42932
+      1.42932,
+      1.42937,
+      1.42984,
+      1.43147,
+      1.43265
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -377,10 +467,14 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       19.7885,
-      19.76481
+      19.76481,
+      19.753,
+      19.8159,
+      19.809,
+      19.792
      ],
-     "moved_with_surprise": false,
-     "recrossed_pivot": false,
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
      "signal": "reversal_signal"
     }
    ]
@@ -408,10 +502,14 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       19.7885,
-      19.76481
+      19.76481,
+      19.753,
+      19.8159,
+      19.809,
+      19.792
      ],
-     "moved_with_surprise": false,
-     "recrossed_pivot": false,
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
      "signal": "reversal_signal"
     }
    ]
