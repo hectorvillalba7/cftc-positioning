@@ -1,19 +1,19 @@
 {
- "generado": "2026-12-12T00:47Z",
+ "generado": "2026-12-15T04:02Z",
  "nota": "Coste equivalente = estimación de Claude Code a precio de API. Con la suscripción no se paga: sirve para comparar lecturas y calibrar qué parte del límite semanal consume cada una.",
- "lecturas": 19,
- "lecturas_completas": 7,
+ "lecturas": 21,
+ "lecturas_completas": 8,
  "media_por_lectura_completa": {
-  "input_tokens": 21.7143,
-  "output_tokens": 25007.8571,
-  "cache_read_input_tokens": 71384.1429,
-  "coste_equivalente_usd": 0.6159
+  "input_tokens": 22.25,
+  "output_tokens": 26253.375,
+  "cache_read_input_tokens": 75907.5,
+  "coste_equivalente_usd": 0.6323
  },
  "media_por_lectura_de_veredictos": {
-  "ok": 5.75,
-  "input_tokens": 12.0,
-  "output_tokens": 16579.5,
-  "coste_equivalente_usd": 0.4294
+  "ok": 5.5556,
+  "input_tokens": 11.5556,
+  "output_tokens": 16054.4444,
+  "coste_equivalente_usd": 0.4166
  },
  "ultimas": [
   {
@@ -261,6 +261,32 @@
    "cache_read_input_tokens": 15873,
    "cache_creation_input_tokens": 45512,
    "coste_equivalente_usd": 0.2809,
+   "errores": 0
+  },
+  {
+   "agente": "fichas",
+   "run_id": "20261215T0358Z",
+   "fecha": "2026-12-15",
+   "llamadas": 9,
+   "ok": 9,
+   "input_tokens": 26,
+   "output_tokens": 34972,
+   "cache_read_input_tokens": 107571,
+   "cache_creation_input_tokens": 96531,
+   "coste_equivalente_usd": 0.7466,
+   "errores": 0
+  },
+  {
+   "agente": "veredictos",
+   "run_id": "20261215T0402Z",
+   "fecha": "2026-12-15",
+   "llamadas": 4,
+   "ok": 4,
+   "input_tokens": 8,
+   "output_tokens": 11854,
+   "cache_read_input_tokens": 15873,
+   "cache_creation_input_tokens": 48611,
+   "coste_equivalente_usd": 0.3145,
    "errores": 0
   }
  ]
