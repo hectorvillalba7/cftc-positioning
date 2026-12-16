@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T11:31Z",
+ "generado": "2026-12-16T05:58Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
@@ -79,7 +79,7 @@
     "USDJPY",
     "USDMXN"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-15T13:30Z",
@@ -97,7 +97,7 @@
     "USDJPY",
     "USDMXN"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-15T19:20Z",
@@ -110,7 +110,7 @@
    "pares_con_max_out": [
     "USDCAD"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-16T07:00Z",
