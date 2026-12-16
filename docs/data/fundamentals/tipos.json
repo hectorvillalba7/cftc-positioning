@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T02:49Z",
+ "generado": "2026-12-16T17:48Z",
  "bancos": [
   {
    "banco": "Fed",
@@ -8,7 +8,7 @@
     {
      "fuente": "fred_mid('DFEDTARL', 'DFEDTARU')",
      "ok": true,
-     "fecha": "2026-12-15",
+     "fecha": "2026-12-16",
      "valor": 4.125
     },
     {
@@ -19,7 +19,7 @@
     }
    ],
    "tipo_oficial": 4.125,
-   "tipo_fecha": "2026-12-15",
+   "tipo_fecha": "2026-12-16",
    "tipo_fuente": "fred_mid('DFEDTARL', 'DFEDTARU')",
    "bono_2y": 4.72,
    "bono_fecha": "2026-12-14",
@@ -40,17 +40,17 @@
     {
      "fuente": "ecb('YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y',)",
      "ok": true,
-     "fecha": "2026-12-14",
-     "valor": 2.9384880389
+     "fecha": "2026-12-15",
+     "valor": 2.9213974054
     }
    ],
    "tipo_oficial": 2.5,
    "tipo_fecha": "2026-12-16",
    "tipo_fuente": "ecb('FM/D.U2.EUR.4F.KR.DFR.LEV',)",
-   "bono_2y": 2.9385,
-   "bono_fecha": "2026-12-14",
+   "bono_2y": 2.9214,
+   "bono_fecha": "2026-12-15",
    "bono_fuente": "ecb('YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y',)",
-   "gap_bp": 43.8,
+   "gap_bp": 42.1,
    "estado": "ok"
   },
   {
@@ -60,23 +60,23 @@
     {
      "fuente": "boe('IUDBEDR',)",
      "ok": true,
-     "fecha": "2026-12-14",
+     "fecha": "2026-12-15",
      "valor": 4.0
     },
     {
      "fuente": "boe_curve()",
      "ok": true,
-     "fecha": "2026-12-14",
-     "valor": 4.548818541248986
+     "fecha": "2026-12-15",
+     "valor": 4.493528248766204
     }
    ],
    "tipo_oficial": 4.0,
-   "tipo_fecha": "2026-12-14",
+   "tipo_fecha": "2026-12-15",
    "tipo_fuente": "boe('IUDBEDR',)",
-   "bono_2y": 4.5488,
-   "bono_fecha": "2026-12-14",
+   "bono_2y": 4.4935,
+   "bono_fecha": "2026-12-15",
    "bono_fuente": "boe_curve()",
-   "gap_bp": 54.9,
+   "gap_bp": 49.4,
    "estado": "ok"
   },
   {
@@ -134,23 +134,23 @@
     {
      "fuente": "valet('V39079',)",
      "ok": true,
-     "fecha": "2026-12-08",
+     "fecha": "2026-12-09",
      "valor": 2.5
     },
     {
      "fuente": "valet('BD.CDN.2YR.DQ.YLD',)",
      "ok": true,
-     "fecha": "2026-12-08",
-     "valor": 3.35
+     "fecha": "2026-12-09",
+     "valor": 3.23
     }
    ],
    "tipo_oficial": 2.5,
-   "tipo_fecha": "2026-12-08",
+   "tipo_fecha": "2026-12-09",
    "tipo_fuente": "valet('V39079',)",
-   "bono_2y": 3.35,
-   "bono_fecha": "2026-12-08",
+   "bono_2y": 3.23,
+   "bono_fecha": "2026-12-09",
    "bono_fuente": "valet('BD.CDN.2YR.DQ.YLD',)",
-   "gap_bp": 85.0,
+   "gap_bp": 73.0,
    "estado": "ok"
   },
   {
