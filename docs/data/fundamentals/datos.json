@@ -1,6 +1,40 @@
 {
- "generado": "2026-12-16T17:17Z",
+ "generado": "2026-12-16T23:28Z",
  "datos": [
+  {
+   "event_id": "2026-12-16_NZD_gdp-growth-rate-yoy",
+   "divisa": "NZD",
+   "tipo": "data",
+   "dato": "GDP Growth Rate YoY",
+   "publicado": "2026-12-16T21:45Z",
+   "impacto": "medium",
+   "unidad": "%",
+   "real": 1.7,
+   "consenso": 2.1,
+   "anterior": 2.3,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -0.4,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-16_NZD_gdp-growth-rate-qoq",
+   "divisa": "NZD",
+   "tipo": "data",
+   "dato": "GDP Growth Rate QoQ",
+   "publicado": "2026-12-16T21:45Z",
+   "impacto": "medium",
+   "unidad": "%",
+   "real": 0.3,
+   "consenso": 0.5,
+   "anterior": 0.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -0.2,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
   {
    "event_id": "2026-12-16_USD_business-inventories-mom",
    "divisa": "USD",
@@ -16,7 +50,60 @@
    "sorpresa_bruta": 0.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDCAD",
+     "crowded_side": "short",
+     "newspivot": 1.44557,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      1.4486,
+      1.44803
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "USDCHF",
+     "crowded_side": "short",
+     "newspivot": 0.87111,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      0.87407,
+      0.87272
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "USDJPY",
+     "crowded_side": "short",
+     "newspivot": 161.86501,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      162.242,
+      162.151
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.96216,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      20.004,
+      19.984
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    }
+   ]
   },
   {
    "event_id": "2026-12-16_USD_nahb-housing-market-index",
@@ -33,7 +120,60 @@
    "sorpresa_bruta": -2.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDCAD",
+     "crowded_side": "short",
+     "newspivot": 1.44557,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.4486,
+      1.44803
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDCHF",
+     "crowded_side": "short",
+     "newspivot": 0.87111,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      0.87407,
+      0.87272
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDJPY",
+     "crowded_side": "short",
+     "newspivot": 161.86501,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      162.242,
+      162.151
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.96216,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      20.004,
+      19.984
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-16_USD_industrial-production-mom",
@@ -50,7 +190,60 @@
    "sorpresa_bruta": -0.2,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDCAD",
+     "crowded_side": "short",
+     "newspivot": 1.44479,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.4486,
+      1.44803
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDCHF",
+     "crowded_side": "short",
+     "newspivot": 0.87166,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      0.87407,
+      0.87272
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDJPY",
+     "crowded_side": "short",
+     "newspivot": 162.049,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      162.242,
+      162.151
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.8931,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      20.004,
+      19.984
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-16_USD_retail-sales-ex-gas-autos-mom",
@@ -67,7 +260,60 @@
    "sorpresa_bruta": 0.5,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDCAD",
+     "crowded_side": "short",
+     "newspivot": 1.44407,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.44486,
+      1.4486
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDCHF",
+     "crowded_side": "short",
+     "newspivot": 0.87132,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      0.87182,
+      0.87407
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDJPY",
+     "crowded_side": "short",
+     "newspivot": 162.03101,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      162.062,
+      162.242
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.883,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      19.9013,
+      20.004
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-16_USD_retail-sales-yoy",
@@ -84,7 +330,60 @@
    "sorpresa_bruta": -0.5,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDCAD",
+     "crowded_side": "short",
+     "newspivot": 1.44407,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.44486,
+      1.4486
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDCHF",
+     "crowded_side": "short",
+     "newspivot": 0.87132,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      0.87182,
+      0.87407
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDJPY",
+     "crowded_side": "short",
+     "newspivot": 162.03101,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      162.062,
+      162.242
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.883,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      19.9013,
+      20.004
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-16_USD_retail-sales-ex-autos-mom",
@@ -101,7 +400,60 @@
    "sorpresa_bruta": 0.1,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDCAD",
+     "crowded_side": "short",
+     "newspivot": 1.44407,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.44486,
+      1.4486
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDCHF",
+     "crowded_side": "short",
+     "newspivot": 0.87132,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      0.87182,
+      0.87407
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDJPY",
+     "crowded_side": "short",
+     "newspivot": 162.03101,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      162.062,
+      162.242
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.883,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      19.9013,
+      20.004
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-16_USD_retail-sales-mom",
@@ -118,7 +470,60 @@
    "sorpresa_bruta": 0.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDCAD",
+     "crowded_side": "short",
+     "newspivot": 1.44407,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      1.44486,
+      1.4486
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "USDCHF",
+     "crowded_side": "short",
+     "newspivot": 0.87132,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      0.87182,
+      0.87407
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "USDJPY",
+     "crowded_side": "short",
+     "newspivot": 162.03101,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      162.062,
+      162.242
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.883,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      19.9013,
+      20.004
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    }
+   ]
   },
   {
    "event_id": "2026-12-16_USD_retail-sales-control-group-mom",
@@ -135,7 +540,60 @@
    "sorpresa_bruta": 0.3,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDCAD",
+     "crowded_side": "short",
+     "newspivot": 1.44407,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.44486,
+      1.4486
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDCHF",
+     "crowded_side": "short",
+     "newspivot": 0.87132,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      0.87182,
+      0.87407
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDJPY",
+     "crowded_side": "short",
+     "newspivot": 162.03101,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      162.062,
+      162.242
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.883,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      19.9013,
+      20.004
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-16_EUR_balance-of-trade",

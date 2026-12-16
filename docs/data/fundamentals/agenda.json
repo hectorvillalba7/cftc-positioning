@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T17:17Z",
+ "generado": "2026-12-16T23:28Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
@@ -236,7 +236,7 @@
    "pares_con_max_out": [
     "NZDUSD"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-17T00:30Z",
