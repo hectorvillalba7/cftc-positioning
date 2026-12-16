@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T05:58Z",
+ "generado": "2026-12-16T17:17Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
@@ -121,7 +121,7 @@
    "consenso": "3.7%",
    "anterior": "3.6%",
    "pares_con_max_out": [],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-16T08:15Z",
@@ -132,7 +132,7 @@
    "consenso": "47.9",
    "anterior": "47.9",
    "pares_con_max_out": [],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-16T08:15Z",
@@ -143,7 +143,7 @@
    "consenso": "48.1",
    "anterior": "46.6",
    "pares_con_max_out": [],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-16T08:30Z",
@@ -154,7 +154,7 @@
    "consenso": "54.8",
    "anterior": "55.0",
    "pares_con_max_out": [],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-16T08:30Z",
@@ -165,7 +165,7 @@
    "consenso": "54.6",
    "anterior": "54.0",
    "pares_con_max_out": [],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-16T09:30Z",
@@ -176,7 +176,7 @@
    "consenso": "52.9",
    "anterior": "52.7",
    "pares_con_max_out": [],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-16T09:30Z",
@@ -187,7 +187,7 @@
    "consenso": "53.0",
    "anterior": "52.0",
    "pares_con_max_out": [],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-16T13:30Z",
@@ -205,7 +205,7 @@
     "USDJPY",
     "USDMXN"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-16T13:30Z",
@@ -223,7 +223,7 @@
     "USDJPY",
     "USDMXN"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-16T21:45Z",
@@ -244,7 +244,7 @@
    "evento": "Employment Change",
    "tipo": "data",
    "impacto": "high",
-   "consenso": "23.0K",
+   "consenso": "21.5K",
    "anterior": "-43.5K",
    "pares_con_max_out": [
     "AUDUSD"
