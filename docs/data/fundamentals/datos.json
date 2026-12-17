@@ -1,6 +1,142 @@
 {
- "generado": "2026-12-17T05:56Z",
+ "generado": "2026-12-17T13:11Z",
  "datos": [
+  {
+   "event_id": "2026-12-17_GBP_boe-interest-rate-decision",
+   "divisa": "GBP",
+   "tipo": "meeting",
+   "dato": "BoE Interest Rate Decision",
+   "publicado": "2026-12-17T12:00Z",
+   "impacto": "high",
+   "unidad": "%",
+   "real": 4.0,
+   "consenso": 4.25,
+   "anterior": 4.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -0.25,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-17_GBP_boe-mpc-vote-unchanged",
+   "divisa": "GBP",
+   "tipo": "data",
+   "dato": "BoE MPC Vote Unchanged",
+   "publicado": "2026-12-17T12:00Z",
+   "impacto": "medium",
+   "unidad": null,
+   "real": 59.0,
+   "consenso": 49.0,
+   "anterior": 9.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 10.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-17_GBP_boe-mpc-vote-hike",
+   "divisa": "GBP",
+   "tipo": "data",
+   "dato": "BoE MPC Vote Hike",
+   "publicado": "2026-12-17T12:00Z",
+   "impacto": "medium",
+   "unidad": null,
+   "real": 49.0,
+   "consenso": 59.0,
+   "anterior": 99.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -10.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-17_GBP_boe-mpc-vote-cut",
+   "divisa": "GBP",
+   "tipo": "data",
+   "dato": "BoE MPC Vote Cut",
+   "publicado": "2026-12-17T12:00Z",
+   "impacto": "medium",
+   "unidad": null,
+   "real": 9.0,
+   "consenso": 9.0,
+   "anterior": 9.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 0.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-17_EUR_cpi",
+   "divisa": "EUR",
+   "tipo": "data",
+   "dato": "CPI",
+   "publicado": "2026-12-17T10:00Z",
+   "impacto": "high",
+   "unidad": null,
+   "real": 104.12,
+   "consenso": 104.15,
+   "anterior": 104.8,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -0.03,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-17_EUR_germany-ifo-business-climate",
+   "divisa": "EUR",
+   "tipo": "data",
+   "dato": "Germany Ifo Business Climate",
+   "publicado": "2026-12-17T09:00Z",
+   "impacto": "high",
+   "unidad": null,
+   "real": 90.7,
+   "consenso": 90.7,
+   "anterior": 90.6,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 0.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-17_EUR_france-business-confidence",
+   "divisa": "EUR",
+   "tipo": "data",
+   "dato": "France Business Confidence",
+   "publicado": "2026-12-17T07:45Z",
+   "impacto": "medium",
+   "unidad": null,
+   "real": 105.0,
+   "consenso": 104.0,
+   "anterior": 104.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 1.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-17_CHF_balance-of-trade",
+   "divisa": "CHF",
+   "tipo": "data",
+   "dato": "Balance of Trade",
+   "publicado": "2026-12-17T07:00Z",
+   "impacto": "medium",
+   "unidad": "CHF B",
+   "real": 3100000000.0,
+   "consenso": 3500000000.0,
+   "anterior": 3100000000.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -400000000.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
   {
    "event_id": "2026-12-17_AUD_employment-change",
    "divisa": "AUD",
@@ -296,17 +432,21 @@
    "sigma_n": 0,
    "reacciones": [
     {
-     "pair": "USDCAD",
+     "pair": "EURUSD",
      "crowded_side": "short",
-     "newspivot": 1.44407,
-     "surprise_vs_crowded": "against",
+     "newspivot": 1.07078,
+     "surprise_vs_crowded": "favours",
      "h4_closes": [
-      1.44486,
-      1.4486
+      1.07101,
+      1.06689,
+      1.06701,
+      1.06781,
+      1.06803,
+      1.07043
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "signal": "wait"
     },
     {
      "pair": "USDCHF",
@@ -315,11 +455,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.87182,
-      0.87407
+      0.87407,
+      0.87272,
+      0.87267,
+      0.87274,
+      0.86898
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     },
     {
      "pair": "USDJPY",
@@ -328,11 +472,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       162.062,
-      162.242
+      162.242,
+      162.151,
+      162.106,
+      162.108,
+      161.95399
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     },
     {
      "pair": "USDMXN",
@@ -341,11 +489,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       19.9013,
-      20.004
+      20.004,
+      19.984,
+      19.9683,
+      19.96018,
+      19.881
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     }
    ]
   },
@@ -366,17 +518,21 @@
    "sigma_n": 0,
    "reacciones": [
     {
-     "pair": "USDCAD",
+     "pair": "EURUSD",
      "crowded_side": "short",
-     "newspivot": 1.44407,
-     "surprise_vs_crowded": "favours",
+     "newspivot": 1.07078,
+     "surprise_vs_crowded": "against",
      "h4_closes": [
-      1.44486,
-      1.4486
+      1.07101,
+      1.06689,
+      1.06701,
+      1.06781,
+      1.06803,
+      1.07043
      ],
-     "moved_with_surprise": false,
-     "recrossed_pivot": false,
-     "signal": "reversal_signal"
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "wait"
     },
     {
      "pair": "USDCHF",
@@ -385,11 +541,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.87182,
-      0.87407
+      0.87407,
+      0.87272,
+      0.87267,
+      0.87274,
+      0.86898
      ],
-     "moved_with_surprise": false,
+     "moved_with_surprise": true,
      "recrossed_pivot": false,
-     "signal": "reversal_signal"
+     "signal": "wait"
     },
     {
      "pair": "USDJPY",
@@ -398,11 +558,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       162.062,
-      162.242
+      162.242,
+      162.151,
+      162.106,
+      162.108,
+      161.95399
      ],
-     "moved_with_surprise": false,
+     "moved_with_surprise": true,
      "recrossed_pivot": false,
-     "signal": "reversal_signal"
+     "signal": "wait"
     },
     {
      "pair": "USDMXN",
@@ -411,11 +575,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.9013,
-      20.004
+      20.004,
+      19.984,
+      19.9683,
+      19.96018,
+      19.881
      ],
-     "moved_with_surprise": false,
+     "moved_with_surprise": true,
      "recrossed_pivot": false,
-     "signal": "wait"
+     "signal": "join_reversal"
     }
    ]
   },
@@ -436,17 +604,21 @@
    "sigma_n": 0,
    "reacciones": [
     {
-     "pair": "USDCAD",
+     "pair": "EURUSD",
      "crowded_side": "short",
-     "newspivot": 1.44407,
-     "surprise_vs_crowded": "against",
+     "newspivot": 1.07078,
+     "surprise_vs_crowded": "favours",
      "h4_closes": [
-      1.44486,
-      1.4486
+      1.07101,
+      1.06689,
+      1.06701,
+      1.06781,
+      1.06803,
+      1.07043
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "signal": "wait"
     },
     {
      "pair": "USDCHF",
@@ -455,11 +627,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.87182,
-      0.87407
+      0.87407,
+      0.87272,
+      0.87267,
+      0.87274,
+      0.86898
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     },
     {
      "pair": "USDJPY",
@@ -468,11 +644,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       162.062,
-      162.242
+      162.242,
+      162.151,
+      162.106,
+      162.108,
+      161.95399
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     },
     {
      "pair": "USDMXN",
@@ -481,11 +661,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       19.9013,
-      20.004
+      20.004,
+      19.984,
+      19.9683,
+      19.96018,
+      19.881
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     }
    ]
   },
@@ -506,13 +690,17 @@
    "sigma_n": 0,
    "reacciones": [
     {
-     "pair": "USDCAD",
+     "pair": "EURUSD",
      "crowded_side": "short",
-     "newspivot": 1.44407,
+     "newspivot": 1.07078,
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
-      1.44486,
-      1.4486
+      1.07101,
+      1.06689,
+      1.06701,
+      1.06781,
+      1.06803,
+      1.07043
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -525,7 +713,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       0.87182,
-      0.87407
+      0.87407,
+      0.87272,
+      0.87267,
+      0.87274,
+      0.86898
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -538,7 +730,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       162.062,
-      162.242
+      162.242,
+      162.151,
+      162.106,
+      162.108,
+      161.95399
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -551,7 +747,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       19.9013,
-      20.004
+      20.004,
+      19.984,
+      19.9683,
+      19.96018,
+      19.881
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -576,17 +776,21 @@
    "sigma_n": 0,
    "reacciones": [
     {
-     "pair": "USDCAD",
+     "pair": "EURUSD",
      "crowded_side": "short",
-     "newspivot": 1.44407,
-     "surprise_vs_crowded": "against",
+     "newspivot": 1.07078,
+     "surprise_vs_crowded": "favours",
      "h4_closes": [
-      1.44486,
-      1.4486
+      1.07101,
+      1.06689,
+      1.06701,
+      1.06781,
+      1.06803,
+      1.07043
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "signal": "wait"
     },
     {
      "pair": "USDCHF",
@@ -595,11 +799,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.87182,
-      0.87407
+      0.87407,
+      0.87272,
+      0.87267,
+      0.87274,
+      0.86898
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     },
     {
      "pair": "USDJPY",
@@ -608,11 +816,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       162.062,
-      162.242
+      162.242,
+      162.151,
+      162.106,
+      162.108,
+      161.95399
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     },
     {
      "pair": "USDMXN",
@@ -621,11 +833,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       19.9013,
-      20.004
+      20.004,
+      19.984,
+      19.9683,
+      19.96018,
+      19.881
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     }
    ]
   },
@@ -652,7 +868,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.07101,
-      1.06689
+      1.06689,
+      1.06701,
+      1.06781,
+      1.06803,
+      1.07043
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -683,7 +903,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.07101,
-      1.06689
+      1.06689,
+      1.06701,
+      1.06781,
+      1.06803,
+      1.07043
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
