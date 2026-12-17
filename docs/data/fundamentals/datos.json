@@ -1,6 +1,40 @@
 {
- "generado": "2026-12-16T23:28Z",
+ "generado": "2026-12-17T05:56Z",
  "datos": [
+  {
+   "event_id": "2026-12-17_AUD_employment-change",
+   "divisa": "AUD",
+   "tipo": "data",
+   "dato": "Employment Change",
+   "publicado": "2026-12-17T00:30Z",
+   "impacto": "high",
+   "unidad": "K",
+   "real": 17900.0,
+   "consenso": 25000.0,
+   "anterior": -43900.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -7100.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-17_AUD_unemployment-rate",
+   "divisa": "AUD",
+   "tipo": "data",
+   "dato": "Unemployment Rate",
+   "publicado": "2026-12-17T00:30Z",
+   "impacto": "high",
+   "unidad": "%",
+   "real": 4.8,
+   "consenso": 4.9,
+   "anterior": 4.9,
+   "mas_alto_es_bueno": false,
+   "sorpresa_bruta": -0.1,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
   {
    "event_id": "2026-12-16_NZD_gdp-growth-rate-yoy",
    "divisa": "NZD",
@@ -610,7 +644,21 @@
    "sorpresa_bruta": -13100000000.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.07239,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.07101,
+      1.06689
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-16_EUR_italy-balance-of-trade",
@@ -627,7 +675,21 @@
    "sorpresa_bruta": -2287000000.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.07239,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.07101,
+      1.06689
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-16_GBP_inflation-rate-mom",
@@ -695,7 +757,25 @@
    "sorpresa_bruta": 0.3,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.07446,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.07365,
+      1.07782,
+      1.07666,
+      1.07608,
+      1.07423,
+      1.07239
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-15_EUR_zew-economic-sentiment-index",
@@ -712,7 +792,25 @@
    "sorpresa_bruta": -1.7,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.07446,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.07365,
+      1.07782,
+      1.07666,
+      1.07608,
+      1.07423,
+      1.07239
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
+    }
+   ]
   },
   {
    "event_id": "2026-12-15_EUR_germany-zew-economic-sentiment-index",
@@ -729,7 +827,25 @@
    "sorpresa_bruta": -7.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.07446,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.07365,
+      1.07782,
+      1.07666,
+      1.07608,
+      1.07423,
+      1.07239
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
+    }
+   ]
   },
   {
    "event_id": "2026-12-15_EUR_germany-wholesale-prices-mom",
@@ -746,7 +862,25 @@
    "sorpresa_bruta": -0.9,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.07331,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.07446,
+      1.07365,
+      1.07782,
+      1.07666,
+      1.07608,
+      1.07423
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    }
+   ]
   },
   {
    "event_id": "2026-12-15_EUR_germany-wholesale-prices-yoy",
@@ -763,7 +897,25 @@
    "sorpresa_bruta": -1.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.07331,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.07446,
+      1.07365,
+      1.07782,
+      1.07666,
+      1.07608,
+      1.07423
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    }
+   ]
   },
   {
    "event_id": "2026-12-15_GBP_employment-change",
@@ -1041,7 +1193,25 @@
    "sorpresa_bruta": -17.9,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.08295,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.08096,
+      1.0777,
+      1.07863,
+      1.0791,
+      1.07828,
+      1.07828
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-11_EUR_italy-industrial-production-mom",
@@ -1058,7 +1228,25 @@
    "sorpresa_bruta": 0.4,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.08366,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.08378,
+      1.08096,
+      1.0777,
+      1.07863,
+      1.0791,
+      1.07828
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-11_GBP_gdp-3-month-avg",
