@@ -1,6 +1,40 @@
 {
- "generado": "2026-12-17T22:50Z",
+ "generado": "2026-12-18T02:22Z",
  "datos": [
+  {
+   "event_id": "2026-12-18_GBP_gfk-consumer-confidence",
+   "divisa": "GBP",
+   "tipo": "data",
+   "dato": "GfK Consumer Confidence",
+   "publicado": "2026-12-18T00:01Z",
+   "impacto": "medium",
+   "unidad": null,
+   "real": -22.0,
+   "consenso": -21.0,
+   "anterior": -22.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -1.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-18_NZD_anz-business-confidence",
+   "divisa": "NZD",
+   "tipo": "data",
+   "dato": "ANZ Business Confidence",
+   "publicado": "2026-12-18T00:00Z",
+   "impacto": "medium",
+   "unidad": null,
+   "real": 54.3,
+   "consenso": 58.0,
+   "anterior": 57.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -3.7,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
   {
    "event_id": "2026-12-17_NZD_balance-of-trade",
    "divisa": "NZD",
@@ -33,7 +67,21 @@
    "sorpresa_bruta": 0.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.9137,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      19.909,
+      19.93884
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    }
+   ]
   },
   {
    "event_id": "2026-12-17_USD_pending-home-sales-yoy",
