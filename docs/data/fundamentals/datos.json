@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T16:16Z",
+ "generado": "2026-12-18T20:37Z",
  "datos": [
   {
    "event_id": "2026-12-18_USD_michigan-consumer-sentiment",
@@ -84,7 +84,60 @@
    "sorpresa_bruta": -36400000000.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.07089,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.0694,
+      1.06918
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDCHF",
+     "crowded_side": "short",
+     "newspivot": 0.86799,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      0.86892,
+      0.8681
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDJPY",
+     "crowded_side": "short",
+     "newspivot": 161.51601,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      161.64999,
+      161.58099
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.99,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      20.00187,
+      20.083
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-18_GBP_cbi-industrial-trends-orders",
@@ -338,7 +391,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       19.909,
-      19.93884
+      19.93884,
+      19.9465,
+      19.9259,
+      20.00187,
+      20.083
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
