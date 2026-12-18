@@ -1,6 +1,108 @@
 {
- "generado": "2026-12-18T09:41Z",
+ "generado": "2026-12-18T16:16Z",
  "datos": [
+  {
+   "event_id": "2026-12-18_USD_michigan-consumer-sentiment",
+   "divisa": "USD",
+   "tipo": "data",
+   "dato": "Michigan Consumer Sentiment",
+   "publicado": "2026-12-18T15:00Z",
+   "impacto": "high",
+   "unidad": null,
+   "real": 56.4,
+   "consenso": 55.8,
+   "anterior": 51.5,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 0.6,
+   "sorpresa_sigma": null,
+   "sigma_n": 1,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-18_CAD_retail-sales-yoy",
+   "divisa": "CAD",
+   "tipo": "data",
+   "dato": "Retail Sales YoY",
+   "publicado": "2026-12-18T13:30Z",
+   "impacto": "high",
+   "unidad": "%",
+   "real": 6.1,
+   "consenso": 5.8,
+   "anterior": 7.5,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 0.3,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-18_CAD_retail-sales-mom",
+   "divisa": "CAD",
+   "tipo": "data",
+   "dato": "Retail Sales MoM",
+   "publicado": "2026-12-18T13:30Z",
+   "impacto": "high",
+   "unidad": "%",
+   "real": -1.0,
+   "consenso": -1.5,
+   "anterior": 0.8,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 0.5,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-18_CAD_retail-sales-ex-autos-mom",
+   "divisa": "CAD",
+   "tipo": "data",
+   "dato": "Retail Sales Ex Autos MoM",
+   "publicado": "2026-12-18T13:30Z",
+   "impacto": "high",
+   "unidad": "%",
+   "real": -0.4,
+   "consenso": -0.9,
+   "anterior": 0.9,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 0.5,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-18_USD_current-account",
+   "divisa": "USD",
+   "tipo": "data",
+   "dato": "Current Account",
+   "publicado": "2026-12-18T13:30Z",
+   "impacto": "medium",
+   "unidad": "$ B",
+   "real": -361400000000.0,
+   "consenso": -325000000000.0,
+   "anterior": -260000000000.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -36400000000.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-18_GBP_cbi-industrial-trends-orders",
+   "divisa": "GBP",
+   "tipo": "data",
+   "dato": "CBI Industrial Trends Orders",
+   "publicado": "2026-12-18T11:00Z",
+   "impacto": "medium",
+   "unidad": null,
+   "real": -15.0,
+   "consenso": -13.0,
+   "anterior": -12.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -2.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
   {
    "event_id": "2026-12-18_EUR_germany-ppi-yoy",
    "divisa": "EUR",
@@ -16,7 +118,21 @@
    "sorpresa_bruta": 0.4,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.07388,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.07296,
+      1.0694
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-18_EUR_germany-gfk-consumer-confidence",
@@ -33,7 +149,21 @@
    "sorpresa_bruta": -1.9,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.07388,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.07296,
+      1.0694
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-18_GBP_retail-sales-mom",
@@ -118,7 +248,21 @@
    "sorpresa_bruta": 0.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDJPY",
+     "crowded_side": "short",
+     "newspivot": 161.343,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      160.88699,
+      161.48
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    }
+   ]
   },
   {
    "event_id": "2026-12-18_GBP_gfk-consumer-confidence",
@@ -225,7 +369,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.0717,
-      1.07285
+      1.07285,
+      1.07377,
+      1.07388,
+      1.07296,
+      1.0694
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -238,7 +386,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.86792,
-      0.86699
+      0.86699,
+      0.866,
+      0.86572,
+      0.86687,
+      0.86892
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -251,10 +403,14 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       161.52499,
-      161.507
+      161.507,
+      161.214,
+      160.88699,
+      161.48,
+      161.64999
      ],
-     "moved_with_surprise": false,
-     "recrossed_pivot": false,
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
      "signal": "reversal_signal"
     },
     {
@@ -264,11 +420,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.9186,
-      19.909
+      19.909,
+      19.93884,
+      19.9465,
+      19.9259,
+      20.00187
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     }
    ]
   },
@@ -295,7 +455,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.0717,
-      1.07285
+      1.07285,
+      1.07377,
+      1.07388,
+      1.07296,
+      1.0694
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -308,7 +472,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.86792,
-      0.86699
+      0.86699,
+      0.866,
+      0.86572,
+      0.86687,
+      0.86892
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -321,10 +489,14 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       161.52499,
-      161.507
+      161.507,
+      161.214,
+      160.88699,
+      161.48,
+      161.64999
      ],
-     "moved_with_surprise": false,
-     "recrossed_pivot": false,
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
      "signal": "reversal_signal"
     },
     {
@@ -334,11 +506,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.9186,
-      19.909
+      19.909,
+      19.93884,
+      19.9465,
+      19.9259,
+      20.00187
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     }
    ]
   },
@@ -365,7 +541,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.07043,
-      1.0717
+      1.0717,
+      1.07285,
+      1.07377,
+      1.07388,
+      1.07296
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -378,7 +558,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.86972,
-      0.86792
+      0.86792,
+      0.86699,
+      0.866,
+      0.86572,
+      0.86687
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -391,7 +575,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       161.23399,
-      161.52499
+      161.52499,
+      161.507,
+      161.214,
+      160.88699,
+      161.48
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -404,7 +592,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.8783,
-      19.9186
+      19.9186,
+      19.909,
+      19.93884,
+      19.9465,
+      19.9259
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -435,7 +627,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.07043,
-      1.0717
+      1.0717,
+      1.07285,
+      1.07377,
+      1.07388,
+      1.07296
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -448,7 +644,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.86972,
-      0.86792
+      0.86792,
+      0.86699,
+      0.866,
+      0.86572,
+      0.86687
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -461,11 +661,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       161.23399,
-      161.52499
+      161.52499,
+      161.507,
+      161.214,
+      160.88699,
+      161.48
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     },
     {
      "pair": "USDMXN",
@@ -474,7 +678,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       19.8783,
-      19.9186
+      19.9186,
+      19.909,
+      19.93884,
+      19.9465,
+      19.9259
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -505,7 +713,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.07043,
-      1.0717
+      1.0717,
+      1.07285,
+      1.07377,
+      1.07388,
+      1.07296
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -518,7 +730,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.86972,
-      0.86792
+      0.86792,
+      0.86699,
+      0.866,
+      0.86572,
+      0.86687
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -531,11 +747,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       161.23399,
-      161.52499
+      161.52499,
+      161.507,
+      161.214,
+      160.88699,
+      161.48
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     },
     {
      "pair": "USDMXN",
@@ -544,7 +764,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       19.8783,
-      19.9186
+      19.9186,
+      19.909,
+      19.93884,
+      19.9465,
+      19.9259
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -575,7 +799,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.07043,
-      1.0717
+      1.0717,
+      1.07285,
+      1.07377,
+      1.07388,
+      1.07296
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -588,7 +816,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.86972,
-      0.86792
+      0.86792,
+      0.86699,
+      0.866,
+      0.86572,
+      0.86687
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -601,7 +833,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       161.23399,
-      161.52499
+      161.52499,
+      161.507,
+      161.214,
+      160.88699,
+      161.48
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -614,7 +850,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.8783,
-      19.9186
+      19.9186,
+      19.909,
+      19.93884,
+      19.9465,
+      19.9259
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -645,7 +885,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.07043,
-      1.0717
+      1.0717,
+      1.07285,
+      1.07377,
+      1.07388,
+      1.07296
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -658,7 +902,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.86972,
-      0.86792
+      0.86792,
+      0.86699,
+      0.866,
+      0.86572,
+      0.86687
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -671,11 +919,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       161.23399,
-      161.52499
+      161.52499,
+      161.507,
+      161.214,
+      160.88699,
+      161.48
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     },
     {
      "pair": "USDMXN",
@@ -684,7 +936,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       19.8783,
-      19.9186
+      19.9186,
+      19.909,
+      19.93884,
+      19.9465,
+      19.9259
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -715,7 +971,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.07043,
-      1.0717
+      1.0717,
+      1.07285,
+      1.07377,
+      1.07388,
+      1.07296
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -728,7 +988,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.86972,
-      0.86792
+      0.86792,
+      0.86699,
+      0.866,
+      0.86572,
+      0.86687
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -741,7 +1005,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       161.23399,
-      161.52499
+      161.52499,
+      161.507,
+      161.214,
+      160.88699,
+      161.48
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -754,7 +1022,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.8783,
-      19.9186
+      19.9186,
+      19.909,
+      19.93884,
+      19.9465,
+      19.9259
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -785,7 +1057,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.07043,
-      1.0717
+      1.0717,
+      1.07285,
+      1.07377,
+      1.07388,
+      1.07296
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -798,7 +1074,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       0.86972,
-      0.86792
+      0.86792,
+      0.86699,
+      0.866,
+      0.86572,
+      0.86687
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -811,11 +1091,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       161.23399,
-      161.52499
+      161.52499,
+      161.507,
+      161.214,
+      160.88699,
+      161.48
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     },
     {
      "pair": "USDMXN",
@@ -824,7 +1108,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       19.8783,
-      19.9186
+      19.9186,
+      19.909,
+      19.93884,
+      19.9465,
+      19.9259
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -855,7 +1143,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.07043,
-      1.0717
+      1.0717,
+      1.07285,
+      1.07377,
+      1.07388,
+      1.07296
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -868,7 +1160,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.86972,
-      0.86792
+      0.86792,
+      0.86699,
+      0.866,
+      0.86572,
+      0.86687
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -881,7 +1177,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       161.23399,
-      161.52499
+      161.52499,
+      161.507,
+      161.214,
+      160.88699,
+      161.48
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -894,7 +1194,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.8783,
-      19.9186
+      19.9186,
+      19.909,
+      19.93884,
+      19.9465,
+      19.9259
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -925,7 +1229,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.07043,
-      1.0717
+      1.0717,
+      1.07285,
+      1.07377,
+      1.07388,
+      1.07296
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -938,7 +1246,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.86972,
-      0.86792
+      0.86792,
+      0.86699,
+      0.866,
+      0.86572,
+      0.86687
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -951,7 +1263,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       161.23399,
-      161.52499
+      161.52499,
+      161.507,
+      161.214,
+      160.88699,
+      161.48
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -964,7 +1280,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.8783,
-      19.9186
+      19.9186,
+      19.909,
+      19.93884,
+      19.9465,
+      19.9259
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -995,7 +1315,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.07043,
-      1.0717
+      1.0717,
+      1.07285,
+      1.07377,
+      1.07388,
+      1.07296
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -1008,7 +1332,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.86972,
-      0.86792
+      0.86792,
+      0.86699,
+      0.866,
+      0.86572,
+      0.86687
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -1021,7 +1349,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       161.23399,
-      161.52499
+      161.52499,
+      161.507,
+      161.214,
+      160.88699,
+      161.48
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -1034,7 +1366,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.8783,
-      19.9186
+      19.9186,
+      19.909,
+      19.93884,
+      19.9465,
+      19.9259
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -1065,7 +1401,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       1.07043,
-      1.0717
+      1.0717,
+      1.07285,
+      1.07377,
+      1.07388,
+      1.07296
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -1096,7 +1436,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       1.07043,
-      1.0717
+      1.0717,
+      1.07285,
+      1.07377,
+      1.07388,
+      1.07296
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -1195,7 +1539,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.07043,
-      1.0717
+      1.0717,
+      1.07285,
+      1.07377,
+      1.07388,
+      1.07296
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
