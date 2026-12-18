@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T02:22Z",
+ "generado": "2026-12-18T09:41Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
@@ -381,7 +381,7 @@
    "pasado": true
   },
   {
-   "cuando": "2026-12-18T03:30Z",
+   "cuando": "2026-12-18T02:53Z",
    "divisa": "JPY",
    "evento": "BOJ Policy Rate",
    "tipo": "meeting",
@@ -391,10 +391,10 @@
    "pares_con_max_out": [
     "USDJPY"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
-   "cuando": "2026-12-18T03:30Z",
+   "cuando": "2026-12-18T02:53Z",
    "divisa": "JPY",
    "evento": "Monetary Policy Statement",
    "tipo": "meeting",
@@ -404,7 +404,7 @@
    "pares_con_max_out": [
     "USDJPY"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-18T06:30Z",
@@ -417,7 +417,7 @@
    "pares_con_max_out": [
     "USDJPY"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-18T07:00Z",
@@ -428,7 +428,7 @@
    "consenso": "-0.3%",
    "anterior": "0.7%",
    "pares_con_max_out": [],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-18T11:15Z",
