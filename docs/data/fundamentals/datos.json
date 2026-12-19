@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T20:37Z",
+ "generado": "2026-12-19T00:32Z",
  "datos": [
   {
    "event_id": "2026-12-18_USD_michigan-consumer-sentiment",
@@ -16,7 +16,34 @@
    "sorpresa_bruta": 0.6,
    "sorpresa_sigma": null,
    "sigma_n": 1,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.06792,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.06918,
+      1.06689
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 20.0404,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      20.083,
+      20.108
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-18_CAD_retail-sales-yoy",

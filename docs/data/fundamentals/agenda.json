@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T20:37Z",
+ "generado": "2026-12-19T00:32Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
@@ -76,8 +76,6 @@
     "EURUSD",
     "NZDUSD",
     "USDCAD",
-    "USDCHF",
-    "USDJPY",
     "USDMXN"
    ],
    "pasado": true
@@ -95,8 +93,6 @@
     "EURUSD",
     "NZDUSD",
     "USDCAD",
-    "USDCHF",
-    "USDJPY",
     "USDMXN"
    ],
    "pasado": true
@@ -212,8 +208,6 @@
     "EURUSD",
     "NZDUSD",
     "USDCAD",
-    "USDCHF",
-    "USDJPY",
     "USDMXN"
    ],
    "pasado": true
@@ -231,8 +225,6 @@
     "EURUSD",
     "NZDUSD",
     "USDCAD",
-    "USDCHF",
-    "USDJPY",
     "USDMXN"
    ],
    "pasado": true
@@ -361,8 +353,6 @@
     "EURUSD",
     "NZDUSD",
     "USDCAD",
-    "USDCHF",
-    "USDJPY",
     "USDMXN"
    ],
    "pasado": true
@@ -388,9 +378,7 @@
    "impacto": "high",
    "consenso": "<1.50%",
    "anterior": "<1.25%",
-   "pares_con_max_out": [
-    "USDJPY"
-   ],
+   "pares_con_max_out": [],
    "pasado": true
   },
   {
@@ -401,9 +389,7 @@
    "impacto": "high",
    "consenso": null,
    "anterior": null,
-   "pares_con_max_out": [
-    "USDJPY"
-   ],
+   "pares_con_max_out": [],
    "pasado": true
   },
   {
@@ -414,9 +400,7 @@
    "impacto": "high",
    "consenso": null,
    "anterior": null,
-   "pares_con_max_out": [
-    "USDJPY"
-   ],
+   "pares_con_max_out": [],
    "pasado": true
   },
   {
@@ -456,8 +440,6 @@
     "EURUSD",
     "NZDUSD",
     "USDCAD",
-    "USDCHF",
-    "USDJPY",
     "USDMXN"
    ],
    "pasado": true
@@ -475,8 +457,6 @@
     "EURUSD",
     "NZDUSD",
     "USDCAD",
-    "USDCHF",
-    "USDJPY",
     "USDMXN"
    ],
    "pasado": true
