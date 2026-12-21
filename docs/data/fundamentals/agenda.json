@@ -1,72 +1,41 @@
 {
- "generado": "2026-12-19T00:32Z",
+ "generado": "2026-12-21T05:45Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
-   "cuando": "2026-12-14T13:30Z",
-   "divisa": "CAD",
-   "evento": "CPI m/m",
-   "tipo": "data",
-   "impacto": "high",
-   "consenso": "-0.4%",
-   "anterior": "0.2%",
-   "pares_con_max_out": [
-    "USDCAD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-14T13:30Z",
-   "divisa": "CAD",
-   "evento": "Median CPI y/y",
-   "tipo": "data",
-   "impacto": "high",
-   "consenso": "2.1%",
-   "anterior": "2.0%",
-   "pares_con_max_out": [
-    "USDCAD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-14T13:30Z",
-   "divisa": "CAD",
-   "evento": "Trimmed CPI y/y",
-   "tipo": "data",
-   "impacto": "high",
-   "consenso": "1.9%",
-   "anterior": "1.8%",
-   "pares_con_max_out": [
-    "USDCAD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-15T07:00Z",
-   "divisa": "GBP",
-   "evento": "Unemployment Rate",
-   "tipo": "data",
-   "impacto": "high",
-   "consenso": "4.6%",
-   "anterior": "4.6%",
-   "pares_con_max_out": [],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-15T07:00Z",
-   "divisa": "GBP",
-   "evento": "Average Earnings Index 3m/y",
+   "cuando": "2026-12-22T15:00Z",
+   "divisa": "USD",
+   "evento": "CB Consumer Confidence",
    "tipo": "data",
    "impacto": "medium",
-   "consenso": "3.4%",
-   "anterior": "3.6%",
-   "pares_con_max_out": [],
-   "pasado": true
+   "consenso": "101.6",
+   "anterior": "103.3",
+   "pares_con_max_out": [
+    "AUDUSD",
+    "EURUSD",
+    "NZDUSD",
+    "USDCAD",
+    "USDMXN"
+   ],
+   "pasado": false
   },
   {
-   "cuando": "2026-12-15T13:30Z",
+   "cuando": "2026-12-23T13:30Z",
+   "divisa": "CAD",
+   "evento": "GDP m/m",
+   "tipo": "data",
+   "impacto": "high",
+   "consenso": "0.2%",
+   "anterior": "-0.3%",
+   "pares_con_max_out": [
+    "USDCAD"
+   ],
+   "pasado": false
+  },
+  {
+   "cuando": "2026-12-23T13:30Z",
    "divisa": "USD",
-   "evento": "Core PPI m/m",
+   "evento": "Core PCE Price Index m/m",
    "tipo": "data",
    "impacto": "high",
    "consenso": "0.2%",
@@ -78,16 +47,16 @@
     "USDCAD",
     "USDMXN"
    ],
-   "pasado": true
+   "pasado": false
   },
   {
-   "cuando": "2026-12-15T13:30Z",
+   "cuando": "2026-12-23T13:30Z",
    "divisa": "USD",
-   "evento": "PPI m/m",
+   "evento": "Final GDP q/q",
    "tipo": "data",
    "impacto": "high",
-   "consenso": "-0.1%",
-   "anterior": "0.3%",
+   "consenso": "4.3%",
+   "anterior": "4.3%",
    "pares_con_max_out": [
     "AUDUSD",
     "EURUSD",
@@ -95,114 +64,16 @@
     "USDCAD",
     "USDMXN"
    ],
-   "pasado": true
+   "pasado": false
   },
   {
-   "cuando": "2026-12-15T19:20Z",
-   "divisa": "CAD",
-   "evento": "BOC Gov Macklem Speaks",
-   "tipo": "speech",
-   "impacto": "medium",
-   "consenso": null,
-   "anterior": null,
-   "pares_con_max_out": [
-    "USDCAD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-16T07:00Z",
-   "divisa": "GBP",
-   "evento": "CPI y/y",
-   "tipo": "data",
-   "impacto": "high",
-   "consenso": "3.7%",
-   "anterior": "3.6%",
-   "pares_con_max_out": [],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-16T08:15Z",
-   "divisa": "EUR",
-   "evento": "French Flash Manufacturing PMI",
-   "tipo": "data",
-   "impacto": "medium",
-   "consenso": "47.9",
-   "anterior": "47.9",
-   "pares_con_max_out": [
-    "EURUSD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-16T08:15Z",
-   "divisa": "EUR",
-   "evento": "French Flash Services PMI",
-   "tipo": "data",
-   "impacto": "medium",
-   "consenso": "48.1",
-   "anterior": "46.6",
-   "pares_con_max_out": [
-    "EURUSD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-16T08:30Z",
-   "divisa": "EUR",
-   "evento": "German Flash Manufacturing PMI",
-   "tipo": "data",
-   "impacto": "medium",
-   "consenso": "54.8",
-   "anterior": "55.0",
-   "pares_con_max_out": [
-    "EURUSD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-16T08:30Z",
-   "divisa": "EUR",
-   "evento": "German Flash Services PMI",
-   "tipo": "data",
-   "impacto": "medium",
-   "consenso": "54.6",
-   "anterior": "54.0",
-   "pares_con_max_out": [
-    "EURUSD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-16T09:30Z",
-   "divisa": "GBP",
-   "evento": "Flash Manufacturing PMI",
-   "tipo": "data",
-   "impacto": "medium",
-   "consenso": "52.9",
-   "anterior": "52.7",
-   "pares_con_max_out": [],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-16T09:30Z",
-   "divisa": "GBP",
-   "evento": "Flash Services PMI",
-   "tipo": "data",
-   "impacto": "medium",
-   "consenso": "53.0",
-   "anterior": "52.0",
-   "pares_con_max_out": [],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-16T13:30Z",
+   "cuando": "2026-12-23T13:30Z",
    "divisa": "USD",
-   "evento": "Core Retail Sales m/m",
+   "evento": "Final GDP Price Index q/q",
    "tipo": "data",
-   "impacto": "high",
-   "consenso": "-0.1%",
-   "anterior": "0.6%",
+   "impacto": "medium",
+   "consenso": "1.9%",
+   "anterior": "1.9%",
    "pares_con_max_out": [
     "AUDUSD",
     "EURUSD",
@@ -210,256 +81,29 @@
     "USDCAD",
     "USDMXN"
    ],
-   "pasado": true
+   "pasado": false
   },
   {
-   "cuando": "2026-12-16T13:30Z",
-   "divisa": "USD",
-   "evento": "Retail Sales m/m",
-   "tipo": "data",
-   "impacto": "high",
-   "consenso": "0.0%",
-   "anterior": "0.2%",
-   "pares_con_max_out": [
-    "AUDUSD",
-    "EURUSD",
-    "NZDUSD",
-    "USDCAD",
-    "USDMXN"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-16T21:45Z",
-   "divisa": "NZD",
-   "evento": "GDP q/q",
-   "tipo": "data",
-   "impacto": "high",
-   "consenso": "0.5%",
-   "anterior": "0.2%",
-   "pares_con_max_out": [
-    "NZDUSD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-17T00:30Z",
-   "divisa": "AUD",
-   "evento": "Employment Change",
-   "tipo": "data",
-   "impacto": "high",
-   "consenso": "21.5K",
-   "anterior": "-43.5K",
-   "pares_con_max_out": [
-    "AUDUSD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-17T00:30Z",
-   "divisa": "AUD",
-   "evento": "Unemployment Rate",
-   "tipo": "data",
-   "impacto": "high",
-   "consenso": "4.9%",
-   "anterior": "4.9%",
-   "pares_con_max_out": [
-    "AUDUSD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-17T11:15Z",
-   "divisa": "EUR",
-   "evento": "EU Economic Summit",
-   "tipo": "other",
-   "impacto": "medium",
-   "consenso": null,
-   "anterior": null,
-   "pares_con_max_out": [
-    "EURUSD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-17T12:00Z",
-   "divisa": "GBP",
-   "evento": "Monetary Policy Summary",
-   "tipo": "other",
-   "impacto": "high",
-   "consenso": null,
-   "anterior": null,
-   "pares_con_max_out": [],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-17T12:00Z",
-   "divisa": "GBP",
-   "evento": "MPC Official Bank Rate Votes",
-   "tipo": "data",
-   "impacto": "high",
-   "consenso": "5-0-4",
-   "anterior": "9-0-0",
-   "pares_con_max_out": [],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-17T12:00Z",
-   "divisa": "GBP",
-   "evento": "Official Bank Rate",
-   "tipo": "data",
-   "impacto": "high",
-   "consenso": "4.25%",
-   "anterior": "4.00%",
-   "pares_con_max_out": [],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-17T13:15Z",
-   "divisa": "EUR",
-   "evento": "Main Refinancing Rate",
-   "tipo": "data",
-   "impacto": "high",
-   "consenso": "2.90%",
-   "anterior": "2.65%",
-   "pares_con_max_out": [
-    "EURUSD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-17T13:15Z",
-   "divisa": "EUR",
-   "evento": "Monetary Policy Statement",
-   "tipo": "meeting",
-   "impacto": "high",
-   "consenso": null,
-   "anterior": null,
-   "pares_con_max_out": [
-    "EURUSD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-17T13:30Z",
-   "divisa": "USD",
-   "evento": "Philly Fed Manufacturing Index",
-   "tipo": "data",
-   "impacto": "medium",
-   "consenso": "12.3",
-   "anterior": "6.3",
-   "pares_con_max_out": [
-    "AUDUSD",
-    "EURUSD",
-    "NZDUSD",
-    "USDCAD",
-    "USDMXN"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-17T13:45Z",
-   "divisa": "EUR",
-   "evento": "ECB Press Conference",
-   "tipo": "speech",
-   "impacto": "high",
-   "consenso": null,
-   "anterior": null,
-   "pares_con_max_out": [
-    "EURUSD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-18T02:53Z",
+   "cuando": "2026-12-24T01:05Z",
    "divisa": "JPY",
-   "evento": "BOJ Policy Rate",
-   "tipo": "meeting",
-   "impacto": "high",
-   "consenso": "<1.50%",
-   "anterior": "<1.25%",
-   "pares_con_max_out": [],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-18T02:53Z",
-   "divisa": "JPY",
-   "evento": "Monetary Policy Statement",
-   "tipo": "meeting",
-   "impacto": "high",
-   "consenso": null,
-   "anterior": null,
-   "pares_con_max_out": [],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-18T06:30Z",
-   "divisa": "JPY",
-   "evento": "BOJ Press Conference",
+   "evento": "BOJ Gov Ueda Speaks",
    "tipo": "speech",
    "impacto": "high",
    "consenso": null,
    "anterior": null,
    "pares_con_max_out": [],
-   "pasado": true
+   "pasado": false
   },
   {
-   "cuando": "2026-12-18T07:00Z",
-   "divisa": "GBP",
-   "evento": "Retail Sales m/m",
+   "cuando": "2026-12-24T23:30Z",
+   "divisa": "JPY",
+   "evento": "Tokyo Core CPI y/y",
    "tipo": "data",
    "impacto": "medium",
-   "consenso": "-0.3%",
-   "anterior": "0.7%",
+   "consenso": "3.2%",
+   "anterior": "2.9%",
    "pares_con_max_out": [],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-18T11:15Z",
-   "divisa": "EUR",
-   "evento": "EU Economic Summit",
-   "tipo": "other",
-   "impacto": "medium",
-   "consenso": null,
-   "anterior": null,
-   "pares_con_max_out": [
-    "EURUSD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-18T15:00Z",
-   "divisa": "USD",
-   "evento": "Revised UoM Consumer Sentiment",
-   "tipo": "data",
-   "impacto": "medium",
-   "consenso": "55.8",
-   "anterior": "55.7",
-   "pares_con_max_out": [
-    "AUDUSD",
-    "EURUSD",
-    "NZDUSD",
-    "USDCAD",
-    "USDMXN"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-18T15:00Z",
-   "divisa": "USD",
-   "evento": "Revised UoM Inflation Expectations",
-   "tipo": "data",
-   "impacto": "medium",
-   "consenso": null,
-   "anterior": "3.5%",
-   "pares_con_max_out": [
-    "AUDUSD",
-    "EURUSD",
-    "NZDUSD",
-    "USDCAD",
-    "USDMXN"
-   ],
-   "pasado": true
+   "pasado": false
   }
  ]
 }

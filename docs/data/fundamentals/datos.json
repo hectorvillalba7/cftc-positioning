@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T00:32Z",
+ "generado": "2026-12-21T05:45Z",
  "datos": [
   {
    "event_id": "2026-12-18_USD_michigan-consumer-sentiment",
@@ -206,7 +206,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.07296,
-      1.0694
+      1.0694,
+      1.06918,
+      1.06689,
+      1.06712,
+      1.06918
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -237,7 +241,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.07296,
-      1.0694
+      1.0694,
+      1.06918,
+      1.06689,
+      1.06712,
+      1.06918
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
