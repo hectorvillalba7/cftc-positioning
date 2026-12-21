@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T15:29Z",
+ "generado": "2026-12-21T23:03Z",
  "datos": [
   {
    "event_id": "2026-12-21_EUR_consumer-confidence",
@@ -16,7 +16,21 @@
    "sorpresa_bruta": 0.9,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.07204,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.07032,
+      1.07021
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-21_USD_chicago-fed-national-activity-index",
@@ -33,7 +47,34 @@
    "sorpresa_bruta": -0.35,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.07078,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.07124,
+      1.07032
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.977,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      19.95261,
+      19.9493
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    }
+   ]
   },
   {
    "event_id": "2026-12-21_GBP_cbi-distributive-trades",
