@@ -1,6 +1,136 @@
 {
- "generado": "2026-12-22T03:56Z",
+ "generado": "2026-12-22T19:23Z",
  "datos": [
+  {
+   "event_id": "2026-12-22_USD_cb-consumer-confidence",
+   "divisa": "USD",
+   "tipo": "data",
+   "dato": "CB Consumer Confidence",
+   "publicado": "2026-12-22T15:00Z",
+   "impacto": "medium",
+   "unidad": null,
+   "real": 92.2,
+   "consenso": 101.6,
+   "anterior": 102.4,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -9.4,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-22_CAD_new-housing-price-index-mom",
+   "divisa": "CAD",
+   "tipo": "data",
+   "dato": "New Housing Price Index MoM",
+   "publicado": "2026-12-22T13:30Z",
+   "impacto": "medium",
+   "unidad": "%",
+   "real": -0.2,
+   "consenso": -0.1,
+   "anterior": -0.2,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -0.1,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-22_EUR_spain-balance-of-trade",
+   "divisa": "EUR",
+   "tipo": "data",
+   "dato": "Spain Balance of Trade",
+   "publicado": "2026-12-22T09:00Z",
+   "impacto": "medium",
+   "unidad": "€ B",
+   "real": -8026999999.999999,
+   "consenso": -6900000000.0,
+   "anterior": -7820000000.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": -1126999999.999999,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.07135,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.0717,
+      1.07021
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
+  },
+  {
+   "event_id": "2026-12-22_CHF_current-account",
+   "divisa": "CHF",
+   "tipo": "data",
+   "dato": "Current Account",
+   "publicado": "2026-12-22T08:00Z",
+   "impacto": "medium",
+   "unidad": "CHF B",
+   "real": 20300000000.0,
+   "consenso": 18000000000.0,
+   "anterior": 19300000000.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 2300000000.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-22_GBP_current-account",
+   "divisa": "GBP",
+   "tipo": "data",
+   "dato": "Current Account",
+   "publicado": "2026-12-22T07:00Z",
+   "impacto": "medium",
+   "unidad": "£ B",
+   "real": -14000000000.0,
+   "consenso": -20100000000.0,
+   "anterior": -14000000000.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 6100000000.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
+  {
+   "event_id": "2026-12-22_EUR_new-car-registrations-yoy",
+   "divisa": "EUR",
+   "tipo": "data",
+   "dato": "New Car Registrations YoY",
+   "publicado": "2026-12-22T05:00Z",
+   "impacto": "medium",
+   "unidad": "%",
+   "real": 7.8,
+   "consenso": 7.5,
+   "anterior": 2.6,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 0.3,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.06883,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.06906,
+      1.0717
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    }
+   ]
+  },
   {
    "event_id": "2026-12-21_EUR_consumer-confidence",
    "divisa": "EUR",
@@ -24,6 +154,10 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.07032,
+      1.07021,
+      1.06929,
+      1.06906,
+      1.0717,
       1.07021
      ],
      "moved_with_surprise": false,
@@ -55,7 +189,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.07124,
-      1.07032
+      1.07032,
+      1.07021,
+      1.06929,
+      1.06906,
+      1.0717
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -68,11 +206,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.95261,
-      19.9493
+      19.9493,
+      19.949,
+      19.954,
+      19.967,
+      19.99
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     }
    ]
   },
