@@ -63,3 +63,6 @@
 {"as_of": "2026-12-21T16:41:04Z", "bank": "BCE", "policy_rate": 2.5, "yield_2y": 2.9694, "gap_bp": 46.9, "observed_on": "2026-12-18", "source": "ecb('YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y',) / ecb('FM/D.U2.EUR.4F.KR.DFR.LEV',)"}
 {"as_of": "2026-12-21T16:41:04Z", "bank": "BoJ", "policy_rate": 1.5, "yield_2y": 1.87, "gap_bp": 37.0, "observed_on": "2026-12-18", "source": "mof() / calendario: BoJ Interest Rate Decision (2026-12-18_JPY_boj-interest-rate-decision)"}
 {"as_of": "2026-12-21T16:41:04Z", "bank": "BoC", "policy_rate": 2.75, "yield_2y": 3.14, "gap_bp": 39.0, "observed_on": "2026-12-14", "source": "valet('BD.CDN.2YR.DQ.YLD',) / valet('V39079',)"}
+{"as_of": "2026-12-22T14:49:37Z", "bank": "Fed", "policy_rate": 4.125, "yield_2y": 4.81, "gap_bp": 68.5, "observed_on": "2026-12-18", "source": "fred('DGS2',) / fred_mid('DFEDTARL', 'DFEDTARU')"}
+{"as_of": "2026-12-22T14:49:37Z", "bank": "BoJ", "policy_rate": 1.5, "yield_2y": 1.871, "gap_bp": 37.1, "observed_on": "2026-12-21", "source": "mof() / calendario: BoJ Interest Rate Decision (2026-12-18_JPY_boj-interest-rate-decision)"}
+{"as_of": "2026-12-22T14:49:37Z", "bank": "BoC", "policy_rate": 2.75, "yield_2y": 3.13, "gap_bp": 38.0, "observed_on": "2026-12-15", "source": "valet('BD.CDN.2YR.DQ.YLD',) / valet('V39079',)"}
