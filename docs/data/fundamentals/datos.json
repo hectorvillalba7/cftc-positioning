@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T00:31Z",
+ "generado": "2026-12-23T07:17Z",
  "datos": [
   {
    "event_id": "2026-12-22_USD_cb-consumer-confidence",
@@ -85,7 +85,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.0717,
-      1.07021
+      1.07021,
+      1.07055,
+      1.07032,
+      1.06986,
+      1.06815
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -150,7 +154,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.06906,
-      1.0717
+      1.0717,
+      1.07021,
+      1.07055,
+      1.07032,
+      1.06986
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
