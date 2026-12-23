@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T15:18Z",
+ "generado": "2026-12-23T15:08Z",
  "pares_con_max_out": [
   "AUDUSD",
   "EURUSD",
@@ -317,8 +317,8 @@
   },
   "EURUSD": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:EURUSD:20261222T1518Z",
-   "as_of": "2026-12-22T15:18:00Z",
+   "record_id": "pair_verdict:EURUSD:20261223T1508Z",
+   "as_of": "2026-12-23T15:08:00Z",
    "model": "claude-sonnet-5-6",
    "prompt_version": "0.2",
    "sources": [
@@ -331,10 +331,42 @@
      "snapshot": null
     },
     {
-     "id": "EUR-s1",
-     "kind": "calendar",
-     "title": "Calendario Myfxbook: datos publicados de EUR",
-     "url": "https://www.myfxbook.com/forex-economic-calendar",
+     "id": "USD-s17",
+     "kind": "news",
+     "title": "investingLive, noticias: US November core PCE price index 3.4% y/y vs 3.4% expected",
+     "url": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/",
+     "published_at": "2026-12-23T13:32:52Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s16",
+     "kind": "news",
+     "title": "Investing.com, forex: U.S. dollar firms after hotter-than-expected inflation data",
+     "url": "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
+     "published_at": "2026-12-23T14:39:52Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s18",
+     "kind": "news",
+     "title": "investingLive, noticias: US Durable Goods for the month of November -1.6% vs -0.6% estimate",
+     "url": "https://investinglive.com/news/us-durable-goods-for-the-month-of-november-0-6-vs-0-6-estimate/",
+     "published_at": "2026-12-23T13:32:01Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s15",
+     "kind": "news",
+     "title": "investingLive, noticias: US November new home sales 562K vs 650K expected",
+     "url": "https://investinglive.com/news/us-november-new-home-sales-562k-vs-650k-expected/",
+     "published_at": "2026-12-23T15:00:18Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s3",
+     "kind": "market_data",
+     "title": "Bono a 2 años frente al tipo oficial (Fed)",
+     "url": null,
      "published_at": null,
      "snapshot": null
     },
@@ -355,75 +387,19 @@
      "snapshot": null
     },
     {
-     "id": "EUR-s16",
+     "id": "USD-s30",
+     "kind": "news",
+     "title": "Investing.com, forex: Dollar flat near 21-month high a day ahead of key U.S. inflation data",
+     "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-21month-high-won-reverses-gains-5099481",
+     "published_at": "2026-12-22T20:15:50Z",
+     "snapshot": null
+    },
+    {
+     "id": "EUR-s19",
      "kind": "news",
      "title": "investingLive, bancos centrales: ECB could raise rates again as soon as March, says Goldman Sachs Asset Management",
      "url": "https://investinglive.com/central-banks/ecb-could-raise-rates-again-as-soon-as-march-says-goldman-sachs-asset-management/",
      "published_at": "2026-12-22T01:48:07Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s1",
-     "kind": "calendar",
-     "title": "Calendario Myfxbook: datos publicados de USD",
-     "url": "https://www.myfxbook.com/forex-economic-calendar",
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "USD-s3",
-     "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial (Fed)",
-     "url": null,
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "USD-s15",
-     "kind": "news",
-     "title": "investingLive, noticias: US December consumer confidence 92.2 vs 102.0 expected",
-     "url": "https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/",
-     "published_at": "2026-12-22T15:00:11Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s16",
-     "kind": "news",
-     "title": "investingLive, noticias: US holiday sales up 5.7% in Mastercard data, the best since 2022",
-     "url": "https://investinglive.com/news/us-holiday-sales-up-5-7-in-mastercard-data-the-best-since-2022/",
-     "published_at": "2026-12-22T13:49:19Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s17",
-     "kind": "news",
-     "title": "Investing.com, forex: Dollar stabilizes around 21-month peak ahead of U.S. inflation data",
-     "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-21month-high-won-reverses-gains-5099481",
-     "published_at": "2026-12-22T12:53:27Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s27",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: Fed has room for two rate hikes in 2027, Goldman Sachs Asset Management says",
-     "url": "https://investinglive.com/central-banks/fed-has-room-for-two-rate-hikes-in-2027-goldman-sachs-asset-management-says/",
-     "published_at": "2026-12-21T22:22:01Z",
-     "snapshot": null
-    },
-    {
-     "id": "tipos",
-     "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial",
-     "url": null,
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "agenda",
-     "kind": "calendar",
-     "title": "Agenda Forex Factory de EUR y USD",
-     "url": "https://www.forexfactory.com/calendar",
-     "published_at": null,
      "snapshot": null
     },
     {
@@ -457,103 +433,75 @@
     }
    ],
    "crowded_side": "short",
-   "motive": "Fed halcona, con subidas descontadas y tipos muy por encima de los del BCE, frente a una eurozona débil (Alemania, sector exterior, consumo).",
+   "motive": "Fed halcona con inflación alta y tipos muy por encima de los del BCE, frente a una eurozona débil (Alemania, industria, consumo y sector exterior).",
    "motive_state": "stalling",
    "evidence": [
     {
+     "block": "data",
+     "text": "PCE núcleo en línea (3,4% interanual), general 3,8% frente a 3,7% y el dólar se afirma. Pero bienes duraderos (-1,6% vs. -0,6%) y viviendas nuevas (562K vs. 650K) decepcionan: apoyo mixto, sin giro claro.",
+     "source_ids": [
+      "USD-s17",
+      "USD-s16",
+      "USD-s18",
+      "USD-s15"
+     ]
+    },
+    {
      "block": "central_bank",
-     "text": "Fed y BCE sin cambio de postura. El 2 años de EE. UU. está 69 pb sobre el tipo oficial; el del BCE, 47 pb sobre 2,50% (unos 22 pb sobre el depósito). El dólar conserva ventaja, pero no hay novedad de la Fed.",
+     "text": "Sin guía nueva de la Fed ni del BCE. El 2 años supera al oficial en 73,5 pb en EE. UU. y en 25 pb en el BCE: el diferencial esperado sigue a favor del dólar.",
      "source_ids": [
       "USD-s3",
       "EUR-s2",
-      "EUR-s8",
-      "tipos"
+      "EUR-s8"
      ]
     },
     {
      "block": "data",
-     "text": "EE. UU. mixto: confianza CB 92,2 (102 esperado) y vivienda muy débil, pero ventas navideñas y grupo de control firmes. En la eurozona, déficit comercial y ZEW decepcionan.",
+     "text": "Señales cruzadas: Michigan (18-dic) favorecía al dólar y el precio no lo siguió, señal de giro débil. La vivienda de EE. UU. floja (17-dic) sí fue seguida en contra de los cortos, pero después el par ha vuelto a caer.",
      "source_ids": [
-      "USD-s15",
-      "USD-s16",
-      "USD-s1",
-      "EUR-s1"
-     ]
-    },
-    {
-     "block": "data",
-     "text": "Señales mezcladas: Michigan y el IPC de la eurozona favorecían al corto y el precio no los siguió; la vivienda de EE. UU. del día 17 iba en contra y el precio la siguió. Las ventas minoristas quedaron en «wait».",
-     "source_ids": [
-      "reacciones"
+      "reacciones",
+      "precio"
      ]
     },
     {
      "block": "narrative",
-     "text": "El tema de la Fed halcona está maduro: dólar cerca de máximos de 21 meses y unas dos subidas en precio según GSAM. El riesgo está en la decepción. En Europa se habla de otra subida del BCE antes de marzo.",
+     "text": "La Fed halcona es un tema maduro y muy conocido. En el euro, se plantea otra subida del BCE en marzo, pero la debilidad alemana y exterior limita su apoyo.",
      "source_ids": [
-      "USD-s17",
-      "USD-s27",
-      "EUR-s16"
+      "USD-s30",
+      "EUR-s19"
      ]
     }
    ],
    "priced_in": {
-    "level": "fully",
+    "level": "partly",
     "rates": [],
     "gauges": [
      {
       "bank": "BCE",
-      "policy_rate": 2.5,
-      "yield_2y": 2.9694,
-      "gap_bp": 46.9,
-      "observed_on": "2026-12-18",
+      "policy_rate": 2.75,
+      "yield_2y": 3.0003,
+      "gap_bp": 25.0,
+      "observed_on": "2026-12-22",
       "source": "docs/data/fundamentals/tipos.json"
      },
      {
       "bank": "Fed",
       "policy_rate": 4.125,
-      "yield_2y": 4.81,
-      "gap_bp": 68.5,
-      "observed_on": "2026-12-18",
+      "yield_2y": 4.86,
+      "gap_bp": 73.5,
+      "observed_on": "2026-12-21",
       "source": "docs/data/fundamentals/tipos.json"
      }
     ],
     "price_already_moved": true,
-    "price_note": "EURUSD está en el 2,9% de su rango de 52 semanas (-6,58% en 13 semanas, -0,69% desde el max out). Con el 2 años de EE. UU. 69 pb sobre el oficial (dato del día 18) y las subidas ya en precio, confirmar el motivo aporta poco."
+    "price_note": "Par en mínimo de 52 semanas (-6,78% en 13 semanas; -1,05% desde el max out) y subidas de la Fed en la brecha. Pero sigue extendiéndose y la brecha subió a 73,5 pb (día 21): aún no hay mal precio claro. Rebajo de «totalmente» a «en parte»."
    },
-   "catalyst": {
-    "event_id": "2026-12-23_USD_core-pce-price-index-m-m",
-    "date": "2026-12-23",
-    "currency": "USD",
-    "name": "Core PCE Price Index m/m",
-    "outcomes": [
-     {
-      "case": "Por encima del 0,2% y EURUSD no se extiende a la baja o recupera el nivel previo",
-      "reading": "Buena noticia para el dólar con mal precio: rumor y hecho, señal de giro.",
-      "action": "enter_after_event"
-     },
-     {
-      "case": "En línea (0,2%) y EURUSD no marca continuidad bajista",
-      "reading": "El motivo ya estaba descontado; cabe toma de beneficios en los cortos.",
-      "action": "enter_after_event"
-     },
-     {
-      "case": "Por debajo del 0,2% y EURUSD sube siguiendo el dato",
-      "reading": "Cuestiona las subidas de la Fed y empieza a girar el motivo del lado corto.",
-      "action": "join_reversal"
-     },
-     {
-      "case": "En línea o por encima y EURUSD extiende la caída y la mantiene",
-      "reading": "El mercado aún premia el motivo; no toca ir contra los cortos.",
-      "action": "wait"
-     }
-    ]
-   },
-   "scenario": 2,
-   "scenario_reason": "El motivo sigue en pie pero estancado y ya está en la brecha y en el precio; el PCE núcleo de mañana permite comprobar si una confirmación aún empuja el par. Frente a ayer, pesa que las subidas de la Fed se ven ya en precio. No es giro confirmado.",
+   "catalyst": null,
+   "scenario": 1,
+   "scenario_reason": "El motivo sigue en pie, aunque estancado, y el par aún marca mínimos. El PCE y el PIB de la agenda ya salieron hoy a las 13:30Z, así que no queda catalizador próximo: toca esperar.",
    "sheet_ids": [
-    "currency_sheet:EUR:20261222T1515Z",
-    "currency_sheet:USD:20261222T1515Z"
+    "currency_sheet:EUR:20261223T1505Z",
+    "currency_sheet:USD:20261223T1505Z"
    ]
   },
   "NZDUSD": {
@@ -1078,8 +1026,8 @@
   },
   "USDMXN": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:USDMXN:20261222T1518Z",
-   "as_of": "2026-12-22T15:18:00Z",
+   "record_id": "pair_verdict:USDMXN:20261223T1508Z",
+   "as_of": "2026-12-23T15:08:00Z",
    "model": "claude-sonnet-5-6",
    "prompt_version": "0.2",
    "sources": [
@@ -1092,51 +1040,19 @@
      "snapshot": null
     },
     {
-     "id": "reacciones",
+     "id": "USD-s3",
      "kind": "market_data",
-     "title": "Reacción de USDMXN tras los datos (regla del NewsPivot)",
+     "title": "Bono a 2 años frente al tipo oficial (Fed)",
      "url": null,
      "published_at": null,
      "snapshot": null
     },
     {
-     "id": "USD-s1",
-     "kind": "calendar",
-     "title": "Calendario Myfxbook: datos publicados de USD",
-     "url": "https://www.myfxbook.com/forex-economic-calendar",
+     "id": "tipos",
+     "kind": "market_data",
+     "title": "Bono a 2 años frente al tipo oficial",
+     "url": null,
      "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "USD-s15",
-     "kind": "news",
-     "title": "investingLive, noticias: US December consumer confidence 92.2 vs 102.0 expected",
-     "url": "https://investinglive.com/news/us-december-consumer-confidence-vs-102-0-expected/",
-     "published_at": "2026-12-22T15:00:11Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s16",
-     "kind": "news",
-     "title": "investingLive, noticias: US holiday sales up 5.7% in Mastercard data, the best since 2022",
-     "url": "https://investinglive.com/news/us-holiday-sales-up-5-7-in-mastercard-data-the-best-since-2022/",
-     "published_at": "2026-12-22T13:49:19Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s17",
-     "kind": "news",
-     "title": "Investing.com, forex: Dollar stabilizes around 21-month peak ahead of U.S. inflation data",
-     "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-21month-high-won-reverses-gains-5099481",
-     "published_at": "2026-12-22T12:53:27Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s27",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: Fed has room for two rate hikes in 2027, Goldman Sachs Asset Management says",
-     "url": "https://investinglive.com/central-banks/fed-has-room-for-two-rate-hikes-in-2027-goldman-sachs-asset-management-says/",
-     "published_at": "2026-12-21T22:22:01Z",
      "snapshot": null
     },
     {
@@ -1148,9 +1064,49 @@
      "snapshot": null
     },
     {
-     "id": "tipos",
+     "id": "USD-s15",
+     "kind": "news",
+     "title": "investingLive, noticias: US November new home sales 562K vs 650K expected",
+     "url": "https://investinglive.com/news/us-november-new-home-sales-562k-vs-650k-expected/",
+     "published_at": "2026-12-23T15:00:18Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s16",
+     "kind": "news",
+     "title": "Investing.com, forex: U.S. dollar firms after hotter-than-expected inflation data",
+     "url": "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
+     "published_at": "2026-12-23T14:39:52Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s17",
+     "kind": "news",
+     "title": "investingLive, noticias: US November core PCE price index 3.4% y/y vs 3.4% expected",
+     "url": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/",
+     "published_at": "2026-12-23T13:32:52Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s18",
+     "kind": "news",
+     "title": "investingLive, noticias: US Durable Goods for the month of November -1.6% vs -0.6% estimate",
+     "url": "https://investinglive.com/news/us-durable-goods-for-the-month-of-november-0-6-vs-0-6-estimate/",
+     "published_at": "2026-12-23T13:32:01Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s30",
+     "kind": "news",
+     "title": "Investing.com, forex: Dollar flat near 21-month high a day ahead of key U.S. inflation data",
+     "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-21month-high-won-reverses-gains-5099481",
+     "published_at": "2026-12-22T20:15:50Z",
+     "snapshot": null
+    },
+    {
+     "id": "reacciones",
      "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial",
+     "title": "Reacción de USDMXN tras los datos (regla del NewsPivot)",
      "url": null,
      "published_at": null,
      "snapshot": null
@@ -1231,40 +1187,42 @@
     }
    ],
    "crowded_side": "long",
-   "motive": "Dólar impulsado por una Fed halcona (subida en diciembre y más alzas descontadas) frente a un peso sin narrativa propia, con consumo débil y Banxico neutral.",
+   "motive": "Dólar impulsado por una Fed halcona (subida en diciembre y más alzas descontadas) con inflación alta, frente a un peso sin narrativa propia, con consumo débil y Banxico neutral.",
    "motive_state": "stalling",
    "evidence": [
     {
-     "block": "data",
-     "text": "Michigan (18 dic) salió mejor de lo esperado y el precio no lo siguió o volvió atrás: señal de giro definitiva. El 16 dic, el grupo de control de ventas dio la misma señal, aunque el titular salió en línea.",
-     "source_ids": [
-      "reacciones",
-      "USD-s1"
-     ]
-    },
-    {
-     "block": "data",
-     "text": "Los datos de EE. UU. se enfrían: confianza CB en 92,2 frente a 102 esperado, además de sorpresas negativas en vivienda e industria. Aguantan el gasto y las peticiones iniciales de paro.",
-     "source_ids": [
-      "USD-s15",
-      "USD-s16",
-      "USD-s1"
-     ]
-    },
-    {
      "block": "central_bank",
-     "text": "La Fed sigue halcona y sin cambios, con el 2 años 69 pb sobre el tipo oficial. GSAM ve unas dos subidas ya en precio para 2027: es repetición, no novedad. Banxico mantuvo el 6,25 %, en línea.",
+     "text": "La Fed no cambia de postura y la brecha del 2 años sube de 68,5 a 73,5 pb: el mercado sigue descontando subidas. Banxico mantiene el 6,25 %, en línea, sin guía nueva.",
      "source_ids": [
+      "USD-s3",
       "tipos",
-      "USD-s27",
       "MXN-s1"
      ]
     },
     {
-     "block": "narrative",
-     "text": "La narrativa de la Fed halcona, con el dólar cerca de máximos de 21 meses, está madura; el riesgo está en la decepción. El peso no tiene un tema claro.",
+     "block": "data",
+     "text": "PCE núcleo en línea (3,4 % interanual) y general algo alto (3,8 % vs. 3,7 %), con el dólar más firme. En contra, bienes duraderos (-1,6 % vs. -0,6 %) y viviendas nuevas (562K vs. 650K) decepcionan.",
      "source_ids": [
-      "USD-s17"
+      "USD-s16",
+      "USD-s17",
+      "USD-s18",
+      "USD-s15"
+     ]
+    },
+    {
+     "block": "data",
+     "text": "Michigan favorable al dólar (18 dic) dejó señal de giro definitiva. El resto de paquetes recientes marca espera, y la decisión de Banxico, vigilar toma de beneficios. Aún no hay señal del PCE de hoy.",
+     "source_ids": [
+      "reacciones"
+     ]
+    },
+    {
+     "block": "narrative",
+     "text": "La narrativa de Fed halcona e inflación alta mantiene al dólar cerca de máximos de 21 meses, pero es un tema maduro, más sensible a decepciones que a confirmaciones. El peso sigue sin narrativa clara.",
+     "source_ids": [
+      "USD-s16",
+      "USD-s30",
+      "MXN-s1"
      ]
     }
    ],
@@ -1275,43 +1233,21 @@
      {
       "bank": "Fed",
       "policy_rate": 4.125,
-      "yield_2y": 4.81,
-      "gap_bp": 68.5,
-      "observed_on": "2026-12-18",
+      "yield_2y": 4.86,
+      "gap_bp": 73.5,
+      "observed_on": "2026-12-21",
       "source": "docs/data/fundamentals/tipos.json"
      }
     ],
     "price_already_moved": true,
-    "price_note": "USDMXN en 19,94, al 94,8 % del rango de 52 semanas, con +4 % en 4 semanas y +1,33 % desde el primer max out. La brecha de la Fed (+69 pb) ya descuenta subidas; de Banxico no hay bono a 2 años."
+    "price_note": "USDMXN en 19,97, al 95,7 % del rango de 52 semanas, +2,71 % en 4 semanas y +1,48 % desde el primer max out. La brecha de la Fed (+73,5 pb) ya descuenta subidas; no hay bono a 2 años de Banxico."
    },
-   "catalyst": {
-    "event_id": "2026-12-23_USD_core-pce-price-index-m-m",
-    "date": "2026-12-23",
-    "currency": "USD",
-    "name": "Core PCE Price Index m/m",
-    "outcomes": [
-     {
-      "case": "Por encima del 0,2 % o en línea, y USDMXN no se extiende o vuelve atrás",
-      "reading": "El motivo halcón está agotado: buena noticia o confirmación con mal precio. Rumor y hecho.",
-      "action": "enter_after_event"
-     },
-     {
-      "case": "Por encima del 0,2 % y USDMXN sube con continuidad",
-      "reading": "La tesis de subidas de la Fed todavía empuja al dólar; no toca ir en contra.",
-      "action": "wait"
-     },
-     {
-      "case": "Por debajo del 0,2 % y USDMXN cae y no recupera",
-      "reading": "Se debilita la trayectoria de subidas y se suma a los datos flojos: el motivo empieza a girarse.",
-      "action": "join_reversal"
-     }
-    ]
-   },
-   "scenario": 2,
-   "scenario_reason": "El motivo está descontado y se estanca, pero la Fed no ha cambiado, así que aún no hay giro confirmado. El PCE núcleo de mañana permite comprobar si un dato favorable o en línea ya no extiende el par.",
+   "catalyst": null,
+   "scenario": 1,
+   "scenario_reason": "El motivo está descontado pero no se ha girado. La agenda solo trae datos de hoy a las 13:30Z, ya pasados, así que no queda un catalizador próximo: toca esperar y vigilar cómo cierra el precio tras el PCE.",
    "sheet_ids": [
-    "currency_sheet:USD:20261222T1515Z",
-    "currency_sheet:MXN:20261222T1515Z"
+    "currency_sheet:USD:20261223T1505Z",
+    "currency_sheet:MXN:20261223T1505Z"
    ]
   }
  }
