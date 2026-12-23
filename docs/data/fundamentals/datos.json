@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T19:23Z",
+ "generado": "2026-12-23T00:31Z",
  "datos": [
   {
    "event_id": "2026-12-22_USD_cb-consumer-confidence",
@@ -16,7 +16,34 @@
    "sorpresa_bruta": -9.4,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.07112,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.07055,
+      1.07032
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.94094,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      19.9646,
+      19.952
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-22_CAD_new-housing-price-index-mom",
