@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T07:17Z",
+ "generado": "2026-12-23T15:49Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
@@ -30,7 +30,7 @@
    "pares_con_max_out": [
     "USDCAD"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-23T13:30Z",
@@ -47,7 +47,7 @@
     "USDCAD",
     "USDMXN"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-23T13:30Z",
@@ -64,7 +64,7 @@
     "USDCAD",
     "USDMXN"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-23T13:30Z",
@@ -81,7 +81,7 @@
     "USDCAD",
     "USDMXN"
    ],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-24T01:05Z",
