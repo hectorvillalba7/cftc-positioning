@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T17:46Z",
+ "generado": "2026-12-24T22:59Z",
  "datos": [
   {
    "event_id": "2026-12-24_EUR_spain-consumer-confidence",
@@ -16,7 +16,21 @@
    "sorpresa_bruta": 4.2,
    "sorpresa_sigma": null,
    "sigma_n": 1,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.06849,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.07043,
+      1.07124
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    }
+   ]
   },
   {
    "event_id": "2026-12-23_USD_new-home-sales",
