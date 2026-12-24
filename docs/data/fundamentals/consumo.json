@@ -1,47 +1,21 @@
 {
- "generado": "2026-12-23T15:08Z",
+ "generado": "2026-12-24T15:03Z",
  "nota": "Coste equivalente = estimación de Claude Code a precio de API. Con la suscripción no se paga: sirve para comparar lecturas y calibrar qué parte del límite semanal consume cada una.",
- "lecturas": 35,
- "lecturas_completas": 15,
+ "lecturas": 37,
+ "lecturas_completas": 16,
  "media_por_lectura_completa": {
-  "input_tokens": 22.1333,
-  "output_tokens": 27795.0667,
-  "cache_read_input_tokens": 74787.8,
-  "coste_equivalente_usd": 0.6702
+  "input_tokens": 21.875,
+  "output_tokens": 27833.1875,
+  "cache_read_input_tokens": 72742.5625,
+  "coste_equivalente_usd": 0.6717
  },
  "media_por_lectura_de_veredictos": {
-  "ok": 4.5,
-  "input_tokens": 9.25,
-  "output_tokens": 13171.0,
-  "coste_equivalente_usd": 0.3457
+  "ok": 4.4118,
+  "input_tokens": 9.0588,
+  "output_tokens": 12883.7059,
+  "coste_equivalente_usd": 0.3392
  },
  "ultimas": [
-  {
-   "agente": "fichas",
-   "run_id": "20261207T2057Z",
-   "fecha": "2026-12-07",
-   "llamadas": 9,
-   "ok": 9,
-   "input_tokens": 22,
-   "output_tokens": 26299,
-   "cache_read_input_tokens": 86374,
-   "cache_creation_input_tokens": 91777,
-   "coste_equivalente_usd": 0.6388,
-   "errores": 0
-  },
-  {
-   "agente": "veredictos",
-   "run_id": "20261207T2100Z",
-   "fecha": "2026-12-07",
-   "llamadas": 6,
-   "ok": 6,
-   "input_tokens": 12,
-   "output_tokens": 17933,
-   "cache_read_input_tokens": 26455,
-   "cache_creation_input_tokens": 68899,
-   "coste_equivalente_usd": 0.4576,
-   "errores": 0
-  },
   {
    "agente": "fichas",
    "run_id": "20261208T1941Z",
@@ -404,6 +378,32 @@
    "cache_read_input_tokens": 5290,
    "cache_creation_input_tokens": 28177,
    "coste_equivalente_usd": 0.1794,
+   "errores": 0
+  },
+  {
+   "agente": "fichas",
+   "run_id": "20261224T1500Z",
+   "fecha": "2026-12-24",
+   "llamadas": 9,
+   "ok": 9,
+   "input_tokens": 18,
+   "output_tokens": 28405,
+   "cache_read_input_tokens": 42064,
+   "cache_creation_input_tokens": 101414,
+   "coste_equivalente_usd": 0.694,
+   "errores": 0
+  },
+  {
+   "agente": "veredictos",
+   "run_id": "20261224T1503Z",
+   "fecha": "2026-12-24",
+   "llamadas": 3,
+   "ok": 3,
+   "input_tokens": 6,
+   "output_tokens": 8287,
+   "cache_read_input_tokens": 10580,
+   "cache_creation_input_tokens": 37783,
+   "coste_equivalente_usd": 0.2351,
    "errores": 0
   }
  ]
