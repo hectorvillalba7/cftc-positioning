@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T10:27Z",
+ "generado": "2026-12-24T17:46Z",
  "datos": [
   {
    "event_id": "2026-12-24_EUR_spain-consumer-confidence",
@@ -41,7 +41,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.06792,
-      1.06803
+      1.06803,
+      1.06906,
+      1.06918,
+      1.0686,
+      1.07043
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -54,7 +58,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.43604,
-      1.43652
+      1.43652,
+      1.43521,
+      1.43536,
+      1.43626,
+      1.434
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -67,10 +75,14 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       19.843,
-      19.89
+      19.89,
+      19.9179,
+      19.918,
+      19.99467,
+      19.89948
      ],
-     "moved_with_surprise": false,
-     "recrossed_pivot": false,
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
      "signal": "reversal_signal"
     }
    ]
@@ -98,7 +110,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.06792,
-      1.06803
+      1.06803,
+      1.06906,
+      1.06918,
+      1.0686,
+      1.07043
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -111,7 +127,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.43604,
-      1.43652
+      1.43652,
+      1.43521,
+      1.43536,
+      1.43626,
+      1.434
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -124,11 +144,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.843,
-      19.89
+      19.89,
+      19.9179,
+      19.918,
+      19.99467,
+      19.89948
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     }
    ]
   },
