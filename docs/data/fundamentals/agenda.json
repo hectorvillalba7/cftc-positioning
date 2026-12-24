@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T02:41Z",
+ "generado": "2026-12-24T10:27Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
@@ -84,7 +84,7 @@
    "pasado": true
   },
   {
-   "cuando": "2026-12-24T01:05Z",
+   "cuando": "2026-12-24T03:44Z",
    "divisa": "JPY",
    "evento": "BOJ Gov Ueda Speaks",
    "tipo": "speech",

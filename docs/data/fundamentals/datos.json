@@ -1,6 +1,23 @@
 {
- "generado": "2026-12-24T02:41Z",
+ "generado": "2026-12-24T10:27Z",
  "datos": [
+  {
+   "event_id": "2026-12-24_EUR_spain-consumer-confidence",
+   "divisa": "EUR",
+   "tipo": "data",
+   "dato": "Spain Consumer Confidence",
+   "publicado": "2026-12-24T10:15Z",
+   "impacto": "medium",
+   "unidad": null,
+   "real": 85.3,
+   "consenso": 81.1,
+   "anterior": 78.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 4.2,
+   "sorpresa_sigma": null,
+   "sigma_n": 1,
+   "reacciones": []
+  },
   {
    "event_id": "2026-12-23_USD_new-home-sales",
    "divisa": "USD",
@@ -138,7 +155,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       1.43863,
-      1.43604
+      1.43604,
+      1.43652,
+      1.43521,
+      1.43536,
+      1.43626
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -169,11 +190,32 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.06712,
-      1.06792
+      1.06792,
+      1.06803,
+      1.06906,
+      1.06918,
+      1.0686
      ],
-     "moved_with_surprise": false,
+     "moved_with_surprise": true,
      "recrossed_pivot": false,
-     "signal": "wait"
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.43752,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.43863,
+      1.43604,
+      1.43652,
+      1.43521,
+      1.43536,
+      1.43626
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
     },
     {
      "pair": "USDMXN",
@@ -182,7 +224,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       20.07172,
-      19.843
+      19.843,
+      19.89,
+      19.9179,
+      19.918,
+      19.99467
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -213,7 +259,28 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       1.06712,
-      1.06792
+      1.06792,
+      1.06803,
+      1.06906,
+      1.06918,
+      1.0686
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.43752,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      1.43863,
+      1.43604,
+      1.43652,
+      1.43521,
+      1.43536,
+      1.43626
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -226,7 +293,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       20.07172,
-      19.843
+      19.843,
+      19.89,
+      19.9179,
+      19.918,
+      19.99467
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -257,7 +328,28 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       1.06712,
-      1.06792
+      1.06792,
+      1.06803,
+      1.06906,
+      1.06918,
+      1.0686
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.43752,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      1.43863,
+      1.43604,
+      1.43652,
+      1.43521,
+      1.43536,
+      1.43626
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -270,7 +362,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       20.07172,
-      19.843
+      19.843,
+      19.89,
+      19.9179,
+      19.918,
+      19.99467
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -301,11 +397,32 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.06712,
-      1.06792
+      1.06792,
+      1.06803,
+      1.06906,
+      1.06918,
+      1.0686
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.43752,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.43863,
+      1.43604,
+      1.43652,
+      1.43521,
+      1.43536,
+      1.43626
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "USDMXN",
@@ -314,7 +431,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       20.07172,
-      19.843
+      19.843,
+      19.89,
+      19.9179,
+      19.918,
+      19.99467
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -345,7 +466,28 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       1.06712,
-      1.06792
+      1.06792,
+      1.06803,
+      1.06906,
+      1.06918,
+      1.0686
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.43752,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      1.43863,
+      1.43604,
+      1.43652,
+      1.43521,
+      1.43536,
+      1.43626
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -358,7 +500,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       20.07172,
-      19.843
+      19.843,
+      19.89,
+      19.9179,
+      19.918,
+      19.99467
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -389,11 +535,32 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.06712,
-      1.06792
+      1.06792,
+      1.06803,
+      1.06906,
+      1.06918,
+      1.0686
      ],
-     "moved_with_surprise": false,
+     "moved_with_surprise": true,
      "recrossed_pivot": false,
-     "signal": "wait"
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.43752,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.43863,
+      1.43604,
+      1.43652,
+      1.43521,
+      1.43536,
+      1.43626
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
     },
     {
      "pair": "USDMXN",
@@ -402,7 +569,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       20.07172,
-      19.843
+      19.843,
+      19.89,
+      19.9179,
+      19.918,
+      19.99467
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -433,11 +604,32 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.06712,
-      1.06792
+      1.06792,
+      1.06803,
+      1.06906,
+      1.06918,
+      1.0686
      ],
-     "moved_with_surprise": false,
+     "moved_with_surprise": true,
      "recrossed_pivot": false,
-     "signal": "wait"
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.43752,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.43863,
+      1.43604,
+      1.43652,
+      1.43521,
+      1.43536,
+      1.43626
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
     },
     {
      "pair": "USDMXN",
@@ -446,7 +638,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       20.07172,
-      19.843
+      19.843,
+      19.89,
+      19.9179,
+      19.918,
+      19.99467
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -477,7 +673,28 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       1.06712,
-      1.06792
+      1.06792,
+      1.06803,
+      1.06906,
+      1.06918,
+      1.0686
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.43752,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      1.43863,
+      1.43604,
+      1.43652,
+      1.43521,
+      1.43536,
+      1.43626
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -490,7 +707,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       20.07172,
-      19.843
+      19.843,
+      19.89,
+      19.9179,
+      19.918,
+      19.99467
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -521,11 +742,32 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.06712,
-      1.06792
+      1.06792,
+      1.06803,
+      1.06906,
+      1.06918,
+      1.0686
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.43752,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.43863,
+      1.43604,
+      1.43652,
+      1.43521,
+      1.43536,
+      1.43626
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "USDMXN",
@@ -534,7 +776,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       20.07172,
-      19.843
+      19.843,
+      19.89,
+      19.9179,
+      19.918,
+      19.99467
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -565,7 +811,28 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       1.06712,
-      1.06792
+      1.06792,
+      1.06803,
+      1.06906,
+      1.06918,
+      1.0686
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.43752,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      1.43863,
+      1.43604,
+      1.43652,
+      1.43521,
+      1.43536,
+      1.43626
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -578,7 +845,11 @@
      "surprise_vs_crowded": "in_line",
      "h4_closes": [
       20.07172,
-      19.843
+      19.843,
+      19.89,
+      19.9179,
+      19.918,
+      19.99467
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -609,11 +880,32 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.06712,
-      1.06792
+      1.06792,
+      1.06803,
+      1.06906,
+      1.06918,
+      1.0686
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.43752,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.43863,
+      1.43604,
+      1.43652,
+      1.43521,
+      1.43536,
+      1.43626
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "USDMXN",
@@ -622,7 +914,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       20.07172,
-      19.843
+      19.843,
+      19.89,
+      19.9179,
+      19.918,
+      19.99467
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -653,11 +949,32 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.06712,
-      1.06792
+      1.06792,
+      1.06803,
+      1.06906,
+      1.06918,
+      1.0686
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.43752,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.43863,
+      1.43604,
+      1.43652,
+      1.43521,
+      1.43536,
+      1.43626
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "USDMXN",
@@ -666,7 +983,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       20.07172,
-      19.843
+      19.843,
+      19.89,
+      19.9179,
+      19.918,
+      19.99467
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -697,11 +1018,32 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.06712,
-      1.06792
+      1.06792,
+      1.06803,
+      1.06906,
+      1.06918,
+      1.0686
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.43752,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.43863,
+      1.43604,
+      1.43652,
+      1.43521,
+      1.43536,
+      1.43626
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "USDMXN",
@@ -710,7 +1052,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       20.07172,
-      19.843
+      19.843,
+      19.89,
+      19.9179,
+      19.918,
+      19.99467
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -741,11 +1087,32 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.06712,
-      1.06792
+      1.06792,
+      1.06803,
+      1.06906,
+      1.06918,
+      1.0686
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "wait"
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.43752,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.43863,
+      1.43604,
+      1.43652,
+      1.43521,
+      1.43536,
+      1.43626
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
     },
     {
      "pair": "USDMXN",
@@ -754,7 +1121,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       20.07172,
-      19.843
+      19.843,
+      19.89,
+      19.9179,
+      19.918,
+      19.99467
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": true,
@@ -785,11 +1156,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       20.07172,
-      19.843
+      19.843,
+      19.89,
+      19.9179,
+      19.918,
+      19.99467
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     }
    ]
   },
