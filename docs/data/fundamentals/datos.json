@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T21:21Z",
+ "generado": "2026-12-24T02:41Z",
  "datos": [
   {
    "event_id": "2026-12-23_USD_new-home-sales",
@@ -16,7 +16,47 @@
    "sorpresa_bruta": 561348000.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.06667,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.06792,
+      1.06803
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.44007,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.43604,
+      1.43652
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.9738,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      19.843,
+      19.89
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    }
+   ]
   },
   {
    "event_id": "2026-12-23_USD_new-home-sales-mom",
@@ -33,7 +73,47 @@
    "sorpresa_bruta": -5.3,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.06667,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.06792,
+      1.06803
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.44007,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.43604,
+      1.43652
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.9738,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      19.843,
+      19.89
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    }
+   ]
   },
   {
    "event_id": "2026-12-23_CAD_gdp-mom",
@@ -50,7 +130,21 @@
    "sorpresa_bruta": 0.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.43752,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      1.43863,
+      1.43604
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    }
+   ]
   },
   {
    "event_id": "2026-12-23_USD_durable-goods-orders-ex-transp-mom",
@@ -766,7 +860,25 @@
    "sorpresa_bruta": -0.1,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.43471,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.43429,
+      1.4342,
+      1.4345,
+      1.43462,
+      1.43623,
+      1.4362
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-22_EUR_spain-balance-of-trade",
@@ -1043,7 +1155,25 @@
    "sorpresa_bruta": 0.3,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.4429,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.44415,
+      1.44188,
+      1.4426,
+      1.4423,
+      1.44041,
+      1.44043
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    }
+   ]
   },
   {
    "event_id": "2026-12-18_CAD_retail-sales-mom",
@@ -1060,7 +1190,25 @@
    "sorpresa_bruta": 0.5,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.4429,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.44415,
+      1.44188,
+      1.4426,
+      1.4423,
+      1.44041,
+      1.44043
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    }
+   ]
   },
   {
    "event_id": "2026-12-18_CAD_retail-sales-ex-autos-mom",
@@ -1077,7 +1225,25 @@
    "sorpresa_bruta": 0.5,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.4429,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.44415,
+      1.44188,
+      1.4426,
+      1.4423,
+      1.44041,
+      1.44043
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    }
+   ]
   },
   {
    "event_id": "2026-12-18_USD_current-account",

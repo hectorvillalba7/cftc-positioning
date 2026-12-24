@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T21:21Z",
+ "generado": "2026-12-24T02:41Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
@@ -92,7 +92,7 @@
    "consenso": null,
    "anterior": null,
    "pares_con_max_out": [],
-   "pasado": false
+   "pasado": true
   },
   {
    "cuando": "2026-12-24T23:30Z",
