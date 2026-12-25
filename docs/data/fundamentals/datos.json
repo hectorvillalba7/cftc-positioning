@@ -1,6 +1,23 @@
 {
- "generado": "2026-12-25T03:10Z",
+ "generado": "2026-12-25T10:39Z",
  "datos": [
+  {
+   "event_id": "2026-12-25_JPY_housing-starts-yoy",
+   "divisa": "JPY",
+   "tipo": "data",
+   "dato": "Housing Starts YoY",
+   "publicado": "2026-12-25T06:00Z",
+   "impacto": "medium",
+   "unidad": "%",
+   "real": 4.9,
+   "consenso": 0.5,
+   "anterior": -10.0,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 4.4,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
   {
    "event_id": "2026-12-24_EUR_spain-consumer-confidence",
    "divisa": "EUR",
@@ -24,7 +41,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.07043,
-      1.07124
+      1.07124,
+      1.07055,
+      1.07043,
+      1.07112,
+      1.07158
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
