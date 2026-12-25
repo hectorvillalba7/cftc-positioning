@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T15:03Z",
+ "generado": "2026-12-25T15:04Z",
  "pares_con_max_out": [
   "AUDUSD",
   "EURUSD",
@@ -316,8 +316,8 @@
   },
   "EURUSD": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:EURUSD:20261224T1503Z",
-   "as_of": "2026-12-24T15:03:00Z",
+   "record_id": "pair_verdict:EURUSD:20261225T1504Z",
+   "as_of": "2026-12-25T15:04:00Z",
    "model": "claude-sonnet-5-6",
    "prompt_version": "0.2",
    "sources": [
@@ -378,15 +378,7 @@
      "snapshot": null
     },
     {
-     "id": "USD-s15",
-     "kind": "news",
-     "title": "Investing.com, forex: Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation",
-     "url": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
-     "published_at": "2026-12-24T10:26:00Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s20",
+     "id": "USD-s21",
      "kind": "news",
      "title": "investingLive, bancos centrales: Fed seen hiking in January, but big banks are 125bp apart on where rates end 2027",
      "url": "https://investinglive.com/central-banks/fed-seen-hiking-in-january-but-big-banks-are-125bp-apart-on-where-rates-end-2027/",
@@ -394,19 +386,27 @@
      "snapshot": null
     },
     {
-     "id": "USD-s21",
-     "kind": "news",
-     "title": "Investing.com, forex: U.S. dollar firms after hotter-than-expected inflation data",
-     "url": "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
-     "published_at": "2026-12-23T22:29:26Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s25",
+     "id": "USD-s26",
      "kind": "news",
      "title": "investingLive, bancos centrales: Atlanta Fed GDPNow estimate for Q4 growth falls sharply to 0.8% from 1.5%",
      "url": "https://investinglive.com/central-banks/atlanta-fed-gdpnow-estimate-for-q4-growth-falls-sharply-to-0-8-from-1-5/",
      "published_at": "2026-12-23T19:02:21Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s29",
+     "kind": "news",
+     "title": "investingLive, noticias: US November new home sales 562K vs 650K expected",
+     "url": "https://investinglive.com/news/us-november-new-home-sales-562k-vs-650k-expected/",
+     "published_at": "2026-12-23T15:00:18Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s30",
+     "kind": "news",
+     "title": "investingLive, noticias: US November core PCE price index 3.4% y/y vs 3.4% expected",
+     "url": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/",
+     "published_at": "2026-12-23T13:32:52Z",
      "snapshot": null
     },
     {
@@ -440,42 +440,43 @@
     }
    ],
    "crowded_side": "short",
-   "motive": "Fed halcona con inflación persistente y tipos muy por encima de los del BCE, frente a una eurozona débil (Alemania, industria, consumo y sector exterior).",
+   "motive": "Fed halcona con inflación persistente y tipos muy por encima de los del BCE, frente a una eurozona débil (industria alemana y sector exterior).",
    "motive_state": "stalling",
    "evidence": [
     {
-     "block": "data",
-     "text": "EE. UU. se enfría: GDPNow del 4T de 1,5% a 0,8%, bienes duraderos y vivienda flojos. Pero el PCE sigue alto y el paro semanal mejora. La eurozona sigue débil en Alemania y en sector exterior.",
-     "source_ids": [
-      "USD-s25",
-      "USD-s1",
-      "EUR-s1"
-     ]
-    },
-    {
      "block": "central_bank",
-     "text": "Sin cambio de postura en ninguno. La Fed mantiene brecha de 72,5 pb, con la subida de enero casi en precio. En el BCE, Stournaras apunta a pausa y Schnabel deja marzo abierto; brecha de 27,7 pb.",
+     "text": "Sin mensajes nuevos que cambien la postura. El 2 años supera al tipo oficial en 72,5 pb en la Fed y en 27,7 pb en el BCE: la ventaja del dólar sigue, pero no se amplía con novedades. En el BCE, Schnabel (halcón) y Stournaras (pausa) discrepan.",
      "source_ids": [
-      "USD-s20",
       "USD-s2",
-      "EUR-s15",
+      "EUR-s2",
       "EUR-s3",
-      "EUR-s2"
-     ]
-    },
-    {
-     "block": "narrative",
-     "text": "El dólar firme por la inflación persistente es un tema maduro y muy conocido: el riesgo está en la decepción, pero todavía no hay un giro de la narrativa.",
-     "source_ids": [
-      "USD-s15",
+      "EUR-s15",
       "USD-s21"
      ]
     },
     {
      "block": "data",
-     "text": "Reacciones mixtas: el paquete USD del día 23 traía PCE subyacente en línea (vigilar toma de beneficios) y duraderos flojos que el precio siguió. La señal de vivienda nueva, con 2 cierres H4, es provisional.",
+     "text": "EE. UU. se enfría en vivienda, bienes duraderos y GDPNow del 4T (0,8%), aunque PCE y empleo semanal aguantan. La eurozona sigue floja en industria alemana y balanzas comerciales.",
+     "source_ids": [
+      "USD-s1",
+      "USD-s26",
+      "USD-s29",
+      "EUR-s1"
+     ]
+    },
+    {
+     "block": "data",
+     "text": "Paquete del 23: PCE subyacente en línea, vigilar toma de beneficios. Bienes duraderos y vivienda nueva, en contra del lado corto y seguidos por el precio. Son apoyos parciales al giro, no un cambio del motivo.",
      "source_ids": [
       "reacciones"
+     ]
+    },
+    {
+     "block": "narrative",
+     "text": "El tema de Fed halcona e inflación persistente está maduro y muy conocido, con la subida de enero casi en precio: el riesgo está en la decepción.",
+     "source_ids": [
+      "USD-s21",
+      "USD-s30"
      ]
     }
    ],
@@ -501,14 +502,14 @@
      }
     ],
     "price_already_moved": true,
-    "price_note": "Par cerca del mínimo de 52 semanas (-5,85% en 13 semanas; -0,64% desde el max out), aunque rebota 0,41% en la semana. Enero casi descontado, pero hay dudas sobre lo que venga después: aún no está totalmente en precio."
+    "price_note": "Par en la parte baja del rango de 52 semanas (posición 3,3%), -5,79% en 13 semanas y -0,64% desde el max out, con solo -0,14% en la semana. La brecha recoge la subida de enero, pero queda abierto lo que venga después."
    },
    "catalyst": null,
    "scenario": 1,
    "scenario_reason": "El motivo se estanca pero no se ha girado, solo está descontado en parte y la agenda de esta semana no trae ningún evento que pueda darle la vuelta: toca esperar.",
    "sheet_ids": [
-    "currency_sheet:EUR:20261224T1500Z",
-    "currency_sheet:USD:20261224T1500Z"
+    "currency_sheet:EUR:20261225T1501Z",
+    "currency_sheet:USD:20261225T1501Z"
    ]
   },
   "NZDUSD": {
@@ -803,8 +804,8 @@
   },
   "USDCAD": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:USDCAD:20261224T1503Z",
-   "as_of": "2026-12-24T15:03:00Z",
+   "record_id": "pair_verdict:USDCAD:20261225T1504Z",
+   "as_of": "2026-12-25T15:04:00Z",
    "model": "claude-sonnet-5-6",
    "prompt_version": "0.2",
    "sources": [
@@ -817,75 +818,11 @@
      "snapshot": null
     },
     {
-     "id": "USD-s1",
-     "kind": "calendar",
-     "title": "Calendario Myfxbook: datos publicados de USD",
-     "url": "https://www.myfxbook.com/forex-economic-calendar",
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "USD-s2",
+     "id": "reacciones",
      "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial (Fed)",
+     "title": "Reacción de USDCAD tras los datos (regla del NewsPivot)",
      "url": null,
      "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "USD-s15",
-     "kind": "news",
-     "title": "Investing.com, forex: Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation",
-     "url": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
-     "published_at": "2026-12-24T10:26:00Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s20",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: Fed seen hiking in January, but big banks are 125bp apart on where rates end 2027",
-     "url": "https://investinglive.com/central-banks/fed-seen-hiking-in-january-but-big-banks-are-125bp-apart-on-where-rates-end-2027/",
-     "published_at": "2026-12-23T22:30:26Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s21",
-     "kind": "news",
-     "title": "Investing.com, forex: U.S. dollar firms after hotter-than-expected inflation data",
-     "url": "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
-     "published_at": "2026-12-23T22:29:26Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s25",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: Atlanta Fed GDPNow estimate for Q4 growth falls sharply to 0.8% from 1.5%",
-     "url": "https://investinglive.com/central-banks/atlanta-fed-gdpnow-estimate-for-q4-growth-falls-sharply-to-0-8-from-1-5/",
-     "published_at": "2026-12-23T19:02:21Z",
-     "snapshot": null
-    },
-    {
-     "id": "CAD-s1",
-     "kind": "calendar",
-     "title": "Calendario Myfxbook: datos publicados de CAD",
-     "url": "https://www.myfxbook.com/forex-economic-calendar",
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "CAD-s2",
-     "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial (BoC)",
-     "url": null,
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "CAD-s7",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: Bank of Canada deliberations: Less economic slack and inflation risks prompted rate hike to 2.75%",
-     "url": "https://investinglive.com/central-banks/bank-of-canada-deliberations-less-economic-slack-and-inflation-risks-prompted-rate-hike-to-2-75/",
-     "published_at": "2026-12-23T18:44:05Z",
      "snapshot": null
     },
     {
@@ -897,11 +834,83 @@
      "snapshot": null
     },
     {
-     "id": "reacciones",
+     "id": "tipos",
      "kind": "market_data",
-     "title": "Reacción de USDCAD tras los datos (regla del NewsPivot)",
+     "title": "Bono a 2 años frente al tipo oficial",
      "url": null,
      "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "USD-s1",
+     "kind": "calendar",
+     "title": "Calendario Myfxbook: datos publicados de USD",
+     "url": "https://www.myfxbook.com/forex-economic-calendar",
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "USD-s14",
+     "kind": "news",
+     "title": "Investing.com, forex: Loonie steady as growth worries and firm US dollar restrain gains on Christmas Eve",
+     "url": "https://www.investing.com/news/forex-news/loonie-steady-as-growth-worries-and-firm-us-dollar-restrain-gains-on-christmas-eve-5103966",
+     "published_at": "2026-12-24T16:20:09Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s21",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Fed seen hiking in January, but big banks are 125bp apart on where rates end 2027",
+     "url": "https://investinglive.com/central-banks/fed-seen-hiking-in-january-but-big-banks-are-125bp-apart-on-where-rates-end-2027/",
+     "published_at": "2026-12-23T22:30:26Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s26",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Atlanta Fed GDPNow estimate for Q4 growth falls sharply to 0.8% from 1.5%",
+     "url": "https://investinglive.com/central-banks/atlanta-fed-gdpnow-estimate-for-q4-growth-falls-sharply-to-0-8-from-1-5/",
+     "published_at": "2026-12-23T19:02:21Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s29",
+     "kind": "news",
+     "title": "investingLive, noticias: US November new home sales 562K vs 650K expected",
+     "url": "https://investinglive.com/news/us-november-new-home-sales-562k-vs-650k-expected/",
+     "published_at": "2026-12-23T15:00:18Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s30",
+     "kind": "news",
+     "title": "investingLive, noticias: US November core PCE price index 3.4% y/y vs 3.4% expected",
+     "url": "https://investinglive.com/news/us-november-core-pce-price-index-3-4-y-y-vs-3-4-expected/",
+     "published_at": "2026-12-23T13:32:52Z",
+     "snapshot": null
+    },
+    {
+     "id": "CAD-s1",
+     "kind": "calendar",
+     "title": "Calendario Myfxbook: datos publicados de CAD",
+     "url": "https://www.myfxbook.com/forex-economic-calendar",
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "CAD-s4",
+     "kind": "speech",
+     "title": "BIS, discursos: Monetary Policy Decision",
+     "url": "https://www.bis.org/speeches/20261215-monetary-policy-decision",
+     "published_at": "2026-12-15T00:00:00Z",
+     "snapshot": null
+    },
+    {
+     "id": "CAD-s7",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Bank of Canada deliberations: Less economic slack and inflation risks prompted rate hike to 2.75%",
+     "url": "https://investinglive.com/central-banks/bank-of-canada-deliberations-less-economic-slack-and-inflation-risks-prompted-rate-hike-to-2-75/",
+     "published_at": "2026-12-23T18:44:05Z",
      "snapshot": null
     }
    ],
@@ -946,42 +955,42 @@
     }
    ],
    "crowded_side": "long",
-   "motive": "Fed halcona con inflación por encima del objetivo y más subidas en precio, tipos de EE. UU. muy superiores a los de Canadá, y un CAD lastrado por inflación por debajo de lo previsto y aranceles.",
+   "motive": "Fed halcón con inflación muy por encima del objetivo y más subidas en precio, tipos de EE. UU. por encima de los de Canadá, y un CAD lastrado por inflación menor de lo previsto y aranceles.",
    "motive_state": "stalling",
    "evidence": [
     {
-     "block": "central_bank",
-     "text": "La Fed sigue halcona, con la subida de enero casi descontada (brecha +72,5 pb). El BoC subió a 2,75% sin comprometer más alzas y el mercado aún descuenta subidas (+46 pb). El motivo se mantiene, sin novedad en las posturas.",
+     "block": "data",
+     "text": "El 23-dic salen juntos PCE subyacente en línea y bienes duraderos muy flojos; el precio dejó señales de toma de beneficios, mal precio en los datos favorables y seguimiento de los contrarios. La venta de vivienda nueva (-11,1%) también pesó contra el dólar.",
      "source_ids": [
-      "USD-s2",
-      "USD-s20",
-      "CAD-s2",
-      "CAD-s7"
+      "reacciones",
+      "USD-s30",
+      "USD-s29"
      ]
     },
     {
      "block": "data",
-     "text": "EE. UU. pierde tracción: GDPNow del 4T de 1,5% a 0,8%, bienes duraderos y vivienda flojos. El PCE núcleo salió en línea. En Canadá, el IPC bajó más de lo previsto, pero empleo y ventas minoristas batieron el consenso.",
+     "text": "El crecimiento de EE. UU. pierde fuerza (GDPNow del 4T de 1,5% a 0,8%), aunque la inflación PCE sigue alta. En Canadá el IPC salió bajo lo previsto, pero el empleo de noviembre mejoró.",
      "source_ids": [
-      "USD-s25",
+      "USD-s26",
       "USD-s1",
       "CAD-s1"
      ]
     },
     {
-     "block": "data",
-     "text": "Mal precio para el largo: tras el paquete de EE. UU. del 23 (PCE núcleo en línea; detalles mixtos) USDCAD no se extendió, y siguió a las ventas minoristas de Canadá del 18, contrarias al largo. Aviso de giro, sin cambio del motivo de fondo.",
+     "block": "central_bank",
+     "text": "Nada nuevo de la Fed ni del BoC. La Fed mantiene el sesgo alcista, con enero casi en precio. El BoC subió a 2,75% sin comprometer más alzas; las deliberaciones citan menos holgura y riesgos de inflación.",
      "source_ids": [
-      "reacciones"
+      "USD-s21",
+      "CAD-s4",
+      "CAD-s7"
      ]
     },
     {
      "block": "narrative",
-     "text": "El dólar aguanta por la inflación persistente y la narrativa del CAD le perjudica. Ambos temas están maduros: el riesgo para el largo es una decepción en EE. UU.",
+     "text": "La Fed halcón y los aranceles contra el CAD son temas maduros y conocidos. El 24-dic el dólar firme y las dudas sobre el crecimiento frenaban las ganancias del CAD: el motivo no se ha roto.",
      "source_ids": [
-      "USD-s15",
-      "USD-s21",
-      "CAD-s7"
+      "USD-s14",
+      "USD-s21"
      ]
     }
    ],
@@ -1000,27 +1009,27 @@
      {
       "bank": "BoC",
       "policy_rate": 2.75,
-      "yield_2y": 3.21,
-      "gap_bp": 46.0,
-      "observed_on": "2026-12-17",
+      "yield_2y": 3.25,
+      "gap_bp": 50.0,
+      "observed_on": "2026-12-18",
       "source": "docs/data/fundamentals/tipos.json"
      }
     ],
     "price_already_moved": true,
-    "price_note": "USDCAD sube 1,48% en 13 semanas y está en el 83% del rango anual, pero cae 1,16% en la semana y 0,46% desde el primer max out. Enero de la Fed está casi en precio; la brecha del BoC (+46 pb, dato del 17) deja margen para retirar subidas y apoyar al largo."
+    "price_note": "Sube 1,38% en 13 semanas y está en el 86% del rango anual, pero cae 0,67% en la semana y 0,27% desde el primer max out. Fed +72,5 pb con enero casi en precio; el BoC (+50 pb) aún puede perder subidas descontadas, lo que apoyaría al largo."
    },
    "catalyst": null,
    "scenario": 1,
-   "scenario_reason": "El motivo se estanca pero no se ha girado ni está del todo descontado, y la agenda no trae ningún catalizador. Las señales de mal precio invitan a vigilar, no todavía a ir contra el largo.",
+   "scenario_reason": "El motivo se estanca, pero no se ha girado ni está del todo descontado, y la agenda no trae catalizador. Las señales de mal precio piden vigilar, todavía no ir contra el largo.",
    "sheet_ids": [
-    "currency_sheet:USD:20261224T1500Z",
-    "currency_sheet:CAD:20261224T1500Z"
+    "currency_sheet:USD:20261225T1501Z",
+    "currency_sheet:CAD:20261225T1501Z"
    ]
   },
   "USDMXN": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:USDMXN:20261224T1503Z",
-   "as_of": "2026-12-24T15:03:00Z",
+   "record_id": "pair_verdict:USDMXN:20261225T1504Z",
+   "as_of": "2026-12-25T15:04:00Z",
    "model": "claude-sonnet-5-6",
    "prompt_version": "0.2",
    "sources": [
@@ -1049,15 +1058,7 @@
      "snapshot": null
     },
     {
-     "id": "USD-s15",
-     "kind": "news",
-     "title": "Investing.com, forex: Yuan leads gains as trade truce lifts mood; dollar holds firm on sticky inflation",
-     "url": "https://www.investing.com/news/forex-news/asian-currencies-gain-as-dollar-retreats-after-us-inflation-data-won-yuan-lead-5103658",
-     "published_at": "2026-12-24T10:26:00Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s20",
+     "id": "USD-s21",
      "kind": "news",
      "title": "investingLive, bancos centrales: Fed seen hiking in January, but big banks are 125bp apart on where rates end 2027",
      "url": "https://investinglive.com/central-banks/fed-seen-hiking-in-january-but-big-banks-are-125bp-apart-on-where-rates-end-2027/",
@@ -1065,15 +1066,15 @@
      "snapshot": null
     },
     {
-     "id": "USD-s21",
+     "id": "USD-s23",
      "kind": "news",
-     "title": "Investing.com, forex: U.S. dollar firms after hotter-than-expected inflation data",
-     "url": "https://www.investing.com/news/forex-news/asian-fx-mostly-steady-as-dollar-holds-near-21month-high-ahead-of-us-inflation-5101948",
-     "published_at": "2026-12-23T22:29:26Z",
+     "title": "investingLive, noticias: US-China trade truce extended to July 10, but a January 1 chip deadline is the first test",
+     "url": "https://investinglive.com/news/us-china-trade-truce-extended-to-july-10-but-a-january-1-chip-deadline-is-the-first-test/",
+     "published_at": "2026-12-23T22:08:27Z",
      "snapshot": null
     },
     {
-     "id": "USD-s25",
+     "id": "USD-s26",
      "kind": "news",
      "title": "investingLive, bancos centrales: Atlanta Fed GDPNow estimate for Q4 growth falls sharply to 0.8% from 1.5%",
      "url": "https://investinglive.com/central-banks/atlanta-fed-gdpnow-estimate-for-q4-growth-falls-sharply-to-0-8-from-1-5/",
@@ -1085,6 +1086,14 @@
      "kind": "calendar",
      "title": "Calendario Myfxbook: datos publicados de MXN",
      "url": "https://www.myfxbook.com/forex-economic-calendar",
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "tipos",
+     "kind": "market_data",
+     "title": "Bono a 2 años frente al tipo oficial",
+     "url": null,
      "published_at": null,
      "snapshot": null
     },
@@ -1146,39 +1155,43 @@
     }
    ],
    "crowded_side": "long",
-   "motive": "Dólar apoyado por una Fed halcona (subida en diciembre y más alzas descontadas) con inflación por encima del objetivo, frente a un peso sin narrativa propia, con consumo débil y Banxico neutral.",
+   "motive": "Dólar apoyado por una Fed halcona (subida en diciembre y más alzas descontadas) e inflación por encima del objetivo, frente a un peso sin narrativa propia, con consumo débil y Banxico neutral.",
    "motive_state": "stalling",
    "evidence": [
     {
      "block": "central_bank",
-     "text": "La Fed no cambia su postura y la subida de enero está casi descontada (2 años: +72,5 pb sobre el oficial). Banxico mantuvo el 6,25 % sin guía nueva.",
+     "text": "La Fed subió el 9 de diciembre y el 2 años supera en 72,5 pb el tipo oficial (día 22), con la subida de enero casi en precio. Banxico mantuvo el 6,25 % sin señales nuevas. El diferencial de postura sigue en pie, pero no hay mensajes nuevos.",
      "source_ids": [
       "USD-s2",
-      "USD-s20",
-      "MXN-s1"
+      "USD-s21",
+      "MXN-s1",
+      "tipos"
      ]
     },
     {
      "block": "data",
-     "text": "El GDPNow del 4T cae del 1,5 % al 0,8 % y los bienes duraderos salen flojos, pero el PCE núcleo en línea (3,4 %) y el paro semanal bueno impiden hablar aún de giro.",
+     "text": "Paquete del día 23: PCE subyacente y PIB en línea, inflación general y peticiones de paro a favor del dólar, bienes duraderos claramente en contra. El motivo no se refuerza: GDPNow del 4T cae a 0,8 % y la industria y la vivienda se deterioran.",
      "source_ids": [
-      "USD-s25",
-      "USD-s1"
+      "USD-s1",
+      "USD-s26",
+      "reacciones"
      ]
     },
     {
      "block": "data",
-     "text": "Señales mixtas: en el paquete del 23, el PCE núcleo en línea pide vigilar la toma de beneficios. El Michigan del 18 favorecía al largo y el precio no lo siguió. El dato de ventas de vivienda nueva es aún provisional.",
+     "text": "En México, el consumo sigue débil y la inflación subió algo menos de lo esperado. La balanza comercial batió el consenso, pero la señal es «wait». El peso no aporta todavía un motivo claro para el giro.",
      "source_ids": [
+      "MXN-s1",
       "reacciones"
      ]
     },
     {
      "block": "narrative",
-     "text": "El dólar sigue firme por la inflación persistente, pero es un tema maduro: el riesgo está en la decepción. El peso no tiene narrativa clara.",
+     "text": "El tema de inflación persistente y Fed halcona sigue apoyando al dólar, pero está maduro y es muy conocido. El riesgo está en una decepción o en lo que cambie de marzo en adelante.",
      "source_ids": [
-      "USD-s15",
-      "USD-s21"
+      "USD-s21",
+      "USD-s23",
+      "USD-s26"
      ]
     }
    ],
@@ -1196,14 +1209,14 @@
      }
     ],
     "price_already_moved": true,
-    "price_note": "USDMXN en 19,89, al 93 % del rango de 52 semanas y +13,38 % en 13 semanas, pero -0,49 % en la semana y solo +0,28 % desde el primer max out. La brecha de la Fed (+72,5 pb) ya descuenta subidas; no hay bono a 2 años de Banxico."
+    "price_note": "USDMXN en 19,84, al 91,8 % del rango de 52 semanas y +11,87 % en 13 semanas, pero -0,4 % en la semana y +0,06 % desde el primer max out. La brecha de la Fed (+72,5 pb) ya descuenta subidas; no hay bono a 2 años de Banxico."
    },
    "catalyst": null,
    "scenario": 1,
-   "scenario_reason": "El motivo está descontado y pierde impulso, pero no se ha girado. La agenda de esta semana no trae ningún evento que pueda dar la vuelta al par, así que toca esperar.",
+   "scenario_reason": "El motivo parece descontado y pierde impulso, pero no se ha girado. La agenda no trae ningún evento que pueda dar la vuelta al par, así que toca esperar.",
    "sheet_ids": [
-    "currency_sheet:USD:20261224T1500Z",
-    "currency_sheet:MXN:20261224T1500Z"
+    "currency_sheet:USD:20261225T1501Z",
+    "currency_sheet:MXN:20261225T1501Z"
    ]
   }
  }
