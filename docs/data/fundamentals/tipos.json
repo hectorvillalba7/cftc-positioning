@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T14:40Z",
+ "generado": "2026-12-25T14:32Z",
  "bancos": [
   {
    "banco": "Fed",
@@ -8,7 +8,7 @@
     {
      "fuente": "fred_mid('DFEDTARL', 'DFEDTARU')",
      "ok": true,
-     "fecha": "2026-12-24",
+     "fecha": "2026-12-25",
      "valor": 4.125
     },
     {
@@ -19,7 +19,7 @@
     }
    ],
    "tipo_oficial": 4.125,
-   "tipo_fecha": "2026-12-24",
+   "tipo_fecha": "2026-12-25",
    "tipo_fuente": "fred_mid('DFEDTARL', 'DFEDTARU')",
    "bono_2y": 4.85,
    "bono_fecha": "2026-12-22",
@@ -34,7 +34,7 @@
     {
      "fuente": "ecb('FM/D.U2.EUR.4F.KR.DFR.LEV',)",
      "ok": true,
-     "fecha": "2026-12-24",
+     "fecha": "2026-12-25",
      "valor": 2.75
     },
     {
@@ -45,7 +45,7 @@
     }
    ],
    "tipo_oficial": 2.75,
-   "tipo_fecha": "2026-12-24",
+   "tipo_fecha": "2026-12-25",
    "tipo_fuente": "ecb('FM/D.U2.EUR.4F.KR.DFR.LEV',)",
    "bono_2y": 3.0267,
    "bono_fecha": "2026-12-23",
@@ -92,17 +92,17 @@
     {
      "fuente": "mof()",
      "ok": true,
-     "fecha": "2026-12-23",
-     "valor": 1.883
+     "fecha": "2026-12-24",
+     "valor": 1.892
     }
    ],
    "tipo_oficial": 1.5,
    "tipo_fecha": "2026-12-18",
    "tipo_fuente": "calendario: BoJ Interest Rate Decision (2026-12-18_JPY_boj-interest-rate-decision)",
-   "bono_2y": 1.883,
-   "bono_fecha": "2026-12-23",
+   "bono_2y": 1.892,
+   "bono_fecha": "2026-12-24",
    "bono_fuente": "mof()",
-   "gap_bp": 38.3,
+   "gap_bp": 39.2,
    "estado": "ok"
   },
   {
@@ -139,17 +139,17 @@
     {
      "fuente": "valet('BD.CDN.2YR.DQ.YLD',)",
      "ok": true,
-     "fecha": "2026-12-17",
-     "valor": 3.21
+     "fecha": "2026-12-18",
+     "valor": 3.25
     }
    ],
    "tipo_oficial": 2.75,
    "tipo_fecha": "2026-12-17",
    "tipo_fuente": "valet('V39079',)",
-   "bono_2y": 3.21,
-   "bono_fecha": "2026-12-17",
+   "bono_2y": 3.25,
+   "bono_fecha": "2026-12-18",
    "bono_fuente": "valet('BD.CDN.2YR.DQ.YLD',)",
-   "gap_bp": 46.0,
+   "gap_bp": 50.0,
    "estado": "ok"
   },
   {
