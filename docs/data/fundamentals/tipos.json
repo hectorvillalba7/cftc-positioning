@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T14:32Z",
+ "generado": "2026-12-28T17:31Z",
  "bancos": [
   {
    "banco": "Fed",
@@ -8,7 +8,7 @@
     {
      "fuente": "fred_mid('DFEDTARL', 'DFEDTARU')",
      "ok": true,
-     "fecha": "2026-12-25",
+     "fecha": "2026-12-28",
      "valor": 4.125
     },
     {
@@ -19,7 +19,7 @@
     }
    ],
    "tipo_oficial": 4.125,
-   "tipo_fecha": "2026-12-25",
+   "tipo_fecha": "2026-12-28",
    "tipo_fuente": "fred_mid('DFEDTARL', 'DFEDTARU')",
    "bono_2y": 4.85,
    "bono_fecha": "2026-12-22",
@@ -34,23 +34,23 @@
     {
      "fuente": "ecb('FM/D.U2.EUR.4F.KR.DFR.LEV',)",
      "ok": true,
-     "fecha": "2026-12-25",
+     "fecha": "2026-12-28",
      "valor": 2.75
     },
     {
      "fuente": "ecb('YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y',)",
      "ok": true,
-     "fecha": "2026-12-23",
-     "valor": 3.026664969
+     "fecha": "2026-12-24",
+     "valor": 3.0220145459
     }
    ],
    "tipo_oficial": 2.75,
-   "tipo_fecha": "2026-12-25",
+   "tipo_fecha": "2026-12-28",
    "tipo_fuente": "ecb('FM/D.U2.EUR.4F.KR.DFR.LEV',)",
-   "bono_2y": 3.0267,
-   "bono_fecha": "2026-12-23",
+   "bono_2y": 3.022,
+   "bono_fecha": "2026-12-24",
    "bono_fuente": "ecb('YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y',)",
-   "gap_bp": 27.7,
+   "gap_bp": 27.2,
    "estado": "ok"
   },
   {
@@ -65,19 +65,14 @@
     },
     {
      "fuente": "boe_curve()",
-     "ok": true,
-     "fecha": "2026-12-17",
-     "valor": 4.482756590478949
+     "ok": false,
+     "error": "ValueError: dato viejo: 2026-12-17"
     }
    ],
    "tipo_oficial": 4.0,
    "tipo_fecha": "2026-12-23",
    "tipo_fuente": "boe('IUDBEDR',)",
-   "bono_2y": 4.4828,
-   "bono_fecha": "2026-12-17",
-   "bono_fuente": "boe_curve()",
-   "gap_bp": 48.3,
-   "estado": "ok"
+   "estado": "sin bono"
   },
   {
    "banco": "BoJ",
@@ -92,7 +87,7 @@
     {
      "fuente": "mof()",
      "ok": true,
-     "fecha": "2026-12-24",
+     "fecha": "2026-12-25",
      "valor": 1.892
     }
    ],
@@ -100,7 +95,7 @@
    "tipo_fecha": "2026-12-18",
    "tipo_fuente": "calendario: BoJ Interest Rate Decision (2026-12-18_JPY_boj-interest-rate-decision)",
    "bono_2y": 1.892,
-   "bono_fecha": "2026-12-24",
+   "bono_fecha": "2026-12-25",
    "bono_fuente": "mof()",
    "gap_bp": 39.2,
    "estado": "ok"
@@ -112,7 +107,7 @@
     {
      "fuente": "snb('snbgwdzid', 'LZ')",
      "ok": true,
-     "fecha": "2026-12-18",
+     "fecha": "2026-12-25",
      "valor": 0.0
     },
     {
@@ -122,7 +117,7 @@
     }
    ],
    "tipo_oficial": 0.0,
-   "tipo_fecha": "2026-12-18",
+   "tipo_fecha": "2026-12-25",
    "tipo_fuente": "snb('snbgwdzid', 'LZ')",
    "estado": "sin bono"
   },
@@ -164,19 +159,14 @@
     },
     {
      "fuente": "rba('f2', 'FCMYGBAG2D')",
-     "ok": true,
-     "fecha": "2026-12-16",
-     "valor": 4.465
+     "ok": false,
+     "error": "ValueError: dato viejo: 2026-12-16"
     }
    ],
    "tipo_oficial": 4.85,
    "tipo_fecha": "2026-12-23",
    "tipo_fuente": "rba('f1', 'FIRMMCRTD')",
-   "bono_2y": 4.465,
-   "bono_fecha": "2026-12-16",
-   "bono_fuente": "rba('f2', 'FCMYGBAG2D')",
-   "gap_bp": -38.5,
-   "estado": "ok"
+   "estado": "sin bono"
   },
   {
    "banco": "RBNZ",
