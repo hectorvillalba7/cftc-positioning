@@ -1,109 +1,23 @@
 {
- "generado": "2026-12-26T03:04Z",
+ "generado": "2026-12-28T06:43Z",
  "fuente": "Forex Factory, feed semanal",
  "eventos": [
   {
-   "cuando": "2026-12-22T15:00Z",
+   "cuando": "2026-12-30T19:00Z",
    "divisa": "USD",
-   "evento": "CB Consumer Confidence",
-   "tipo": "data",
-   "impacto": "medium",
-   "consenso": "101.6",
-   "anterior": "103.3",
-   "pares_con_max_out": [
-    "AUDUSD",
-    "EURUSD",
-    "NZDUSD",
-    "USDCAD",
-    "USDMXN"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-23T13:30Z",
-   "divisa": "CAD",
-   "evento": "GDP m/m",
-   "tipo": "data",
-   "impacto": "high",
-   "consenso": "0.2%",
-   "anterior": "-0.3%",
-   "pares_con_max_out": [
-    "USDCAD"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-23T13:30Z",
-   "divisa": "USD",
-   "evento": "Core PCE Price Index m/m",
-   "tipo": "data",
-   "impacto": "high",
-   "consenso": "0.2%",
-   "anterior": "0.3%",
-   "pares_con_max_out": [
-    "AUDUSD",
-    "EURUSD",
-    "NZDUSD",
-    "USDCAD",
-    "USDMXN"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-23T13:30Z",
-   "divisa": "USD",
-   "evento": "Final GDP q/q",
-   "tipo": "data",
-   "impacto": "high",
-   "consenso": "4.3%",
-   "anterior": "4.3%",
-   "pares_con_max_out": [
-    "AUDUSD",
-    "EURUSD",
-    "NZDUSD",
-    "USDCAD",
-    "USDMXN"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-23T13:30Z",
-   "divisa": "USD",
-   "evento": "Final GDP Price Index q/q",
-   "tipo": "data",
-   "impacto": "medium",
-   "consenso": "1.9%",
-   "anterior": "1.9%",
-   "pares_con_max_out": [
-    "AUDUSD",
-    "EURUSD",
-    "NZDUSD",
-    "USDCAD",
-    "USDMXN"
-   ],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-24T03:44Z",
-   "divisa": "JPY",
-   "evento": "BOJ Gov Ueda Speaks",
-   "tipo": "speech",
+   "evento": "FOMC Meeting Minutes",
+   "tipo": "minutes",
    "impacto": "high",
    "consenso": null,
    "anterior": null,
-   "pares_con_max_out": [],
-   "pasado": true
-  },
-  {
-   "cuando": "2026-12-24T23:30Z",
-   "divisa": "JPY",
-   "evento": "Tokyo Core CPI y/y",
-   "tipo": "data",
-   "impacto": "medium",
-   "consenso": "3.2%",
-   "anterior": "2.9%",
-   "pares_con_max_out": [],
-   "pasado": true
+   "pares_con_max_out": [
+    "AUDUSD",
+    "EURUSD",
+    "NZDUSD",
+    "USDCAD",
+    "USDMXN"
+   ],
+   "pasado": false
   }
  ]
 }
