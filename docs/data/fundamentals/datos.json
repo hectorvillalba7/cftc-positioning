@@ -1,6 +1,23 @@
 {
- "generado": "2026-12-29T09:40Z",
+ "generado": "2026-12-29T18:04Z",
  "datos": [
+  {
+   "event_id": "2026-12-29_USD_sp-case-shiller-home-price-yoy",
+   "divisa": "USD",
+   "tipo": "data",
+   "dato": "S&P/Case-Shiller Home Price YoY",
+   "publicado": "2026-12-29T14:00Z",
+   "impacto": "medium",
+   "unidad": "%",
+   "real": 2.4,
+   "consenso": 2.4,
+   "anterior": 2.6,
+   "mas_alto_es_bueno": true,
+   "sorpresa_bruta": 0.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 0,
+   "reacciones": []
+  },
   {
    "event_id": "2026-12-28_USD_dallas-fed-manufacturing-index",
    "divisa": "USD",
@@ -24,11 +41,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.06701,
-      1.06712
+      1.06712,
+      1.06803,
+      1.06724,
+      1.06712,
+      1.06724
      ],
-     "moved_with_surprise": false,
+     "moved_with_surprise": true,
      "recrossed_pivot": false,
-     "signal": "wait"
+     "signal": "join_reversal"
     },
     {
      "pair": "USDCAD",
@@ -37,10 +58,14 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.43708,
-      1.43527
+      1.43527,
+      1.4346,
+      1.43616,
+      1.43547,
+      1.4386
      ],
-     "moved_with_surprise": false,
-     "recrossed_pivot": false,
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
      "signal": "wait"
     },
     {
@@ -50,11 +75,15 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.90035,
-      19.883
+      19.883,
+      19.888,
+      19.85457,
+      19.8661,
+      19.9187
      ],
      "moved_with_surprise": true,
-     "recrossed_pivot": false,
-     "signal": "join_reversal"
+     "recrossed_pivot": true,
+     "signal": "wait"
     }
    ]
   },
@@ -81,10 +110,14 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.06758,
-      1.06701
+      1.06701,
+      1.06712,
+      1.06803,
+      1.06724,
+      1.06712
      ],
-     "moved_with_surprise": false,
-     "recrossed_pivot": false,
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
      "signal": "wait"
     },
     {
@@ -94,7 +127,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.43566,
-      1.43708
+      1.43708,
+      1.43527,
+      1.4346,
+      1.43616,
+      1.43547
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -107,7 +144,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.91016,
-      19.90035
+      19.90035,
+      19.883,
+      19.888,
+      19.85457,
+      19.8661
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -138,10 +179,14 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.06758,
-      1.06701
+      1.06701,
+      1.06712,
+      1.06803,
+      1.06724,
+      1.06712
      ],
-     "moved_with_surprise": false,
-     "recrossed_pivot": false,
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
      "signal": "wait"
     },
     {
@@ -151,7 +196,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.43566,
-      1.43708
+      1.43708,
+      1.43527,
+      1.4346,
+      1.43616,
+      1.43547
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -164,7 +213,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.91016,
-      19.90035
+      19.90035,
+      19.883,
+      19.888,
+      19.85457,
+      19.8661
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -195,10 +248,14 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.06758,
-      1.06701
+      1.06701,
+      1.06712,
+      1.06803,
+      1.06724,
+      1.06712
      ],
-     "moved_with_surprise": false,
-     "recrossed_pivot": false,
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
      "signal": "wait"
     },
     {
@@ -208,7 +265,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.43566,
-      1.43708
+      1.43708,
+      1.43527,
+      1.4346,
+      1.43616,
+      1.43547
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -221,7 +282,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       19.91016,
-      19.90035
+      19.90035,
+      19.883,
+      19.888,
+      19.85457,
+      19.8661
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
