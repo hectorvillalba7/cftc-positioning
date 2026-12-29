@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T18:04Z",
+ "generado": "2026-12-29T23:42Z",
  "datos": [
   {
    "event_id": "2026-12-29_USD_sp-case-shiller-home-price-yoy",
@@ -16,7 +16,47 @@
    "sorpresa_bruta": 0.0,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.06724,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      1.06372,
+      1.0627
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.4386,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      1.43975,
+      1.44057
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.9187,
+     "surprise_vs_crowded": "in_line",
+     "h4_closes": [
+      19.90476,
+      19.884
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "watch_profit_taking"
+    }
+   ]
   },
   {
    "event_id": "2026-12-28_USD_dallas-fed-manufacturing-index",
