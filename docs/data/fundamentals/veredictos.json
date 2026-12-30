@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T15:58Z",
+ "generado": "2026-12-30T15:31Z",
  "pares_con_max_out": [
   "AUDUSD",
   "EURUSD",
@@ -316,8 +316,8 @@
   },
   "EURUSD": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:EURUSD:20261229T1558Z",
-   "as_of": "2026-12-29T15:58:00Z",
+   "record_id": "pair_verdict:EURUSD:20261230T1531Z",
+   "as_of": "2026-12-30T15:31:00Z",
    "model": "claude-sonnet-5-6",
    "prompt_version": "0.2",
    "sources": [
@@ -330,18 +330,18 @@
      "snapshot": null
     },
     {
-     "id": "EUR-s1",
-     "kind": "calendar",
-     "title": "Calendario Myfxbook: datos publicados de EUR",
-     "url": "https://www.myfxbook.com/forex-economic-calendar",
+     "id": "tipos",
+     "kind": "market_data",
+     "title": "Bono a 2 años frente al tipo oficial",
+     "url": null,
      "published_at": null,
      "snapshot": null
     },
     {
-     "id": "EUR-s2",
-     "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial (BCE)",
-     "url": null,
+     "id": "EUR-s1",
+     "kind": "calendar",
+     "title": "Calendario Myfxbook: datos publicados de EUR",
+     "url": "https://www.myfxbook.com/forex-economic-calendar",
      "published_at": null,
      "snapshot": null
     },
@@ -362,31 +362,31 @@
      "snapshot": null
     },
     {
-     "id": "USD-s3",
-     "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial (Fed)",
-     "url": null,
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "USD-s12",
-     "kind": "news",
-     "title": "Investing.com, forex: Dollar slips in thin trading as Fed minutes loom",
-     "url": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
-     "published_at": "2026-12-29T14:48:53Z",
-     "snapshot": null
-    },
-    {
      "id": "USD-s13",
      "kind": "news",
-     "title": "Investing.com, forex: Treasury yields jump to multi-week highs as haven demand fades, inflation worries",
-     "url": "https://www.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5105816",
-     "published_at": "2026-12-29T14:13:59Z",
+     "title": "Investing.com, forex: Sterling today: Pound hits 52-week low as dollar rallies on Fed hike bets",
+     "url": "https://www.investing.com/news/forex-news/sterling-today-pound-hits-52week-low-as-dollar-rallies-on-fed-hike-bets-5107186",
+     "published_at": "2026-12-30T10:32:09Z",
      "snapshot": null
     },
     {
-     "id": "USD-s17",
+     "id": "USD-s16",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Fed minutes preview: three things to watch as markets bet on a January rate hike",
+     "url": "https://investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/",
+     "published_at": "2026-12-29T21:27:55Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s18",
+     "kind": "news",
+     "title": "Investing.com, forex: Dollar reaches 22-month high as Fed minutes loom",
+     "url": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
+     "published_at": "2026-12-29T19:36:38Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s23",
      "kind": "news",
      "title": "investingLive, bancos centrales: Goldman sees one more Fed hike, then a November cut, defying bond market bets for 2027",
      "url": "https://investinglive.com/central-banks/goldman-sees-one-more-fed-hike-then-a-november-cut-defying-bond-market-bets-for-2027/",
@@ -432,34 +432,40 @@
     }
    ],
    "crowded_side": "short",
-   "motive": "Diferencial de tipos a favor del dólar (Fed halcón con inflación alta frente a un BCE menos duro), más la debilidad de la industria alemana y del sector exterior de la eurozona.",
+   "motive": "Diferencial de tipos a favor del dólar (Fed halcón con inflación alta frente a un BCE menos duro), más la debilidad de Alemania y del sector exterior de la eurozona.",
    "motive_state": "stalling",
    "evidence": [
     {
-     "block": "data",
-     "text": "En EE. UU., PIB y PCE subyacente en línea y empleo sólido, pero bienes duraderos, vivienda y balanza de bienes flojos. La eurozona sigue débil en ZEW y sector exterior. No hay un giro claro.",
+     "block": "central_bank",
+     "text": "Sin cambios de postura. La Fed descuenta más subidas (brecha de 72,5 pb) frente a 27,6 pb del BCE, que sube desde 25,5. El diferencial sigue a favor del dólar, pero sin novedad.",
      "source_ids": [
-      "USD-s1",
+      "tipos",
+      "EUR-s3",
+      "USD-s16"
+     ]
+    },
+    {
+     "block": "data",
+     "text": "EUR mixto: inflación de España bajo consenso y balanza de la eurozona muy floja. En EE. UU., empleo sólido, pero industria, vivienda y sector exterior decepcionan.",
+     "source_ids": [
       "EUR-s1",
+      "USD-s1"
+     ]
+    },
+    {
+     "block": "data",
+     "text": "Tras la confianza española (24-dic) y el Dallas Fed (28-dic) el precio siguió el dato contrario al lado corto. Con la balanza de bienes de EE. UU. el lado saturado aguantó. Son señales de datos de impacto medio o sin giro.",
+     "source_ids": [
       "reacciones"
      ]
     },
     {
-     "block": "central_bank",
-     "text": "La Fed no cambia de postura y su 2 años supera en 72,5 pb el tipo oficial. El BCE mantiene un sesgo algo halcón, con 25,5 pb de brecha (27,2 antes). No hay mensajes nuevos.",
-     "source_ids": [
-      "USD-s3",
-      "EUR-s2",
-      "EUR-s3"
-     ]
-    },
-    {
      "block": "narrative",
-     "text": "El tema de la Fed halcón está maduro y el impulso refugio por Cuba se apaga. El dólar cede el 29 con poco volumen pese al alza de rentabilidades, y Goldman espera menos subidas que los bonos.",
+     "text": "La apuesta por subidas de la Fed mantiene al dólar en máximos de 22 meses. Es un tema maduro y Goldman espera solo una subida más, pero el mercado aún lo está comprando.",
      "source_ids": [
-      "USD-s12",
+      "USD-s18",
       "USD-s13",
-      "USD-s17"
+      "USD-s23"
      ]
     }
    ],
@@ -470,9 +476,9 @@
      {
       "bank": "BCE",
       "policy_rate": 2.75,
-      "yield_2y": 3.005,
-      "gap_bp": 25.5,
-      "observed_on": "2026-12-28",
+      "yield_2y": 3.026,
+      "gap_bp": 27.6,
+      "observed_on": "2026-12-29",
       "source": "docs/data/fundamentals/tipos.json"
      },
      {
@@ -480,12 +486,12 @@
       "policy_rate": 4.125,
       "yield_2y": 4.85,
       "gap_bp": 72.5,
-      "observed_on": "2026-12-24",
+      "observed_on": "2026-12-28",
       "source": "docs/data/fundamentals/tipos.json"
      }
     ],
     "price_already_moved": true,
-    "price_note": "Cierre en el mínimo de 52 semanas (-6,26% en 13 semanas, -1,11% desde el max out). La brecha ya recoge más subidas de la Fed. Tras los datos del 23 el precio no siguió los favorables al dólar, pero aún marca mínimos."
+    "price_note": "Cierre en el mínimo de 52 semanas (-6,64% en 13 semanas, -1,55% desde el max out). La brecha ya recoge más subidas de la Fed, pero el par sigue extendiéndose a favor del lado corto."
    },
    "catalyst": {
     "event_id": "2026-12-30_USD_fomc-meeting-minutes",
@@ -500,21 +506,21 @@
      },
      {
       "case": "Actas duras o en línea y EURUSD no se extiende o recupera",
-      "reading": "Buena noticia para el dólar con mal precio: indicio de que el motivo ya está descontado. Con poco volumen, conviene confirmarlo.",
+      "reading": "Buena noticia para el dólar con mal precio: indicio de que el motivo ya está descontado. Con poco volumen de fin de año, conviene confirmarlo.",
       "action": "enter_after_event"
      },
      {
-      "case": "Actas menos duras de lo que descuenta el mercado y EURUSD sube",
-      "reading": "Cuestionan las subidas que recoge el 2 años y abren la puerta al giro, si la subida se sostiene.",
+      "case": "Actas menos duras de lo que descuenta el mercado y EURUSD sube con continuidad",
+      "reading": "Cuestionan las subidas que recoge el 2 años y abren la puerta al giro.",
       "action": "enter_after_event"
      }
     ]
    },
    "scenario": 1,
-   "scenario_reason": "El motivo se estanca sin girarse y no está claro que esté descontado del todo, porque el par sigue en mínimos. Las actas del día 30 son la prueba a vigilar antes de ir contra el lado saturado.",
+   "scenario_reason": "El motivo se estanca sin girarse y no está descontado del todo: el par sigue marcando mínimos. Las actas de hoy son la prueba a vigilar antes de ir contra el lado saturado.",
    "sheet_ids": [
-    "currency_sheet:EUR:20261229T1555Z",
-    "currency_sheet:USD:20261229T1555Z"
+    "currency_sheet:EUR:20261230T1528Z",
+    "currency_sheet:USD:20261230T1528Z"
    ]
   },
   "NZDUSD": {
@@ -809,8 +815,8 @@
   },
   "USDCAD": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:USDCAD:20261229T1558Z",
-   "as_of": "2026-12-29T15:58:00Z",
+   "record_id": "pair_verdict:USDCAD:20261230T1531Z",
+   "as_of": "2026-12-30T15:31:00Z",
    "model": "claude-sonnet-5-6",
    "prompt_version": "0.2",
    "sources": [
@@ -823,43 +829,11 @@
      "snapshot": null
     },
     {
-     "id": "tipos",
-     "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial",
-     "url": null,
-     "published_at": null,
-     "snapshot": null
-    },
-    {
      "id": "USD-s1",
      "kind": "calendar",
      "title": "Calendario Myfxbook: datos publicados de USD",
      "url": "https://www.myfxbook.com/forex-economic-calendar",
      "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "USD-s12",
-     "kind": "news",
-     "title": "Investing.com, forex: Dollar slips in thin trading as Fed minutes loom",
-     "url": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
-     "published_at": "2026-12-29T14:48:53Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s13",
-     "kind": "news",
-     "title": "Investing.com, forex: Treasury yields jump to multi-week highs as haven demand fades, inflation worries",
-     "url": "https://www.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5105816",
-     "published_at": "2026-12-29T14:13:59Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s17",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: Goldman sees one more Fed hike, then a November cut, defying bond market bets for 2027",
-     "url": "https://investinglive.com/central-banks/goldman-sees-one-more-fed-hike-then-a-november-cut-defying-bond-market-bets-for-2027/",
-     "published_at": "2026-12-29T00:39:04Z",
      "snapshot": null
     },
     {
@@ -871,18 +845,58 @@
      "snapshot": null
     },
     {
-     "id": "CAD-s4",
-     "kind": "speech",
-     "title": "BIS, discursos: Monetary Policy Decision",
-     "url": "https://www.bis.org/speeches/20261215-monetary-policy-decision",
-     "published_at": "2026-12-15T00:00:00Z",
+     "id": "CAD-s2",
+     "kind": "market_data",
+     "title": "Bono a 2 años frente al tipo oficial (BoC)",
+     "url": null,
+     "published_at": null,
      "snapshot": null
     },
     {
-     "id": "agenda",
-     "kind": "calendar",
-     "title": "Agenda Forex Factory de USD y CAD",
-     "url": "https://www.forexfactory.com/calendar",
+     "id": "tipos",
+     "kind": "market_data",
+     "title": "Bono a 2 años frente al tipo oficial",
+     "url": null,
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "USD-s10",
+     "kind": "news",
+     "title": "Investing.com, forex: Treasury yields rise for second day as investors brace for Fed minutes",
+     "url": "https://www.investing.com/news/forex-news/euro-yields-hover-near-1month-highs-capping-inflationscarred-2026-5107181",
+     "published_at": "2026-12-30T14:20:39Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s16",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Fed minutes preview: three things to watch as markets bet on a January rate hike",
+     "url": "https://investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/",
+     "published_at": "2026-12-29T21:27:55Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s18",
+     "kind": "news",
+     "title": "Investing.com, forex: Dollar reaches 22-month high as Fed minutes loom",
+     "url": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
+     "published_at": "2026-12-29T19:36:38Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s23",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Goldman sees one more Fed hike, then a November cut, defying bond market bets for 2027",
+     "url": "https://investinglive.com/central-banks/goldman-sees-one-more-fed-hike-then-a-november-cut-defying-bond-market-bets-for-2027/",
+     "published_at": "2026-12-29T00:39:04Z",
+     "snapshot": null
+    },
+    {
+     "id": "reacciones",
+     "kind": "market_data",
+     "title": "Reacción de USDCAD tras los datos (regla del NewsPivot)",
+     "url": null,
      "published_at": null,
      "snapshot": null
     },
@@ -895,10 +909,10 @@
      "snapshot": null
     },
     {
-     "id": "reacciones",
-     "kind": "market_data",
-     "title": "Reacción de USDCAD tras los datos (regla del NewsPivot)",
-     "url": null,
+     "id": "agenda",
+     "kind": "calendar",
+     "title": "Agenda Forex Factory de USD y CAD",
+     "url": "https://www.forexfactory.com/calendar",
      "published_at": null,
      "snapshot": null
     }
@@ -944,40 +958,40 @@
     }
    ],
    "crowded_side": "long",
-   "motive": "Fed halcón con inflación muy por encima del objetivo y tipos más altos que en Canadá, frente a un CAD lastrado por una inflación menor de lo previsto y los aranceles de EE. UU.",
+   "motive": "Fed halcón, con inflación muy por encima del objetivo y tipos más altos que en Canadá, frente a un CAD lastrado por un IPC menor de lo previsto y los aranceles de EE. UU.",
    "motive_state": "stalling",
    "evidence": [
     {
      "block": "central_bank",
-     "text": "Ni la Fed ni el BoC cambian de postura. La brecha a 2 años de la Fed (+72,5 pb, dato del 24-dic) sigue descontando subidas, aunque Goldman espera solo una más y después un recorte.",
+     "text": "La Fed no cambia de postura y su 2 años está 72,5 pb sobre el tipo oficial, con apuestas por subir en enero. El BoC subió a 2,75% sin comprometer más alzas, aunque su brecha (+54 pb, del 21-dic) aún descuenta subidas.",
      "source_ids": [
-      "tipos",
-      "USD-s17",
-      "CAD-s4"
+      "USD-s16",
+      "CAD-s2",
+      "tipos"
      ]
     },
     {
      "block": "data",
-     "text": "El paquete USD del 23-dic fue mixto: PIB y PCE subyacente en línea, empleo mejor y duraderos peor. Vivienda, industria y sector exterior flojean; los datos del 28-dic en contra aún dan «wait», con solo 2 cierres H4.",
+     "text": "En EE. UU., industria, vivienda y sector exterior decepcionan, pero el PCE sigue alto y el empleo aguanta. En Canadá, todas las medidas del IPC salieron por debajo de lo previsto.",
      "source_ids": [
       "USD-s1",
-      "reacciones"
+      "CAD-s1"
      ]
     },
     {
      "block": "data",
-     "text": "En Canadá el motivo sigue en pie: IPC de noviembre en 2,4% frente a 2,6% esperado. El PIB salió en línea.",
+     "text": "Los datos flojos de EE. UU. del 28-dic iban contra el largo y el lado saturado aguantó (señal wait, 6 cierres H4). El Case-Shiller del 29, en línea, solo pide vigilar la toma de beneficios. No hay señal de giro.",
      "source_ids": [
-      "CAD-s1",
       "reacciones"
      ]
     },
     {
      "block": "narrative",
-     "text": "El tema de tipos de la Fed está maduro y el refugio por Cuba se apaga. El dólar cede el 29-dic, con poco volumen, pese a que las rentabilidades suben a máximos de varias semanas.",
+     "text": "El dólar está en máximos de 22 meses por las apuestas de subidas de la Fed y las rentabilidades al alza. Es un tema maduro y muy conocido. Goldman espera solo una subida más y un recorte en noviembre.",
      "source_ids": [
-      "USD-s12",
-      "USD-s13"
+      "USD-s18",
+      "USD-s10",
+      "USD-s23"
      ]
     }
    ],
@@ -990,12 +1004,20 @@
       "policy_rate": 4.125,
       "yield_2y": 4.85,
       "gap_bp": 72.5,
-      "observed_on": "2026-12-24",
+      "observed_on": "2026-12-28",
+      "source": "docs/data/fundamentals/tipos.json"
+     },
+     {
+      "bank": "BoC",
+      "policy_rate": 2.75,
+      "yield_2y": 3.29,
+      "gap_bp": 54.0,
+      "observed_on": "2026-12-21",
       "source": "docs/data/fundamentals/tipos.json"
      }
     ],
     "price_already_moved": true,
-    "price_note": "Sube 1,7% en 13 semanas y está en el 91% del rango anual, pero cae 0,18% en la semana y apenas avanza (+0,11%) desde el primer max out. La Fed aún tiene subidas descontadas (+72,5 pb); del BoC no hay dato actual del 2 años."
+    "price_note": "Sube 1,62% en 13 semanas y está en el 92,5% del rango anual, pero solo +0,19% desde el primer max out. Las dos brechas descuentan subidas (Fed +72,5 pb; BoC +54 pb, dato del 21-dic): el mercado aún podría recortar las del BoC."
    },
    "catalyst": {
     "event_id": "2026-12-30_USD_fomc-meeting-minutes",
@@ -1005,12 +1027,12 @@
     "outcomes": [
      {
       "case": "Actas menos duras de lo descontado y USDCAD cae",
-      "reading": "Se cuestionan las subidas que descuenta el mercado y el motivo del largo empieza a girarse.",
+      "reading": "Se cuestionan las subidas que descuenta el mercado y el motivo del largo empezaría a girarse. Hay que confirmarlo tras el evento.",
       "action": "enter_after_event"
      },
      {
       "case": "Actas duras o en línea y USDCAD no se extiende o se da la vuelta",
-      "reading": "Buena noticia con mal precio: aviso de agotamiento, pero con el motivo solo en parte descontado hay que confirmarlo.",
+      "reading": "Buena noticia con mal precio: aviso de agotamiento, pero con el motivo solo en parte descontado falta confirmación.",
       "action": "wait"
      },
      {
@@ -1021,16 +1043,16 @@
     ]
    },
    "scenario": 1,
-   "scenario_reason": "El motivo se estanca, pero no se ha girado ni está del todo descontado. Las actas del 30-dic son el catalizador a vigilar; todavía no toca ir contra el largo.",
+   "scenario_reason": "El motivo se estanca, pero no se ha girado ni está del todo descontado. Las actas de hoy a las 19:00Z son el catalizador a vigilar; todavía no toca ir contra el largo.",
    "sheet_ids": [
-    "currency_sheet:USD:20261229T1555Z",
-    "currency_sheet:CAD:20261229T1555Z"
+    "currency_sheet:USD:20261230T1528Z",
+    "currency_sheet:CAD:20261230T1528Z"
    ]
   },
   "USDMXN": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:USDMXN:20261229T1558Z",
-   "as_of": "2026-12-29T15:58:00Z",
+   "record_id": "pair_verdict:USDMXN:20261230T1531Z",
+   "as_of": "2026-12-30T15:31:00Z",
    "model": "claude-sonnet-5-6",
    "prompt_version": "0.2",
    "sources": [
@@ -1043,10 +1065,66 @@
      "snapshot": null
     },
     {
+     "id": "USD-s1",
+     "kind": "calendar",
+     "title": "Calendario Myfxbook: datos publicados de USD",
+     "url": "https://www.myfxbook.com/forex-economic-calendar",
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "USD-s3",
+     "kind": "market_data",
+     "title": "Bono a 2 años frente al tipo oficial (Fed)",
+     "url": null,
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "USD-s16",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Fed minutes preview: three things to watch as markets bet on a January rate hike",
+     "url": "https://investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/",
+     "published_at": "2026-12-29T21:27:55Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s18",
+     "kind": "news",
+     "title": "Investing.com, forex: Dollar reaches 22-month high as Fed minutes loom",
+     "url": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
+     "published_at": "2026-12-29T19:36:38Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s23",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: Goldman sees one more Fed hike, then a November cut, defying bond market bets for 2027",
+     "url": "https://investinglive.com/central-banks/goldman-sees-one-more-fed-hike-then-a-november-cut-defying-bond-market-bets-for-2027/",
+     "published_at": "2026-12-29T00:39:04Z",
+     "snapshot": null
+    },
+    {
+     "id": "MXN-s1",
+     "kind": "calendar",
+     "title": "Calendario Myfxbook: datos publicados de MXN",
+     "url": "https://www.myfxbook.com/forex-economic-calendar",
+     "published_at": null,
+     "snapshot": null
+    },
+    {
      "id": "tipos",
      "kind": "market_data",
      "title": "Bono a 2 años frente al tipo oficial",
      "url": null,
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "agenda",
+     "kind": "calendar",
+     "title": "Agenda Forex Factory de USD y MXN",
+     "url": "https://www.forexfactory.com/calendar",
      "published_at": null,
      "snapshot": null
     },
@@ -1064,54 +1142,6 @@
      "title": "Reacción de USDMXN tras los datos (regla del NewsPivot)",
      "url": null,
      "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "agenda",
-     "kind": "calendar",
-     "title": "Agenda Forex Factory de USD y MXN",
-     "url": "https://www.forexfactory.com/calendar",
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "USD-s1",
-     "kind": "calendar",
-     "title": "Calendario Myfxbook: datos publicados de USD",
-     "url": "https://www.myfxbook.com/forex-economic-calendar",
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "MXN-s1",
-     "kind": "calendar",
-     "title": "Calendario Myfxbook: datos publicados de MXN",
-     "url": "https://www.myfxbook.com/forex-economic-calendar",
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "USD-s12",
-     "kind": "news",
-     "title": "Investing.com, forex: Dollar slips in thin trading as Fed minutes loom",
-     "url": "https://www.investing.com/news/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safehaven-demand-yen-lingers-5105642",
-     "published_at": "2026-12-29T14:48:53Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s13",
-     "kind": "news",
-     "title": "Investing.com, forex: Treasury yields jump to multi-week highs as haven demand fades, inflation worries",
-     "url": "https://www.investing.com/news/forex-news/euro-yields-edge-higher-toward-1month-peaks-as-cuba-risks-fades-5105816",
-     "published_at": "2026-12-29T14:13:59Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s17",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: Goldman sees one more Fed hike, then a November cut, defying bond market bets for 2027",
-     "url": "https://investinglive.com/central-banks/goldman-sees-one-more-fed-hike-then-a-november-cut-defying-bond-market-bets-for-2027/",
-     "published_at": "2026-12-29T00:39:04Z",
      "snapshot": null
     }
    ],
@@ -1156,21 +1186,21 @@
     }
    ],
    "crowded_side": "long",
-   "motive": "Diferencial de tipos a favor del dólar: Fed halcón (subida en diciembre y más alzas descontadas) con inflación muy sobre el objetivo, frente a un Banxico en pausa y un peso sin narrativa propia.",
+   "motive": "Diferencial de tipos a favor del dólar: Fed halcón, con inflación muy sobre el objetivo y más subidas descontadas, frente a un Banxico en pausa y un peso sin narrativa propia.",
    "motive_state": "stalling",
    "evidence": [
     {
      "block": "central_bank",
-     "text": "La Fed sigue halcón sin guidance nueva y el 2 años supera en 72,5 pb al tipo oficial. Banxico mantuvo el 6,25 %. Goldman espera menos subidas de las que descuentan los bonos.",
+     "text": "La Fed no cambia: subió en diciembre y el 2 años supera en 72,5 pb el tipo oficial. Banxico sigue en 6,25 %, sin comunicado ni bono a 2 años para medir su parte.",
      "source_ids": [
+      "USD-s3",
       "tipos",
-      "USD-s17",
       "MXN-s1"
      ]
     },
     {
      "block": "data",
-     "text": "El 23 dic, PIB y PCE subyacente salieron en línea (vigilar toma de beneficios) y los bienes duraderos en contra. El 28, el déficit de bienes fue peor y el par siguió el dato, señal aún provisional.",
+     "text": "El paquete del día 28, con la balanza de bienes como dato principal, salió contra el dólar y el par lo siguió (6 cierres H4). Industria y vivienda empeoran, aunque el empleo mejora y la inflación sigue alta.",
      "source_ids": [
       "reacciones",
       "USD-s1"
@@ -1178,10 +1208,11 @@
     },
     {
      "block": "narrative",
-     "text": "El tema de la Fed halcón está maduro y el apoyo refugio por Cuba se apaga. El dólar cede el 29 pese a rentabilidades en máximos de varias semanas, con poco volumen.",
+     "text": "El dólar está en máximos de 22 meses por las apuestas de subida en enero. El tema es maduro y muy conocido, y Goldman espera menos subidas de las que descuenta el mercado.",
      "source_ids": [
-      "USD-s12",
-      "USD-s13"
+      "USD-s18",
+      "USD-s16",
+      "USD-s23"
      ]
     }
    ],
@@ -1194,12 +1225,12 @@
       "policy_rate": 4.125,
       "yield_2y": 4.85,
       "gap_bp": 72.5,
-      "observed_on": "2026-12-24",
+      "observed_on": "2026-12-28",
       "source": "docs/data/fundamentals/tipos.json"
      }
     ],
     "price_already_moved": true,
-    "price_note": "+11,82 % en 13 semanas y en el 91,8 % del rango anual, pero −1,31 % en la semana y +0,07 % desde el primer max out. La brecha de la Fed (+72,5 pb) ya descuenta más subidas; falta el 2 años de Banxico."
+    "price_note": "+11,16 % en 13 semanas y en el 95,9 % del rango anual, pero solo +0,18 % en la semana y +0,73 % desde el primer max out. La brecha de la Fed (+72,5 pb) ya descuenta más subidas; falta el 2 años de Banxico."
    },
    "catalyst": {
     "event_id": "2026-12-30_USD_fomc-meeting-minutes",
@@ -1230,10 +1261,10 @@
     ]
    },
    "scenario": 2,
-   "scenario_reason": "El motivo está descontado y pierde impulso, pero la Fed no ha cambiado y aún no hay giro. Las actas del día 30 sirven para ver si el par deja de extenderse.",
+   "scenario_reason": "El motivo está descontado y la Fed no ha cambiado, así que aún no hay giro. Las actas de hoy permiten ver si el par deja de extenderse; con el poco volumen de fin de año, conviene confirmar la reacción.",
    "sheet_ids": [
-    "currency_sheet:USD:20261229T1555Z",
-    "currency_sheet:MXN:20261229T1555Z"
+    "currency_sheet:USD:20261230T1528Z",
+    "currency_sheet:MXN:20261230T1528Z"
    ]
   }
  }
