@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T21:27Z",
+ "generado": "2026-12-31T02:46Z",
  "datos": [
   {
    "event_id": "2026-12-30_USD_chicago-pmi",
@@ -16,7 +16,60 @@
    "sorpresa_bruta": -2.7,
    "sorpresa_sigma": null,
    "sigma_n": 0,
-   "reacciones": []
+   "reacciones": [
+    {
+     "pair": "AUDUSD",
+     "crowded_side": "long",
+     "newspivot": 0.64813,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      0.64758,
+      0.64733
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.06213,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.06078,
+      1.06011
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.442,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.44246,
+      1.44236
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 19.89967,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      20.0073,
+      20.002
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
   },
   {
    "event_id": "2026-12-30_EUR_france-unemployment-benefit-claims",
