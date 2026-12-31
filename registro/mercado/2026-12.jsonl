@@ -84,3 +84,5 @@
 {"as_of": "2026-12-30T14:54:01Z", "bank": "Fed", "policy_rate": 4.125, "yield_2y": 4.85, "gap_bp": 72.5, "observed_on": "2026-12-28", "source": "fred('DGS2',) / fred_mid('DFEDTARL', 'DFEDTARU')"}
 {"as_of": "2026-12-30T14:54:01Z", "bank": "BCE", "policy_rate": 2.75, "yield_2y": 3.026, "gap_bp": 27.6, "observed_on": "2026-12-29", "source": "ecb('YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y',) / ecb('FM/D.U2.EUR.4F.KR.DFR.LEV',)"}
 {"as_of": "2026-12-30T14:54:01Z", "bank": "BoC", "policy_rate": 2.75, "yield_2y": 3.29, "gap_bp": 54.0, "observed_on": "2026-12-21", "source": "valet('BD.CDN.2YR.DQ.YLD',) / valet('V39079',)"}
+{"as_of": "2026-12-31T15:05:56Z", "bank": "Fed", "policy_rate": 4.125, "yield_2y": 4.85, "gap_bp": 72.5, "observed_on": "2026-12-29", "source": "fred('DGS2',) / fred_mid('DFEDTARL', 'DFEDTARU')"}
+{"as_of": "2026-12-31T15:05:56Z", "bank": "BoC", "policy_rate": 2.75, "yield_2y": 3.28, "gap_bp": 53.0, "observed_on": "2026-12-22", "source": "valet('BD.CDN.2YR.DQ.YLD',) / valet('V39079',)"}
