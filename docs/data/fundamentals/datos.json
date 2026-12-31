@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T02:46Z",
+ "generado": "2026-12-31T11:02Z",
  "datos": [
   {
    "event_id": "2026-12-30_USD_chicago-pmi",
@@ -94,7 +94,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.06112,
-      1.06078
+      1.06078,
+      1.06011,
+      1.05966,
+      1.05943,
+      1.06067
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -125,7 +129,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.06123,
-      1.06112
+      1.06112,
+      1.06078,
+      1.06011,
+      1.05966,
+      1.05943
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -156,7 +164,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.06123,
-      1.06112
+      1.06112,
+      1.06078,
+      1.06011,
+      1.05966,
+      1.05943
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -187,7 +199,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.06123,
-      1.06112
+      1.06112,
+      1.06078,
+      1.06011,
+      1.05966,
+      1.05943
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -218,7 +234,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.06123,
-      1.06112
+      1.06112,
+      1.06078,
+      1.06011,
+      1.05966,
+      1.05943
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -249,7 +269,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.06123,
-      1.06112
+      1.06112,
+      1.06078,
+      1.06011,
+      1.05966,
+      1.05943
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
@@ -280,7 +304,11 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       1.06123,
-      1.06112
+      1.06112,
+      1.06078,
+      1.06011,
+      1.05966,
+      1.05943
      ],
      "moved_with_surprise": true,
      "recrossed_pivot": false,
