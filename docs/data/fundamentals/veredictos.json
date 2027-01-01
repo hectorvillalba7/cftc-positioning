@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T15:40Z",
+ "generado": "2027-01-01T16:01Z",
  "pares_con_max_out": [
   "AUDUSD",
   "EURUSD",
@@ -13,8 +13,8 @@
  "veredictos": {
   "AUDUSD": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:AUDUSD:20261231T1540Z",
-   "as_of": "2026-12-31T15:40:00Z",
+   "record_id": "pair_verdict:AUDUSD:20270101T1601Z",
+   "as_of": "2027-01-01T16:01:00Z",
    "model": "claude-sonnet-5-6",
    "prompt_version": "0.2",
    "sources": [
@@ -27,75 +27,11 @@
      "snapshot": null
     },
     {
-     "id": "AUD-s1",
-     "kind": "calendar",
-     "title": "Calendario Myfxbook: datos publicados de AUD",
-     "url": "https://www.myfxbook.com/forex-economic-calendar",
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "AUD-s2",
+     "id": "tipos",
      "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial (RBA)",
+     "title": "Bono a 2 años frente al tipo oficial",
      "url": null,
      "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "AUD-s4",
-     "kind": "news",
-     "title": "investingLive, noticias: China's factories shrink for a third month, but high-tech makers are still growing",
-     "url": "https://investinglive.com/news/china-s-factories-shrink-for-a-third-month-but-high-tech-makers-are-still-growing/",
-     "published_at": "2026-12-31T01:47:28Z",
-     "snapshot": null
-    },
-    {
-     "id": "AUD-s5",
-     "kind": "news",
-     "title": "investingLive, noticias: Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
-     "url": "https://investinglive.com/news/morning-kickstart-us-dollar-mostly-higher-as-markets-await-the-fed-minutes/",
-     "published_at": "2026-12-30T13:22:31Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s1",
-     "kind": "calendar",
-     "title": "Calendario Myfxbook: datos publicados de USD",
-     "url": "https://www.myfxbook.com/forex-economic-calendar",
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "USD-s2",
-     "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial (Fed)",
-     "url": null,
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "USD-s5",
-     "kind": "statement",
-     "title": "Fed, política monetaria: Minutes of the Federal Open Market Committee, December 8-9, 2026",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-     "published_at": "2026-12-30T19:00:00Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s14",
-     "kind": "news",
-     "title": "Investing.com, forex: Dollar closes out best year since 2015 as Fed hike bets swamp euro, pound",
-     "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
-     "published_at": "2026-12-31T10:39:27Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s27",
-     "kind": "news",
-     "title": "investingLive, bancos centrales: Fed minutes: Almost all participants see further rate hikes as appropriate",
-     "url": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/",
-     "published_at": "2026-12-30T19:05:30Z",
      "snapshot": null
     },
     {
@@ -112,6 +48,54 @@
      "title": "Reacción de AUDUSD tras los datos (regla del NewsPivot)",
      "url": null,
      "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "AUD-s2",
+     "kind": "market_data",
+     "title": "Bono a 2 años frente al tipo oficial (RBA)",
+     "url": null,
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "USD-s2",
+     "kind": "market_data",
+     "title": "Bono a 2 años frente al tipo oficial (Fed)",
+     "url": null,
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "USD-s1",
+     "kind": "calendar",
+     "title": "Calendario Myfxbook: datos publicados de USD",
+     "url": "https://www.myfxbook.com/forex-economic-calendar",
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "AUD-s5",
+     "kind": "news",
+     "title": "investingLive, noticias: Morning Kickstart: US dollar mostly higher as markets await the Fed minutes",
+     "url": "https://investinglive.com/news/morning-kickstart-us-dollar-mostly-higher-as-markets-await-the-fed-minutes/",
+     "published_at": "2026-12-30T13:22:31Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s8",
+     "kind": "news",
+     "title": "Investing.com, forex: Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound",
+     "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
+     "published_at": "2026-12-31T20:58:05Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s9",
+     "kind": "news",
+     "title": "investingLive, noticias: US yields surge in 2026 as the Fed/Markets gets it wrong",
+     "url": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
+     "published_at": "2026-12-31T19:10:53Z",
      "snapshot": null
     }
    ],
@@ -134,35 +118,27 @@
    "evidence": [
     {
      "block": "central_bank",
-     "text": "Actas de la Fed duras: casi todos ven apropiadas más subidas y un par admiten pasos mayores. El 2 años supera en 72,5 pb al tipo de la Fed; en el RBA queda 26,7 pb por debajo (dato del 23 dic). El diferencial esperado va contra el largo.",
+     "text": "La Fed ve apropiadas más subidas y su 2 años está 70,5 pb sobre el tipo. El del RBA está 26,7 pb por debajo (dato del 23 dic), aunque el banco no ha confirmado recortes. Sin mensajes nuevos.",
      "source_ids": [
-      "USD-s5",
-      "USD-s27",
+      "tipos",
       "USD-s2",
       "AUD-s2"
      ]
     },
     {
      "block": "data",
-     "text": "Chicago PMI flojo (53,9 vs 56,6) favorecía al largo y AUDUSD no lo siguió: señal de giro, pero provisional (2 cierres H4), de impacto medio y con las actas publicadas horas después.",
+     "text": "Peticiones iniciales (188K vs 185K): señal de giro, provisional (2 cierres H4) y con sorpresa mínima; las continuas salieron en sentido contrario. El PMI de Chicago quedó en «wait». No basta como giro.",
      "source_ids": [
       "reacciones",
       "USD-s1"
      ]
     },
     {
-     "block": "data",
-     "text": "Australia no da apoyo claro: empleo mixto (+17,9K vs 25K; paro 4,8% vs 4,9%) y manufactura china en contracción, compensada solo en parte por mejores servicios.",
-     "source_ids": [
-      "AUD-s1",
-      "AUD-s4"
-     ]
-    },
-    {
      "block": "narrative",
-     "text": "El dólar cierra su mejor año desde 2015 por las apuestas de subidas y el AUD fue la principal más débil al inicio de la sesión americana del 30 dic. Es un tema conocido y maduro.",
+     "text": "Las subidas de la Fed y las rentabilidades altas sostienen al dólar, y al AUD le pesa el descuento de recortes. Ambas narrativas son adversas al largo, pero maduras y muy conocidas.",
      "source_ids": [
-      "USD-s14",
+      "USD-s8",
+      "USD-s9",
       "AUD-s5"
      ]
     }
@@ -182,27 +158,27 @@
      {
       "bank": "Fed",
       "policy_rate": 4.125,
-      "yield_2y": 4.85,
-      "gap_bp": 72.5,
-      "observed_on": "2026-12-29",
+      "yield_2y": 4.83,
+      "gap_bp": 70.5,
+      "observed_on": "2026-12-30",
       "source": "docs/data/fundamentals/tipos.json"
      }
     ],
     "price_already_moved": false,
-    "price_note": "El par no se ha movido a favor del largo: −2% en 4 semanas, −7,13% en 13 y −0,5% desde el max out, cerca del mínimo anual. La brecha del 2 años (RBA −26,7 pb, Fed +72,5 pb) tampoco recoge su motivo."
+    "price_note": "El par no se ha movido a favor del largo: −2,39% en 4 semanas, −6,74% en 13 y −0,7% desde el max out, cerca del mínimo anual. La brecha del 2 años (RBA −26,7 pb, Fed +70,5 pb) tampoco recoge su motivo."
    },
    "catalyst": null,
    "scenario": 1,
-   "scenario_reason": "Las pruebas van contra el largo, pero la agenda no trae catalizador: toca esperar. «Estancado» refleja esa falta de escenario 3, no un apoyo al largo. El veredicto anterior analizaba un corto y no es comparable.",
+   "scenario_reason": "Las pruebas pesan contra el largo, pero no hay novedades de fondo ni catalizador en la agenda: toca esperar. «Estancado» no significa que los fundamentales apoyen al largo.",
    "sheet_ids": [
-    "currency_sheet:AUD:20261231T1537Z",
-    "currency_sheet:USD:20261231T1537Z"
+    "currency_sheet:AUD:20270101T1558Z",
+    "currency_sheet:USD:20270101T1558Z"
    ]
   },
   "EURUSD": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:EURUSD:20261231T1540Z",
-   "as_of": "2026-12-31T15:40:00Z",
+   "record_id": "pair_verdict:EURUSD:20270101T1601Z",
+   "as_of": "2027-01-01T16:01:00Z",
    "model": "claude-sonnet-5-6",
    "prompt_version": "0.2",
    "sources": [
@@ -215,35 +191,35 @@
      "snapshot": null
     },
     {
-     "id": "USD-s5",
-     "kind": "statement",
-     "title": "Fed, política monetaria: Minutes of the Federal Open Market Committee, December 8-9, 2026",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-     "published_at": "2026-12-30T19:00:00Z",
+     "id": "USD-s1",
+     "kind": "calendar",
+     "title": "Calendario Myfxbook: datos publicados de USD",
+     "url": "https://www.myfxbook.com/forex-economic-calendar",
+     "published_at": null,
      "snapshot": null
     },
     {
-     "id": "USD-s27",
+     "id": "USD-s2",
+     "kind": "market_data",
+     "title": "Bono a 2 años frente al tipo oficial (Fed)",
+     "url": null,
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "USD-s4",
+     "kind": "speech",
+     "title": "BIS, discursos: Cross currents in the US economy and outlook for monetary policy",
+     "url": "https://www.bis.org/speeches/20261231-cross-currents-us-economy-and-outlook-monetary-policy",
+     "published_at": "2026-12-31T00:00:00Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s9",
      "kind": "news",
-     "title": "investingLive, bancos centrales: Fed minutes: Almost all participants see further rate hikes as appropriate",
-     "url": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/",
-     "published_at": "2026-12-30T19:05:30Z",
-     "snapshot": null
-    },
-    {
-     "id": "EUR-s3",
-     "kind": "statement",
-     "title": "BCE, prensa: Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
-     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
-     "published_at": "2026-12-24T08:00:00+01:00",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s11",
-     "kind": "news",
-     "title": "investingLive, noticias: US initial jobless claims 188K vs 190K estimate",
-     "url": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/",
-     "published_at": "2026-12-31T13:30:28Z",
+     "title": "investingLive, noticias: US yields surge in 2026 as the Fed/Markets gets it wrong",
+     "url": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
+     "published_at": "2026-12-31T19:10:53Z",
      "snapshot": null
     },
     {
@@ -255,10 +231,34 @@
      "snapshot": null
     },
     {
-     "id": "USD-s1",
-     "kind": "calendar",
-     "title": "Calendario Myfxbook: datos publicados de USD",
-     "url": "https://www.myfxbook.com/forex-economic-calendar",
+     "id": "EUR-s2",
+     "kind": "market_data",
+     "title": "Bono a 2 años frente al tipo oficial (BCE)",
+     "url": null,
+     "published_at": null,
+     "snapshot": null
+    },
+    {
+     "id": "EUR-s3",
+     "kind": "statement",
+     "title": "BCE, prensa: Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+     "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+     "published_at": "2026-12-24T08:00:00+01:00",
+     "snapshot": null
+    },
+    {
+     "id": "EUR-s9",
+     "kind": "news",
+     "title": "Investing.com, forex: Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound",
+     "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
+     "published_at": "2026-12-31T20:58:05Z",
+     "snapshot": null
+    },
+    {
+     "id": "precio",
+     "kind": "market_data",
+     "title": "Cierres diarios de EURUSD (Yahoo Finance)",
+     "url": "https://finance.yahoo.com/quote/EURUSD=X",
      "published_at": null,
      "snapshot": null
     },
@@ -267,38 +267,6 @@
      "kind": "market_data",
      "title": "Reacción de EURUSD tras los datos (regla del NewsPivot)",
      "url": null,
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "EUR-s11",
-     "kind": "news",
-     "title": "Investing.com, forex: Dollar closes out best year since 2015 as Fed hike bets swamp euro, pound",
-     "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
-     "published_at": "2026-12-31T10:39:27Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s10",
-     "kind": "news",
-     "title": "Investing.com, forex: U.S. 10-year yield heads for 1st year-end above 5% since 2001 on Fed pivots",
-     "url": "https://www.investing.com/news/forex-news/us-10year-yield-heads-for-1st-yearend-above-5-since-2001-on-fed-pivots-5108771",
-     "published_at": "2026-12-31T14:07:07Z",
-     "snapshot": null
-    },
-    {
-     "id": "tipos",
-     "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial",
-     "url": null,
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "precio",
-     "kind": "market_data",
-     "title": "Cierres diarios de EURUSD (Yahoo Finance)",
-     "url": "https://finance.yahoo.com/quote/EURUSD=X",
      "published_at": null,
      "snapshot": null
     }
@@ -317,40 +285,41 @@
     }
    ],
    "crowded_side": "short",
-   "motive": "Diferencial de tipos a favor del dólar (Fed halcón con inflación persistente frente a un BCE que descuenta menos subidas), más el crecimiento flojo de Alemania y el deterioro del sector exterior de la eurozona.",
-   "motive_state": "strengthening",
+   "motive": "Diferencial de tipos a favor del dólar (Fed halcón con inflación persistente frente a un BCE del que se descuentan menos subidas), crecimiento flojo en Alemania y deterioro del sector exterior de la eurozona.",
+   "motive_state": "stalling",
    "evidence": [
     {
      "block": "central_bank",
-     "text": "Actas del FOMC duras: casi todos ven apropiadas más subidas y un par contemplan pasos de más de 25 pb. El BCE no trae cambios.",
+     "text": "La Fed sigue más halcón que el BCE: el 2 años está 70,5 pb sobre el tipo oficial frente a 27,6 pb en el BCE. Sin mensajes nuevos; la brecha de la Fed baja algo desde 72,5 pb.",
      "source_ids": [
-      "USD-s5",
-      "USD-s27",
+      "USD-s2",
+      "EUR-s2",
+      "USD-s4",
       "EUR-s3"
      ]
     },
     {
      "block": "data",
-     "text": "Paro semanal de EE. UU. firme (188K frente a 190K). En la eurozona, el paro registrado en Francia sube y el déficit comercial sale mucho peor de lo esperado.",
-     "source_ids": [
-      "USD-s11",
-      "EUR-s1"
-     ]
-    },
-    {
-     "block": "data",
-     "text": "Contrapunto: Dallas Fed flojo (-1,9 frente a 6,5) con señal de giro, y vivienda e industria de EE. UU. se deterioran. Es un dato de impacto medio que no cambia el cuadro.",
+     "text": "EE. UU. flaquea en industria, vivienda y sector exterior, pero el par no subió con fuerza sostenida: las señales son casi todas de espera. Solo el Dallas Fed, un dato secundario, apunta a sumarse al giro.",
      "source_ids": [
       "reacciones",
       "USD-s1"
      ]
     },
     {
-     "block": "narrative",
-     "text": "El dólar cierra su mejor año desde 2015 porque las apuestas por subidas de la Fed pesan sobre el euro. Es un tema maduro y muy conocido.",
+     "block": "data",
+     "text": "La eurozona sigue floja: déficit comercial mucho peor de lo previsto, paro en Francia al alza e inflación española por debajo del consenso.",
      "source_ids": [
-      "EUR-s11",
-      "USD-s10"
+      "EUR-s1",
+      "reacciones"
+     ]
+    },
+    {
+     "block": "narrative",
+     "text": "La prensa repite que las apuestas por subidas de la Fed pesan sobre el euro y que el dólar cierra su mejor año en más de una década. Es un tema vigente, pero maduro y muy conocido.",
+     "source_ids": [
+      "EUR-s9",
+      "USD-s9"
      ]
     }
    ],
@@ -369,21 +338,21 @@
      {
       "bank": "Fed",
       "policy_rate": 4.125,
-      "yield_2y": 4.85,
-      "gap_bp": 72.5,
-      "observed_on": "2026-12-29",
+      "yield_2y": 4.83,
+      "gap_bp": 70.5,
+      "observed_on": "2026-12-30",
       "source": "docs/data/fundamentals/tipos.json"
      }
     ],
     "price_already_moved": true,
-    "price_note": "Cierre en el mínimo de 52 semanas (-1,18% en la semana, -1,93% desde el max out). La brecha a 2 años (Fed +72,5 pb, BCE +27,6 pb, del 29-dic, antes de las actas) ya recoge subidas, pero el par sigue extendiéndose."
+    "price_note": "El par cierra en el mínimo de 52 semanas (-1,15% en la semana, -2,16% desde el primer max out). Las brechas a 2 años ya recogen subidas, sobre todo de la Fed, pero el precio aún no muestra que deje de extenderse."
    },
    "catalyst": null,
    "scenario": 1,
-   "scenario_reason": "Las actas refuerzan el motivo y el par sigue marcando mínimos, así que no está descontado del todo. Además, la agenda no trae ningún evento que pueda girarlo: toca esperar.",
+   "scenario_reason": "El motivo sigue en pie, aunque sin novedades, y no hay señal clara de giro. Además, la agenda no trae ningún evento que pueda darle la vuelta: toca esperar.",
    "sheet_ids": [
-    "currency_sheet:EUR:20261231T1537Z",
-    "currency_sheet:USD:20261231T1537Z"
+    "currency_sheet:EUR:20270101T1558Z",
+    "currency_sheet:USD:20270101T1558Z"
    ]
   },
   "NZDUSD": {
@@ -678,8 +647,8 @@
   },
   "USDCAD": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:USDCAD:20261231T1540Z",
-   "as_of": "2026-12-31T15:40:00Z",
+   "record_id": "pair_verdict:USDCAD:20270101T1601Z",
+   "as_of": "2027-01-01T16:01:00Z",
    "model": "claude-sonnet-5-6",
    "prompt_version": "0.2",
    "sources": [
@@ -700,31 +669,31 @@
      "snapshot": null
     },
     {
-     "id": "USD-s5",
-     "kind": "statement",
-     "title": "Fed, política monetaria: Minutes of the Federal Open Market Committee, December 8-9, 2026",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-     "published_at": "2026-12-30T19:00:00Z",
+     "id": "USD-s2",
+     "kind": "market_data",
+     "title": "Bono a 2 años frente al tipo oficial (Fed)",
+     "url": null,
+     "published_at": null,
      "snapshot": null
     },
     {
-     "id": "USD-s11",
+     "id": "USD-s8",
      "kind": "news",
-     "title": "investingLive, noticias: US initial jobless claims 188K vs 190K estimate",
-     "url": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/",
-     "published_at": "2026-12-31T13:30:28Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s14",
-     "kind": "news",
-     "title": "Investing.com, forex: Dollar closes out best year since 2015 as Fed hike bets swamp euro, pound",
+     "title": "Investing.com, forex: Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound",
      "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
-     "published_at": "2026-12-31T10:39:27Z",
+     "published_at": "2026-12-31T20:58:05Z",
      "snapshot": null
     },
     {
-     "id": "USD-s22",
+     "id": "USD-s9",
+     "kind": "news",
+     "title": "investingLive, noticias: US yields surge in 2026 as the Fed/Markets gets it wrong",
+     "url": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
+     "published_at": "2026-12-31T19:10:53Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s21",
      "kind": "news",
      "title": "investingLive, bancos centrales: 12 of 16 Fed hiking cycles led to recession. Three clues to whether 2027 will too",
      "url": "https://investinglive.com/central-banks/12-of-16-fed-hiking-cycles-led-to-recession-three-clues-to-whether-2027-will-too/",
@@ -732,11 +701,11 @@
      "snapshot": null
     },
     {
-     "id": "USD-s27",
+     "id": "USD-s24",
      "kind": "news",
-     "title": "investingLive, bancos centrales: Fed minutes: Almost all participants see further rate hikes as appropriate",
-     "url": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/",
-     "published_at": "2026-12-30T19:05:30Z",
+     "title": "investingLive, bancos centrales: Event calendar in Asia Thursday, Dec. 31, 2026: China PMIs after impactful FOMC minutes",
+     "url": "https://investinglive.com/central-banks/event-calendar-in-asia-thursday-dec-31-2026-china-pmis-after-impactful-fomc-minutes/",
+     "published_at": "2026-12-30T20:54:04Z",
      "snapshot": null
     },
     {
@@ -751,14 +720,6 @@
      "id": "CAD-s2",
      "kind": "market_data",
      "title": "Bono a 2 años frente al tipo oficial (BoC)",
-     "url": null,
-     "published_at": null,
-     "snapshot": null
-    },
-    {
-     "id": "tipos",
-     "kind": "market_data",
-     "title": "Bono a 2 años frente al tipo oficial",
      "url": null,
      "published_at": null,
      "snapshot": null
@@ -821,40 +782,34 @@
     }
    ],
    "crowded_side": "long",
-   "motive": "Fed halcón con inflación muy por encima del objetivo y tipos más altos que en Canadá, frente a un CAD lastrado por un IPC menor de lo previsto y los aranceles de EE. UU.",
+   "motive": "Fed halcón, con inflación muy por encima del objetivo y tipos más altos que en Canadá, frente a un CAD lastrado por un IPC menor de lo previsto y los aranceles de EE. UU.",
    "motive_state": "stalling",
    "evidence": [
     {
      "block": "central_bank",
-     "text": "Las actas confirman que casi todos en la Fed ven apropiadas más subidas y un par contemplan pasos mayores. El BoC subió, pero deja la senda a los datos. El motivo sigue en pie, sin giro.",
+     "text": "Sin cambios de postura: las actas de la Fed dan por apropiadas más subidas. El BoC subió en diciembre, pero no compromete más alzas y el IPC posterior salió bajo lo previsto.",
      "source_ids": [
-      "USD-s5",
-      "USD-s27",
+      "USD-s24",
+      "USD-s2",
+      "CAD-s1",
       "CAD-s2"
      ]
     },
     {
      "block": "data",
-     "text": "El paro semanal (188K) sigue firme y en Canadá el IPC salió bajo lo previsto. En contra, industria, vivienda y sector exterior de EE. UU. empeoran.",
+     "text": "Comercio exterior, Dallas Fed y PMI de Chicago salieron contra el largo y este aguantó (señal «wait»). Case-Shiller, en línea, pide vigilar la toma de beneficios. Las peticiones de paro, mixtas, aún son provisionales.",
      "source_ids": [
-      "USD-s1",
-      "USD-s11",
-      "CAD-s1"
-     ]
-    },
-    {
-     "block": "data",
-     "text": "Tras la balanza de bienes, Dallas Fed y Chicago PMI (este provisional), todos contra el largo, la señal es esperar: el lado saturado aguanta los datos en contra.",
-     "source_ids": [
-      "reacciones"
+      "reacciones",
+      "USD-s1"
      ]
     },
     {
      "block": "narrative",
-     "text": "El dólar cierra su mejor año desde 2015 por las apuestas de subidas. El tema apoya al largo, pero está maduro y ya crece el debate sobre una recesión en 2027.",
+     "text": "El dólar cierra su mejor año desde 2014 por las apuestas de subidas, con rentabilidades disparadas. El tema sigue vigente, pero está maduro y crece el temor a que las alzas acaben en recesión en 2027.",
      "source_ids": [
-      "USD-s14",
-      "USD-s22"
+      "USD-s8",
+      "USD-s9",
+      "USD-s21"
      ]
     }
    ],
@@ -865,35 +820,35 @@
      {
       "bank": "Fed",
       "policy_rate": 4.125,
-      "yield_2y": 4.85,
-      "gap_bp": 72.5,
-      "observed_on": "2026-12-29",
+      "yield_2y": 4.83,
+      "gap_bp": 70.5,
+      "observed_on": "2026-12-30",
       "source": "docs/data/fundamentals/tipos.json"
      },
      {
       "bank": "BoC",
       "policy_rate": 2.75,
-      "yield_2y": 3.28,
-      "gap_bp": 53.0,
-      "observed_on": "2026-12-22",
+      "yield_2y": 3.27,
+      "gap_bp": 52.0,
+      "observed_on": "2026-12-23",
       "source": "docs/data/fundamentals/tipos.json"
      }
     ],
     "price_already_moved": true,
-    "price_note": "Sube 1,65% en 13 semanas y está en el 94,5% del rango anual, con solo +0,32% desde el primer max out. La brecha de la Fed (+72,5 pb) ya descuenta subidas; la del BoC (+53 pb, del 22-dic) aún puede recortarse."
+    "price_note": "Sube 1,63% en 4 semanas y está en el 98,3% del rango anual (+0,59% desde el primer max out). La brecha de la Fed (+70,5 pb) ya descuenta subidas; la del BoC (+52 pb, dato del 23-dic) aún puede recortarse a favor del largo."
    },
    "catalyst": null,
    "scenario": 1,
-   "scenario_reason": "El motivo sigue en pie, estancado y solo en parte descontado, y la agenda de esta semana no trae ningún catalizador. Todavía no toca ir contra el largo.",
+   "scenario_reason": "El motivo sigue en pie, sin reforzarse, y solo en parte descontado; además, la agenda no trae ningún catalizador. El par aguanta los datos en contra, así que todavía no toca ir contra el largo.",
    "sheet_ids": [
-    "currency_sheet:USD:20261231T1537Z",
-    "currency_sheet:CAD:20261231T1537Z"
+    "currency_sheet:USD:20270101T1558Z",
+    "currency_sheet:CAD:20270101T1558Z"
    ]
   },
   "USDMXN": {
    "schema_version": "0.1",
-   "record_id": "pair_verdict:USDMXN:20261231T1540Z",
-   "as_of": "2026-12-31T15:40:00Z",
+   "record_id": "pair_verdict:USDMXN:20270101T1601Z",
+   "as_of": "2027-01-01T16:01:00Z",
    "model": "claude-sonnet-5-6",
    "prompt_version": "0.2",
    "sources": [
@@ -914,43 +869,43 @@
      "snapshot": null
     },
     {
-     "id": "USD-s5",
-     "kind": "statement",
-     "title": "Fed, política monetaria: Minutes of the Federal Open Market Committee, December 8-9, 2026",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
-     "published_at": "2026-12-30T19:00:00Z",
+     "id": "USD-s2",
+     "kind": "market_data",
+     "title": "Bono a 2 años frente al tipo oficial (Fed)",
+     "url": null,
+     "published_at": null,
      "snapshot": null
     },
     {
-     "id": "USD-s10",
-     "kind": "news",
-     "title": "Investing.com, forex: U.S. 10-year yield heads for 1st year-end above 5% since 2001 on Fed pivots",
-     "url": "https://www.investing.com/news/forex-news/us-10year-yield-heads-for-1st-yearend-above-5-since-2001-on-fed-pivots-5108771",
-     "published_at": "2026-12-31T14:07:07Z",
+     "id": "USD-s4",
+     "kind": "speech",
+     "title": "BIS, discursos: Cross currents in the US economy and outlook for monetary policy",
+     "url": "https://www.bis.org/speeches/20261231-cross-currents-us-economy-and-outlook-monetary-policy",
+     "published_at": "2026-12-31T00:00:00Z",
      "snapshot": null
     },
     {
-     "id": "USD-s11",
+     "id": "USD-s8",
      "kind": "news",
-     "title": "investingLive, noticias: US initial jobless claims 188K vs 190K estimate",
-     "url": "https://investinglive.com/news/us-initial-jobless-claims-188k-vs-190k-estimate/",
-     "published_at": "2026-12-31T13:30:28Z",
-     "snapshot": null
-    },
-    {
-     "id": "USD-s14",
-     "kind": "news",
-     "title": "Investing.com, forex: Dollar closes out best year since 2015 as Fed hike bets swamp euro, pound",
+     "title": "Investing.com, forex: Dollar closes out best year since 2014 as Fed hike bets swamp euro, pound",
      "url": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-eyes-best-year-since-2015-yen-nears-intervention-5108458",
-     "published_at": "2026-12-31T10:39:27Z",
+     "published_at": "2026-12-31T20:58:05Z",
      "snapshot": null
     },
     {
-     "id": "USD-s27",
+     "id": "USD-s9",
      "kind": "news",
-     "title": "investingLive, bancos centrales: Fed minutes: Almost all participants see further rate hikes as appropriate",
-     "url": "https://investinglive.com/central-banks/fed-minutes-almost-all-participants-see-further-rate-hikes-as-appropriate/",
-     "published_at": "2026-12-30T19:05:30Z",
+     "title": "investingLive, noticias: US yields surge in 2026 as the Fed/Markets gets it wrong",
+     "url": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
+     "published_at": "2026-12-31T19:10:53Z",
+     "snapshot": null
+    },
+    {
+     "id": "USD-s21",
+     "kind": "news",
+     "title": "investingLive, bancos centrales: 12 of 16 Fed hiking cycles led to recession. Three clues to whether 2027 will too",
+     "url": "https://investinglive.com/central-banks/12-of-16-fed-hiking-cycles-led-to-recession-three-clues-to-whether-2027-will-too/",
+     "published_at": "2026-12-30T22:57:36Z",
      "snapshot": null
     },
     {
@@ -1009,21 +964,22 @@
     }
    ],
    "crowded_side": "long",
-   "motive": "Diferencial de tipos a favor del dólar: Fed halcón, con inflación muy sobre el objetivo y más subidas descontadas, frente a un Banxico en pausa y un peso sin narrativa propia.",
+   "motive": "Fed halcón, con inflación muy sobre el objetivo y más subidas descontadas, que estrecha a favor del dólar el diferencial frente a un Banxico en pausa y un peso sin narrativa propia.",
    "motive_state": "stalling",
    "evidence": [
     {
      "block": "central_bank",
-     "text": "Las actas del FOMC confirman que casi todos ven apropiadas más subidas y un par contemplan pasos mayores. Banxico sigue en 6,25 % sin comunicado ni declaraciones en las fuentes.",
+     "text": "Sin mensajes nuevos de la Fed: las actas apoyan más subidas y la brecha del 2 años sigue positiva (+70,5 pb, frente a +72,5). Banxico mantiene el 6,25 % sin comunicado ni declaraciones en las fuentes.",
      "source_ids": [
-      "USD-s5",
-      "USD-s27",
-      "MXN-s1"
+      "USD-s2",
+      "USD-s4",
+      "MXN-s1",
+      "tipos"
      ]
     },
     {
      "block": "data",
-     "text": "El paquete del 28 dic (balanza de bienes) fue contra el dólar y el par lo siguió (señal definitiva). Con Dallas Fed y Chicago PMI, el lado largo aguantó; la de Chicago es provisional.",
+     "text": "El 28 dic, la balanza de bienes (dato principal) salió en contra del dólar y el par lo siguió (señal definitiva de sumarse al giro). Después, Dallas Fed, PMI de Chicago y peticiones de paro dieron solo «esperar».",
      "source_ids": [
       "reacciones",
       "USD-s1"
@@ -1031,19 +987,19 @@
     },
     {
      "block": "data",
-     "text": "El dato de paro (188K) sigue firme y la inflación PCE alta, pero industria, vivienda y sector exterior se deterioran. En México, el superávit comercial superó el consenso.",
+     "text": "En EE. UU. la inflación y el PIB sostienen a la Fed, pero vivienda, industria y sector exterior empeoran. En México, el superávit comercial superó lo esperado, un dato aislado que favorece al peso.",
      "source_ids": [
-      "USD-s11",
       "USD-s1",
       "MXN-s1"
      ]
     },
     {
      "block": "narrative",
-     "text": "La historia de subidas de la Fed y del mejor año del dólar desde 2015 sostiene al lado largo, pero es un tema maduro y muy conocido.",
+     "text": "El dólar cierra su mejor año en más de una década por las apuestas de subidas: el tema sigue vigente, pero es muy conocido y ya se habla del riesgo de recesión en 2027.",
      "source_ids": [
-      "USD-s14",
-      "USD-s10"
+      "USD-s8",
+      "USD-s9",
+      "USD-s21"
      ]
     }
    ],
@@ -1054,21 +1010,21 @@
      {
       "bank": "Fed",
       "policy_rate": 4.125,
-      "yield_2y": 4.85,
-      "gap_bp": 72.5,
-      "observed_on": "2026-12-29",
+      "yield_2y": 4.83,
+      "gap_bp": 70.5,
+      "observed_on": "2026-12-30",
       "source": "docs/data/fundamentals/tipos.json"
      }
     ],
     "price_already_moved": true,
-    "price_note": "+10,84 % en 13 semanas y en el 96,6 % del rango anual, pero solo +0,28 % en la semana. La brecha de la Fed (+72,5 pb, del 29 dic, previa a las actas) ya descuenta más subidas; falta el 2 años de Banxico."
+    "price_note": "+10,74 % en 13 semanas y en el 97,2 % del rango anual (+0,53 % en la semana). La brecha de la Fed (+70,5 pb) ya descuenta más subidas; falta el 2 años de Banxico para medir el otro lado."
    },
    "catalyst": null,
    "scenario": 1,
-   "scenario_reason": "El motivo está descontado pero no se ha girado, y tras las actas la agenda no trae ningún evento que pueda darle la vuelta. Sin catalizador, toca esperar.",
+   "scenario_reason": "El motivo está descontado y no gana impulso, pero tampoco se ha girado, y la agenda de la semana no trae ningún evento que pueda darle la vuelta. La señal del 28 dic no basta sin catalizador: toca esperar.",
    "sheet_ids": [
-    "currency_sheet:USD:20261231T1537Z",
-    "currency_sheet:MXN:20261231T1537Z"
+    "currency_sheet:USD:20270101T1558Z",
+    "currency_sheet:MXN:20270101T1558Z"
    ]
   }
  }
