@@ -1,6 +1,216 @@
 {
- "generado": "2026-12-31T11:02Z",
+ "generado": "2027-01-01T00:42Z",
  "datos": [
+  {
+   "event_id": "2026-12-31_USD_continuing-jobless-claims",
+   "divisa": "USD",
+   "tipo": "data",
+   "dato": "Continuing Jobless Claims",
+   "publicado": "2026-12-31T13:30Z",
+   "impacto": "high",
+   "unidad": "K",
+   "real": 1637000.0,
+   "consenso": 1658000.0,
+   "anterior": 1638000.0,
+   "mas_alto_es_bueno": false,
+   "sorpresa_bruta": -21000.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 2,
+   "reacciones": [
+    {
+     "pair": "AUDUSD",
+     "crowded_side": "long",
+     "newspivot": 0.64817,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      0.64851,
+      0.64813
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "join_reversal"
+    },
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.05809,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.05809,
+      1.05519
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.4441,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      1.4433,
+      1.44421
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 20.0204,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      20.02902,
+      20.0242
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
+  },
+  {
+   "event_id": "2026-12-31_USD_initial-jobless-claims",
+   "divisa": "USD",
+   "tipo": "data",
+   "dato": "Initial Jobless Claims",
+   "publicado": "2026-12-31T13:30Z",
+   "impacto": "high",
+   "unidad": "K",
+   "real": 188000.0,
+   "consenso": 185000.0,
+   "anterior": 182000.0,
+   "mas_alto_es_bueno": false,
+   "sorpresa_bruta": 3000.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 2,
+   "reacciones": [
+    {
+     "pair": "AUDUSD",
+     "crowded_side": "long",
+     "newspivot": 0.64817,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      0.64851,
+      0.64813
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.05809,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.05809,
+      1.05519
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.4441,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.4433,
+      1.44421
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 20.0204,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      20.02902,
+      20.0242
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
+  },
+  {
+   "event_id": "2026-12-31_USD_jobless-claims-4-week-average",
+   "divisa": "USD",
+   "tipo": "data",
+   "dato": "Jobless Claims 4-week Average",
+   "publicado": "2026-12-31T13:30Z",
+   "impacto": "high",
+   "unidad": "K",
+   "real": 186250.0,
+   "consenso": 186000.0,
+   "anterior": 184500.0,
+   "mas_alto_es_bueno": false,
+   "sorpresa_bruta": 250.0,
+   "sorpresa_sigma": null,
+   "sigma_n": 2,
+   "reacciones": [
+    {
+     "pair": "AUDUSD",
+     "crowded_side": "long",
+     "newspivot": 0.64817,
+     "surprise_vs_crowded": "favours",
+     "h4_closes": [
+      0.64851,
+      0.64813
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "reversal_signal"
+    },
+    {
+     "pair": "EURUSD",
+     "crowded_side": "short",
+     "newspivot": 1.05809,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.05809,
+      1.05519
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDCAD",
+     "crowded_side": "long",
+     "newspivot": 1.4441,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      1.4433,
+      1.44421
+     ],
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
+     "signal": "wait"
+    },
+    {
+     "pair": "USDMXN",
+     "crowded_side": "long",
+     "newspivot": 20.0204,
+     "surprise_vs_crowded": "against",
+     "h4_closes": [
+      20.02902,
+      20.0242
+     ],
+     "moved_with_surprise": false,
+     "recrossed_pivot": false,
+     "signal": "wait"
+    }
+   ]
+  },
   {
    "event_id": "2026-12-30_USD_chicago-pmi",
    "divisa": "USD",
@@ -24,11 +234,15 @@
      "surprise_vs_crowded": "favours",
      "h4_closes": [
       0.64758,
-      0.64733
+      0.64733,
+      0.6475,
+      0.64973,
+      0.64863,
+      0.64851
      ],
-     "moved_with_surprise": false,
+     "moved_with_surprise": true,
      "recrossed_pivot": false,
-     "signal": "reversal_signal"
+     "signal": "wait"
     },
     {
      "pair": "EURUSD",
@@ -37,7 +251,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.06078,
-      1.06011
+      1.06011,
+      1.05966,
+      1.05943,
+      1.06067,
+      1.05809
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -50,10 +268,14 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       1.44246,
-      1.44236
+      1.44236,
+      1.4423,
+      1.44143,
+      1.44262,
+      1.44365
      ],
-     "moved_with_surprise": false,
-     "recrossed_pivot": false,
+     "moved_with_surprise": true,
+     "recrossed_pivot": true,
      "signal": "wait"
     },
     {
@@ -63,7 +285,11 @@
      "surprise_vs_crowded": "against",
      "h4_closes": [
       20.0073,
-      20.002
+      20.002,
+      20.028,
+      19.9997,
+      20.005,
+      20.02902
      ],
      "moved_with_surprise": false,
      "recrossed_pivot": false,
@@ -8276,76 +8502,6 @@
      "moved_with_surprise": true,
      "recrossed_pivot": false,
      "signal": "join_reversal"
-    }
-   ]
-  },
-  {
-   "event_id": "2026-12-02_AUD_gdp-growth-rate-yoy",
-   "divisa": "AUD",
-   "tipo": "data",
-   "dato": "GDP Growth Rate YoY",
-   "publicado": "2026-12-02T00:30Z",
-   "impacto": "medium",
-   "unidad": "%",
-   "real": 1.9,
-   "consenso": 2.1,
-   "anterior": 2.0,
-   "mas_alto_es_bueno": true,
-   "sorpresa_bruta": -0.2,
-   "sorpresa_sigma": null,
-   "sigma_n": 0,
-   "reacciones": [
-    {
-     "pair": "AUDUSD",
-     "crowded_side": "short",
-     "newspivot": 0.66265,
-     "surprise_vs_crowded": "favours",
-     "h4_closes": [
-      0.66181,
-      0.66331,
-      0.66353,
-      0.66291,
-      0.66476,
-      0.66436
-     ],
-     "moved_with_surprise": true,
-     "recrossed_pivot": true,
-     "signal": "reversal_signal"
-    }
-   ]
-  },
-  {
-   "event_id": "2026-12-02_AUD_gdp-growth-rate-qoq",
-   "divisa": "AUD",
-   "tipo": "data",
-   "dato": "GDP Growth Rate QoQ",
-   "publicado": "2026-12-02T00:30Z",
-   "impacto": "high",
-   "unidad": "%",
-   "real": 0.3,
-   "consenso": 0.5,
-   "anterior": 0.5,
-   "mas_alto_es_bueno": true,
-   "sorpresa_bruta": -0.2,
-   "sorpresa_sigma": null,
-   "sigma_n": 0,
-   "reacciones": [
-    {
-     "pair": "AUDUSD",
-     "crowded_side": "short",
-     "newspivot": 0.66265,
-     "surprise_vs_crowded": "favours",
-     "h4_closes": [
-      0.66181,
-      0.66331,
-      0.66353,
-      0.66291,
-      0.66476,
-      0.66436
-     ],
-     "moved_with_surprise": true,
-     "recrossed_pivot": true,
-     "signal": "reversal_signal"
     }
    ]
   }
