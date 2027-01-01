@@ -1,0 +1,2 @@
+{"as_of": "2027-01-01T15:38:10Z", "bank": "Fed", "policy_rate": 4.125, "yield_2y": 4.83, "gap_bp": 70.5, "observed_on": "2026-12-30", "source": "fred('DGS2',) / fred_mid('DFEDTARL', 'DFEDTARU')"}
+{"as_of": "2027-01-01T15:38:10Z", "bank": "BoC", "policy_rate": 2.75, "yield_2y": 3.27, "gap_bp": 52.0, "observed_on": "2026-12-23", "source": "valet('BD.CDN.2YR.DQ.YLD',) / valet('V39079',)"}

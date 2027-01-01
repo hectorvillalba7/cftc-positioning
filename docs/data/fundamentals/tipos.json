@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T15:05Z",
+ "generado": "2027-01-01T15:38Z",
  "bancos": [
   {
    "banco": "Fed",
@@ -8,23 +8,23 @@
     {
      "fuente": "fred_mid('DFEDTARL', 'DFEDTARU')",
      "ok": true,
-     "fecha": "2026-12-31",
+     "fecha": "2027-01-01",
      "valor": 4.125
     },
     {
      "fuente": "fred('DGS2',)",
      "ok": true,
-     "fecha": "2026-12-29",
-     "valor": 4.85
+     "fecha": "2026-12-30",
+     "valor": 4.83
     }
    ],
    "tipo_oficial": 4.125,
-   "tipo_fecha": "2026-12-31",
+   "tipo_fecha": "2027-01-01",
    "tipo_fuente": "fred_mid('DFEDTARL', 'DFEDTARU')",
-   "bono_2y": 4.85,
-   "bono_fecha": "2026-12-29",
+   "bono_2y": 4.83,
+   "bono_fecha": "2026-12-30",
    "bono_fuente": "fred('DGS2',)",
-   "gap_bp": 72.5,
+   "gap_bp": 70.5,
    "estado": "ok"
   },
   {
@@ -34,7 +34,7 @@
     {
      "fuente": "ecb('FM/D.U2.EUR.4F.KR.DFR.LEV',)",
      "ok": true,
-     "fecha": "2026-12-31",
+     "fecha": "2027-01-01",
      "valor": 2.75
     },
     {
@@ -45,7 +45,7 @@
     }
    ],
    "tipo_oficial": 2.75,
-   "tipo_fecha": "2026-12-31",
+   "tipo_fecha": "2027-01-01",
    "tipo_fuente": "ecb('FM/D.U2.EUR.4F.KR.DFR.LEV',)",
    "bono_2y": 3.026,
    "bono_fecha": "2026-12-29",
@@ -134,17 +134,17 @@
     {
      "fuente": "valet('BD.CDN.2YR.DQ.YLD',)",
      "ok": true,
-     "fecha": "2026-12-22",
-     "valor": 3.28
+     "fecha": "2026-12-23",
+     "valor": 3.27
     }
    ],
    "tipo_oficial": 2.75,
    "tipo_fecha": "2026-12-24",
    "tipo_fuente": "valet('V39079',)",
-   "bono_2y": 3.28,
-   "bono_fecha": "2026-12-22",
+   "bono_2y": 3.27,
+   "bono_fecha": "2026-12-23",
    "bono_fuente": "valet('BD.CDN.2YR.DQ.YLD',)",
-   "gap_bp": 53.0,
+   "gap_bp": 52.0,
    "estado": "ok"
   },
   {
